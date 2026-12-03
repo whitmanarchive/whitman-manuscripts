@@ -6,18 +6,15 @@
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    
     <title level="m" type="main" rend="bracketed">New Orleans in 1848.</title>
     <title level="m" type="sub">a machine readable transcription</title>
     <author>Walt Whitman</author>
     <editor>Kenneth M. Price</editor>
     <editor>Ed Folsom</editor>
-    <editor>Matt Cohen</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
-     
-
      <persName xml:id="ja">JC Andrews</persName>
+     <persName xml:id="km">Kevin McMullen</persName>
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
     <sponsor>University of Iowa</sponsor>
@@ -29,7 +26,6 @@
     </edition>
    </editionStmt>
    <publicationStmt>
-    
     <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
     <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -45,17 +41,13 @@
       <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
       (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
     </availability>
-    
-
    <idno>loc.08542</idno>
    </publicationStmt>
    <notesStmt>
-    <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
+    <note type="project" target="#dat1">This seems to be a late-stage proof, possibly part of the so-called "revises," representing the final changes to the type before it was cast into plates for printing.</note>
     
     
-     <note type="work_relations" target="xxx." cert="high">
-      <p></p>
-     </note>
+     <note type="work_relations" target="xxx.00480" cert="high">A single sheet of page proofs for <hi rend="italic">November Boughs</hi> (1888), specifically the essay "New Orleans in 1848." The essay had first appeared in the <hi rend="italic">New Orleans Picayune</hi> on January 25, 1887.</note>
    </notesStmt>
    
    <sourceDesc>
@@ -64,28 +56,25 @@
      
      <title>Walt Whitman Papers in the Charles E. Feinberg Collection: Oversize, 1844-1952; Literary File; Books; November Boughs (1888); Proofs; Galley proofs (Container 23)</title>  
      
-
      <date when="1888" cert="high">about 1888</date>
      
      <idno type="callno">mss18630, box OV 4</idno>
      
-
      <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
      
      <note>Transcribed from digital images of the original.</note>
-      
     </bibl>
    </sourceDesc>
 </fileDesc>
   <profileDesc>
    <handNotes>
-    <handNote medium="letterpress" xml:id="h01" resp="#ww" scope="major"/>
-    <handNote medium="pencil" xml:id="h02" resp="#ww" scope="minor"></handNote>
-    
+    <handNote medium="letterpress" xml:id="h01" resp="#unk" scope="major"><name xml:id="unk">Unknown</name></handNote>
+    <handNote medium="pencil" xml:id="h02" resp="#ww" scope="minor"/>
+    <handNote medium="pencil" xml:id="h03" resp="#unk1" scope="minor"><name xml:id="unk1">Unknown</name></handNote>
    </handNotes>
   </profileDesc>
 <revisionDesc>
- 
+ <change when="2026-12-03" who="#km">proofed</change>
  <change when="2026-02-05" who="#ja">transcribed and encoded</change>
 </revisionDesc>
  </teiHeader>
@@ -95,11 +84,14 @@
    
 
    <pb xml:id="leaf001r" facs="loc_ja.00143.jpg" type="recto"/>
-   <fw rend="top-center"><hi rend="italic">NEW ORLEANS IN 1848.</hi></fw><fw rend="top-right">101</fw>
+   
+   <fw><seg rend="center"><hi rend="italic">NEW ORLEANS IN 1848.</hi></seg> <seg rend="right">101</seg></fw>
+   
    <p>were given throughout by such a situation. I remember the
-   crowds of soldiers, the gay<del rend="overstrike" hand="#h02" xml:id="d001">,</del> young officers, going or coming, <add place="margin-right" hand="#h02"><metamark function="delete" target="#d001">&#948;</metamark></add>
+    crowds of soldiers, the gay<del rend="overstrike" hand="#h02" xml:id="d001">,</del><add place="right" hand="#h02"><metamark function="delete" target="#d001">&#948;</metamark></add> <add place="right" hand="#h03"><metamark function="question" target="#d001">?</metamark></add> young officers, going or coming, 
    the receipt of important news, the many discussions, the returning
    wounded, and so on.</p>
+   
    <p>I remember very well seeing Gen. Taylor with his staff and
    other officers at the St. Charles Theatre one evening (after talking
    with them during the day.) There was a short play on the
@@ -115,6 +107,7 @@
    a great personal resemblance to Fenimore Cooper, the novelist,
    of New York.) I remember Gen. Pillow and quite a cluster of
    other militaires also present.</p>
+   
    <p>One of my choice amusements during my stay in New Orleans
    was going down to the old French Market, especially of a Sunday
    morning. The show was a varied and curious one; among the
@@ -124,15 +117,16 @@
    got a large cup of delicious coffee with a biscuit, for my breakfast,
    from the immense shining copper kettle of a great Creole
    mulatto woman (I believe she weigh'd 230 pounds.) I never
-   have had such cofee since. About nice drinks, anyhow, my recollection
+   have had such coffee since. About nice drinks, anyhow, my recollection
    of the "cobblers" (with strawberries and snow on top
    of the large tumblers,) and also the exquisite wines, and the perfect
    and mild French brandy, help the regretful reminiscence of
    my New Orleans experiences of those days. And what splendid
    and roomy and leisurely bar-rooms! particularly the grand ones
-   of the St. Charles and St. Louis Bargains, auctions, appointments,
+   of the St. Charles and St. Louis. Bargains, auctions, appointments,
    business conferences, &amp;c., were generally held in the
    spaces or recesses of these bar-rooms.</p>
+   
    <p>I used to wander a midday hour or two now and then for amusement
    on the crowded and bustling levees, on the banks of the
    river. The diagonally wedg'd-in boats, the stevedores, the piles
