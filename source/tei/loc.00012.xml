@@ -6,17 +6,15 @@
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    
     <title level="m" type="main">By Thine Own Lips, O Sea</title>
     <title level="m" type="sub">a machine readable transcription</title>
     <author>Walt Whitman</author>
     <editor>Kenneth M. Price</editor>
     <editor>Ed Folsom</editor>
-    <editor>Matt Cohen</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
-     
      <persName xml:id="kmh">Kenneth Michael Hoover</persName>
+     <persName xml:id="bb">Brett Barney</persName>
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
     <sponsor>University of Iowa</sponsor>
@@ -28,7 +26,6 @@
     </edition>
    </editionStmt>
    <publicationStmt>
-    
     <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
     <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -44,78 +41,99 @@
       <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
       (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
     </availability>
-    
-
    <idno>loc.00012</idno>
    </publicationStmt>
    <notesStmt>
-    <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
-    
-     <note type="work_relations" target="xxx.00340" cert="high">
-      <p>Title changed from "By thine own lips, O Sea" to "With Husky-Haughty Lips, O Sea!" before publication by Harper's in March 1884.</p>
+    <note type="project" target="#dat1">This manuscript is a draft of the poem "With Husky-Haughty Lips, O Sea!," first published in <hi rend="italic">Harper's Monthly Magazine</hi> in March 1884. The back of the manuscript leaf is letterhead with an illustration of the Sheldon House in Ocean Grove, New Jersey. Whitman visited Ocean Grove with John Burroughs for a week in late September and early October <date when="1883">1883</date>. This draft was probably composed at the time of their visit or shortly thereafter.</note>
+    <note type="work_relations" target="xxx.00340" cert="high">"With Husky-Haughty Lips, O Sea!" was published in the March 1884 issue of <hi rend="italic">Harper's Monthly Magazine</hi>. It was later reprinted, with the addition of one line, in <hi rend="italic">November Boughs</hi> (1888) and in the "Sands at Seventy" annex included in printings of <hi rend="italic">Leaves of Grass</hi> in 1888 and after.
      </note>
    </notesStmt>
-   
    <sourceDesc>
     <bibl>
      <author xml:id="ww">Whitman, Walt</author>
-     
      <title>"By Thine Own Lips, O Sea" (1883), draft (published as "With Husky-Haughty Lips, O Sea!")</title>  
-     
-     <date notBefore="1883" notAfter="1884" cert="high">Between 1883 and 1884</date>
-     
-     <idno type="callno">mss18630, box 26; reel 16</idno>
-     
-     <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839-1919, Library of Congress, Washington, D.C.</orgName>
-     
+     <date notBefore="1883" notAfter="1884" cert="high" xml:id="dat1">Between 1883 and 1884</date>
+     <idno type="callno">mss18630, box 26</idno>
+     <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
      <note>Transcribed from digital images of the original.</note>
-      
     </bibl>
    </sourceDesc>
 </fileDesc>
   <profileDesc>
    <handNotes>
-    <handNote medium="black ink" xml:id="h01" resp="#ww"/>
-    <handNote medium="pencil" xml:id="h02" resp="#ww"/>
+    <handNote medium="black ink" xml:id="h01" resp="#ww" scope="major"/>
+    <handNote medium="pencil" xml:id="h02" resp="#ww" scope="minor"/>
    </handNotes>
   </profileDesc>
 <revisionDesc>
- 
+ <change when="2026-12-04" who="#bb">proofed</change>
  <change when="2025-03-31" who="#kmh">transcribed and encoded</change>
 </revisionDesc>
  </teiHeader>
-
  <text type="manuscript">
   <body>
-   
    <pb xml:id="leaf001r" facs="loc_ew.00349.jpg" type="recto"/>
+   <lg>
+   <l><add><del rend="overstrike">Some mighty</del> <del rend="underline">Thy of mighty unresponded love <lb/>soul's vast &amp; pride</del></add></l>
+    <l><add hand="#h02">Some souls' vast unresponse <lb/>for once</add>
+   </l>
+   </lg>
    <lg type="poem">
-    <note type="authorial" place="top" hand="#h02"><del rend="overstrike">Some mighty Thy of <hi rend="underline">mighty</hi> unresponded love<lb/> souls vast &amp; pride<lb/> </del>Some souls' vast unresponse<lb/> <gap reason="illegible" extent="one word"/></note>
-    <head rend="underline"><add place="above"><del rend="overstrike">Wrung from thy</del></add>By thine own <add place="above"><del rend="overstrike">Thy</del></add> lips, O Sea</head>
-     <l>By thine own lips, O sea,</l>
-     <l>Where day and night, I <hi rend="underline">wander</hi> on the <subst hand="#h01"><del rend="overstrike" seq="1">beach</del><add place="above" seq="2">shore</add></subst>,</l>
-     <l>Conning the utterance of those liquid tongues</l>
-     <l><subst><del rend="overstrike" seq="1">To tally</del><add place="above" seq="2">Imaging</add></subst> <subst><del rend="overstrike" seq="1">for</del><del rend="overstrike" seq="3"><add place="above" seq="2">in</add></del><add place="above" seq="4">for</add></subst> my soul thy <subst hand="#h01"><del rend="overstrike" seq="1">grim,</del><del rend="overstrike" seq="3"><add place="above" seq="2">vast &amp;</add></del><del rend="overstrike" seq="5"><add place="above" seq="4">limitless</add></del><add place="above" seq="6">varied</add></subst> <subst><del rend="overstrike" seq="1">mysterious</del><add place="above" seq="2">dim suggestions</add></subst><lb/> <del rend="overstrike">lesson</del> <subst><del rend="overstrike" seq="1">utterance</del><add place="above" seq="2">? story</add></subst> <del rend="overstrike">emblems.</del></l>
-    <l><del rend="overstrike">The lengthened swell, the irrepressible rage, &amp;<lb/> the many tears,</del></l>
+    <head rend="underline"><del rend="overstrike"><add place="above">Wrung from thy</add></del> By thine own <del rend="overstrike"><add place="above">Thy</add></del> lips, O Sea</head>
+    
+    <l><add hand="#h02"><del rend="overstrike">Th</del> <del rend="overstrike">Something thou see <add place="above">ever</add> seek'st and gainest not</del></add></l>
+    
+     <l>By thine own lips, <add hand="#h02" place="below"><metamark function="add" target="#a009">&#8248;</metamark></add><add hand="#h02" place="above" xml:id="a009">for once</add> O sea,</l>
+    
+     <l>Where, day and night, I <hi rend="underline">wander</hi> on the <subst hand="#h01"><del rend="overstrike" seq="1">beach</del> <add place="above" seq="2">shore</add></subst>,</l>
+    
+    <l><del rend="overstrike" hand="#h01"><add hand="#h02">Conning thy <subst hand="#h02"><del rend="overstrike" seq="1">vast</del> <add place="above" seq="2">broad</add></subst> expanse, thy <unclear reason="illegible" resp="#bb" cert="medium">ridging</unclear> <add place="above" hand="#h02"><unclear reason="illegible" resp="#bb" cert="medium">menacing</unclear></add> waves</add> the <add place="above" hand="#h02">and breakers</add></del></l>
+    
+     <l><del rend="overstrike">Conning the utterance of those liquid tongues</del></l>
+    
+     <l><del rend="overstrike">To</del> <subst><del rend="overstrike" seq="1">tally</del> <add place="above" seq="2"><subst rend="overwrite"><del>i</del><add>I</add></subst>mag<subst rend="overwrite"><del>e</del><add>ing</add></subst></add></subst> <subst><del rend="overstrike" seq="1">for</del> <del rend="overstrike" seq="3"><add place="above" seq="2">in</add></del> <add place="above" seq="4">for</add></subst> my soul th<subst rend="overwrite"><del>e</del><add>y</add></subst> <subst hand="#h01"><add place="above" seq="6">varied</add> <del rend="overstrike" seq="1">grim</del> <del rend="overstrike" seq="5"><add place="above" seq="4">limitless</add></del> <del rend="overstrike" seq="3"><add place="above" seq="2">vast &amp;</add></del></subst><subst><del rend="overstrike" seq="1">, mysterious</del> <add place="above" seq="2">dim suggestions</add></subst> <lb/><del rend="overstrike">lesson</del> <subst><del rend="overstrike" seq="1">utterance</del> <add place="above" seq="2"><metamark function="question">?</metamark> story</add></subst> <del rend="overstrike">emblems,</del></l>
+    
+    <l><del rend="overstrike">The lengthened swell, the irrepressible rage,<del rend="overstrike">&#8212;</del> <lb/>the many tears,</del></l>
+    
     <l><del rend="overstrike">T</del> <del rend="overstrike">What emblems&#8212;what suggestions</del></l>
-    <l>Some troop of white&#11840;maned racers urging to<lb/> <subst><del rend="overstrike" seq="1">the shore.</del><add place="above" seq="2">the<lb/> goal.</add></subst></l>
-    <l>Some vast heart like a planet's, chained<lb/> and chafing <del rend="overstrike">here</del> in those <del rend="overstrike" seq="1">waters,</del> <add place="inline">breakers</add></l>
-    <l>Some <del rend="overstrike">primitive right withheld&#8212;some</del> freedom<lb/> lover pent&#8212;some tyranny&#8212;<add place="below"><metamark function="add" target="#a001">&#8248;</metamark></add><add place="above" xml:id="a001" rend="marked">some deep confession</add></l>
-    <l>Wrung from <del rend="overstrike">within</del> thy <add place="below"><metamark function="add" target="#a002">&#8248;</metamark></add><add place="above" xml:id="a002">orbic</add> brea<subst rend="overwrite"><del>t</del><add>s</add></subst>t's <add place="below"><metamark function="add" target="#a003">&#8248;</metamark></add><add place="above" xml:id="a003">abysms</add> at last, O Sea!</l>
-    <l>Within and deep, <add place="below"><metamark function="add" target="#a004">&#8248;</metamark></add><add place="above" rend="circled" xml:id="a004">&amp; seek'st </add><del rend="overstrike">by day and night, by<lb/> thine own lips O Sea!</del></l>
-    <l><subst><del rend="overstrike" seq="1">By</del><add place="above">With</add></subst> lengthened swell and unrepressible <subst><del rend="overstrike" seq="1">rage,</del><add place="above">groans,</add></subst><lb/> and <subst><del rend="overstrike" seq="1">many tears,</del><add place="above">panting breath,</add></subst></l>
+    
+    <l><add hand="#h01"><subst hand="#h02"><del rend="overstrike" seq="1">Some</del> <add place="above" seq="2">Thy</add></subst> troop of white&#11840;maned racers, urging to the <lb/>goal, <del rend="overstrike">the shore,</del></add></l>
+    
+    <l>Some vast heart, like a planet's, chained <lb/>and chafing <del rend="overstrike">here</del> in those <del rend="overstrike" hand="#h01"><add place="above" hand="#h02"><metamark function="question">?</metamark> that brine</add></del> <del rend="overstrike">waters,</del> breakers</l>
+    
+    <l>Some <del rend="overstrike">primitive right withheld&#8212;some</del> freedom- <lb/>lover pent&#8212;some tyranny&#8212;<add place="below"><metamark function="add" target="#a001">&#8248;</metamark></add><add place="above" xml:id="a001" rend="marked"><add hand="#h02">&#8212;and now</add> some deep confession</add></l>
+     
+     <l><del rend="overstrike" hand="#h02"><add hand="#h02">Something thou ever sek'st and gainest not</add></del></l>
+     
+    <l>Wrung from <del rend="overstrike">within</del> thy <add place="below"><metamark function="add" target="#a002">&#8248;</metamark></add><del rend="overstrike" hand="#h02"><add place="above" xml:id="a002">orbic</add></del> brea<subst rend="overwrite"><del>t</del><add>st's</add></subst> <add place="below"><metamark function="add" target="#a003">&#8248;</metamark></add><add place="above" xml:id="a003">abysms</add> at last, O <subst><del rend="overstrike" seq="1">haughty&#11840;husky</del> <add place="above" seq="2">haughty</add></subst> Sea!</l>
+    
+    <l><del rend="overstrike">Within and deep, <add place="below"><metamark function="add" target="#a004">&#8248;</metamark></add><add place="above" rend="marked" xml:id="a004">&amp; seek'st</add> by day and night, by <lb/>thine own lips <add place="above">at</add> O Sea!</del></l>
+    
+    <l><add hand="#h02">Something thou ever seeks and gainest not <lb/>muttered by thee thy soul by involutions to a kindred soul</add></l>
+    
+    <l>
+          <subst><del rend="overstrike" seq="1">By</del> <add place="above" seq="2">With</add></subst> lengthened swell and irrepressible <subst><del rend="overstrike" seq="1">rage,</del> <add place="above" seq="2">groans,</add></subst> <lb/>and <subst><del rend="overstrike" seq="1">many tears,</del> <add place="above" seq="2">panting breath,</add></subst></l>
+    
+    <l><add hand="#h02"><del rend="overstrike" hand="#h02">Muttered</del> <del rend="overstrike" hand="#h02">Muttered by thee to <del rend="overstrike">me</del> thy soul, <add place="above">by involutions to a <lb/>kindred soul,</add></del></add></l>
+    
     <l>With undertone of muffled lion roar</l>
+    
     <l>And skreel of whistling wind &amp; hiss of spray</l>
-    <l><subst><del rend="overstrike" seq="1">Some cosmic wrong&#8212;some chanted<lb/> tale of element</del><add place="inline" seq="2">Some cosmic wrong&#8212;some lack <add place="below"><metamark function="add" target="#a005">&#8248;</metamark></add><add place="above" xml:id="a005">in <gap reason="illegible" extent="one word"/> content</add> from all eternity,</add></subst></l>
-    <l>Great as thou art, thy <add place="below"><metamark function="add" target="#a006">&#8248;</metamark></add><add place="above" xml:id="a006">orbis</add> rage, <add place="below"><metamark function="add" target="#a007">&#8248;</metamark></add><add place="above" xml:id="a007" rend="marked">thy many tears,</add> thy<lb/></l>
-    <l><del rend="overstrike" seq="2"><add place="above" seq="1">unfulfiledness,</add></del><add place="above" seq="3">lonely state</add></l>
-    <l>Something thou <subst><del rend="overstrike" seq="1">lackest</del><add place="below" seq="2">needest</add></subst> most still unsupplied.</l>
-    <l><del rend="overstrike">Some cosmic wrong</del>&#8212;<del rend="overstrike">some</del> chanted tale<lb/> of elemental passion &#8211; thy unfulfiledness</l>
-    <l><add place="above">Thou</add> Seem'st <subst><del rend="overstrike" seq="1">here</del><add place="below" seq="2"><metamark function="add" target="#a008">&#8248;</metamark></add><add place="above" xml:id="a008" seq="3">now <del rend="overstrike" seq="4">here for once</del></add></subst> confiding to me.</l>
+    
+    <l><del rend="overstrike" seq="1">Some cosmic wrong&#8212;some chanted<lb/> tale of element</del></l>
+    
+    <l><add>Some cosmic wrong&#8212;some lack <add place="below"><metamark function="add" target="#a005">&#8248;</metamark></add><del rend="overstrike"><add place="above" xml:id="a005">in thy content</add></del> from all eternity <add place="above" hand="#h02">in thy content</add>,</add></l>
+    
+    <l>Great as thou art, thy <add place="below"><metamark function="add" target="#a006">&#8248;</metamark></add><add place="above" xml:id="a006">orbic</add> rage, <add place="below"><metamark function="add" target="#a007">&#8248;</metamark></add><add place="above" xml:id="a007" rend="marked">thy many tears,</add> thy<lb/> <subst><del rend="overstrike" seq="1">unfulfiledness</del> <add place="above" seq="2">lonely state</add></subst>,</l>
+    
+    <l><add>Something thou <subst><del rend="overstrike" seq="1">lackest</del> <add place="below" seq="2">needest</add></subst> most still unsupplied,</add></l>
+    
+    <l><del rend="overstrike">Some cosmic wrong</del>&#8212;<del rend="overstrike">some</del> chanted tale <lb/>of elemental passion&#8211;thy <choice><orig>unfulfil-<lb/>edness</orig><reg>unfulfiledness</reg></choice></l>
+    
+    <l><add place="above">Thou</add> Seem'st <del rend="overstrike">here</del>  <add place="below"><metamark function="add" target="#a008">&#8248;</metamark></add><subst rend="overwrite" hand="#h01"><del><add place="above" hand="#h02"><gap reason="illegible" extent="two or three words"/></add></del><add place="above" xml:id="a008">now <del rend="overstrike">here for once</del></add></subst> confiding to me.</l>
    </lg>
    
    <pb xml:id="leaf001v" facs="loc_ew.00350.jpg" type="verso"/>
-   
 </body>
 </text>
 </TEI>
