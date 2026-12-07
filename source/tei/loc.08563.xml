@@ -6,18 +6,15 @@
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    
     <title level="m" type="main" rend="bracketed">Small Memoranda.</title>
     <title level="m" type="sub">a machine readable transcription</title>
     <author>Walt Whitman</author>
     <editor>Kenneth M. Price</editor>
     <editor>Ed Folsom</editor>
-    <editor>Matt Cohen</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
-     
-
      <persName xml:id="ja">JC Andrews</persName>
+     <persName xml:id="km">Kevin McMullen</persName>
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
     <sponsor>University of Iowa</sponsor>
@@ -29,7 +26,6 @@
     </edition>
    </editionStmt>
    <publicationStmt>
-    
     <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
     <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -45,17 +41,12 @@
       <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
       (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
     </availability>
-    
-
    <idno>loc.08563</idno>
    </publicationStmt>
    <notesStmt>
-    <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
+    <note type="project" target="#dat1">The corrections on this sheet were likely made sometime between July 20 and July 25, 1888. <ref target="med.00002.006">According to Horace Traubel</ref>, the copy for the first two pieces in "Small Memoranda" were sent to the printer on July 20. The other three pieces were added later (see <ref target="loc.08564">loc.08564</ref>). By July 25 <ref target="med.00002.011">Traubel notes</ref> that Whitman had received page proofs up to page 108, which includes all of "Small Memoranda," including the pieces on this page, so the corrections here must have been made before that date. Image of the versos are currently unavailable.</note>
     
-    
-     <note type="work_relations" target="xxx." cert="high">
-      <p></p>
-     </note>
+    <note type="work_relations" target="xxx.00481" cert="high">Three pages of galley proofs for the "Small Memoranda" section of <hi rend="italic">November Boughs</hi> (1888).</note>
    </notesStmt>
    
    <sourceDesc>
@@ -64,44 +55,47 @@
      
      <title>Walt Whitman Papers in the Charles E. Feinberg Collection: Oversize, 1844-1952; Literary File; Books; November Boughs (1888); Proofs; Galley proofs (Container 23)</title>  
      
-
-     <date when="1888" cert="high">About 1888</date>
+     <date notBefore="1888-07-20" notAfter="1888-07-25" cert="high">Between July 20 and July 25, 1888</date>
      
      <idno type="callno">mss18630, box OV 4</idno>
-     
 
      <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
-     
-     
     </bibl>
    </sourceDesc>
 </fileDesc>
   <profileDesc>
    <handNotes>
-    <handNote medium="letterpress" xml:id="h01" resp="#ww"/>
+    <handNote medium="letterpress" xml:id="h01" resp="#unk1"><name xml:id="unk1">Unknown</name></handNote>
     <handNote medium="black ink" xml:id="h02" resp="#ww"></handNote>
     <handNote medium="pencil" xml:id="h03" resp="#ww"/>
     <handNote medium="pencil" xml:id="h04" resp="#unk"><name xml:id="unk">Unknown</name></handNote>
    </handNotes>
   </profileDesc>
 <revisionDesc>
- 
-
+ <change when="2026-12-03" who="#km">proofed</change>
  <change when="2026-02-24" who="#ja">transcribed and encoded</change>
 </revisionDesc>
  </teiHeader>
 
  <text type="manuscript">
   <body>
-   <note type="work_relations" target="xxx.00481"/>
- <div>  
-<note type="collaborative" hand="#h04" rend="circled" place="top">1</note>
-   <note type="collaborative" hand="#h04" place="top"><unclear reason="illegible" resp="#ja" cert="high">George</unclear></note>
    <pb xml:id="leaf001r" facs="loc_ja.00173.jpg" type="recto"/>
+   
+   <note type="collaborative" hand="#h04" rend="circled" place="top">1</note>
+   
+   <note type="collaborative" hand="#h04" place="top" rend="circled">.</note>
+   
+   <note type="collaborative" hand="#h04" place="top">George</note>
+   
+ <div type="section">
+  <div type="essay">  
+  <note type="work_relations" target="xxx.00481"/>
+   
    <head type="main">SMALL MEMORANDA.</head>
-   <head type="sub" rend="italic">Thousands lost&#8212;here one or two preserv'd.</head>
-   <p>
-   A <hi rend="smallcaps">TTORNEY</hi> G<hi rend="smallcaps">ENERAL'S</hi> O<hi rend="smallcaps">FFICE</hi>, <hi rend="italic">Washington, Aug. 22, 1865.</hi>&#8212;
+   
+   <head type="sub" rend="small"><hi rend="italic">Thousands lost&#8212;here one or two preserv'd.</hi></head>
+   
+   <p>A <hi rend="smallcaps">TTORNEY</hi> G<hi rend="smallcaps">ENERAL'S</hi> O<hi rend="smallcaps">FFICE</hi>, <hi rend="italic">Washington, Aug.</hi> 22, 1865.&#8212;
     As I write this, about noon, the suite of rooms here is fill'd with
     southerners, standing in squads, or streaming in and out, some
     talking with the Pardon Clerk, some waiting to see the Attorney
@@ -301,6 +295,7 @@
     </p>
    
    </div>
+ </div>
    <note type="collaborative" hand="#h04" place="bottom"><unclear reason="illegible" resp="#ja" cert="low">Return</unclear> all <hi rend="underline">copy</hi> with <hi rend="underline">proof</hi>.</note>
 </body>
 </text>
