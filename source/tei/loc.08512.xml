@@ -50,29 +50,19 @@
     <note type="work_relations" target="xxx." cert="high"></note>
    </notesStmt>
    
-   
-   
    <sourceDesc>
     <bibl>
      <author xml:id="ww">Whitman, Walt</author>
      
      <title>Walt Whitman Papers in the Charles E. Feinberg Collection: Oversize, 1844-1952; Literary File; Books; Good-Bye My Fancy (1891); Proofs; Proof sheets; First set (Container 20)</title>  
      
-
      <date when="1891" cert="high">about 1891</date>
      
      <idno type="callno">mss18630, box OV 3</idno>
      
-
      <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
      
-     
-   
-     <bibl type="quotation" xml:id="source1">
-      <author>Gay, John</author>
-      <title level="a">"Sweet William's Farewell to Black-Ey'd Susan"</title>
-     </bibl>
-    
+     <note>Transcribed from digital images of the original.</note>    
     </bibl>
     
     
@@ -81,50 +71,60 @@
 </fileDesc>
   <profileDesc>
    <handNotes>
-    <handNote medium="letterpress" xml:id="h01" resp="#ww" scope="major"/>
-    <handNote medium="black ink" xml:id="h02" resp="#ww" scope="minor"></handNote>
-    <handNote medium="pencil" xml:id="h03" resp="#unk" scope="minor"><name xml:id="unk">Unknown</name></handNote>
-    <handNote medium="pencil" xml:id="h04" resp="#ww" scope="minor"></handNote></handNotes>
+     <handNote medium="letterpress" xml:id="h01" resp="#unk" scope="major"><name xml:id="unk">Unknown</name></handNote>
+     <handNote medium="black ink" xml:id="h02" resp="#ww" scope="minor"></handNote>
+     <handNote medium="pencil" xml:id="h03" resp="#unk1" scope="minor"><name xml:id="unk1">Unknown</name></handNote>
+     <handNote medium="pencil" xml:id="h04" resp="#ww" scope="minor"></handNote>
+     <handNote medium="pencil" xml:id="h05" resp="#ht" scope="minor"><name xml:id="ht">Horace Traubel</name></handNote>
+    <handNote medium="blue pencil" xml:id="h06" resp="#unk1" scope="minor"/>
+   </handNotes>
   </profileDesc>
 <revisionDesc>
- 
-
+<change when="2026-12-10" who="#km">proofed</change>
  <change when="2026-02-11" who="#ja">transcribed and encoded</change>
 </revisionDesc>
  </teiHeader>
 
  <text type="manuscript">
  <body>
-  <div> 
+  
    <pb xml:id="leaf001r" facs="loc_ja.00088.jpg" type="recto"/>
-   <note place="top" hand="#h03" type="archival">April 16 1891</note>
-   <note place="top" hand="#h01" type="authorial">give me revises of all these pp: (54 to 59 inclusive)</note>
-   <fw rend="center">GOOD-BYE MY FANCY.</fw>
+  
+  <div type="section"> 
    
-   <fw rend="left">54</fw>
+   <note place="top" hand="#h05" type="editorial">April 16 1891</note>
+   
+   <note place="top" hand="#h02" type="authorial">give me revises of all these pp: (54 to 59 inclusive)</note>
+   
+    <div type="essay">
+     <note type="work_relations" target="xxx.00587" cert="high"/>
+     
+   <fw><seg rend="left">54</seg> <seg rend="center">GOOD-BYE MY FANCY.</seg></fw>
    
    <p>
-    accepted the call, and moved and settled there, and ha<subst hand="#h02"><del rend="overstrike" seq="1">s</del><add place="right" xml:id="a001" seq="2">m<metamark target="#a001" function="emphasize">/</metamark></add></subst> been a
+    accepted the call, and moved and settled there, and ha<subst hand="#h02"><del rend="overstrike" seq="1">s</del><add place="above" xml:id="a001" seq="2">d<metamark target="#a001" function="emphasize">/</metamark></add></subst> been a
     resident of St. Louis ever since. He plann'd and built the works,
     which were very successful, and remain'd as superintendent and
-    chief for nearly 20 years
-   </p>
+    chief for nearly 20 years</p>
+   
   <p>
    Of the last six years he has been largely occupied as consulting
-   engineer (divested of his cares and position in St. Louis<subst hand="#h02"><del rend="overstrike" seq="1">)</del><add place="right" xml:id="a002" seq="2">,)<metamark target="#a002" function="emphasize">/</metamark></add></subst>
+   engineer (divested of his cares and position in St. Louis<subst hand="#h02"><del rend="overstrike" seq="1">),</del><add place="right" xml:id="a002" seq="2">,)<metamark target="#a002" function="emphasize">/</metamark></add></subst>
    and has engaged in public constructions, bridges, sewers, &amp;c.,
    West and Southwest, and especially the Memphis, Tenn., city
    water-works.
   </p>
+     
    <p>
     Thomas J. Whitman was a theoretical and practical mechanic
     of superior order, founded in the soundest personal and professional
     integrity. He was a great favorite among the young engineers
-    and students; not a few of them yet remaining in <subst hand="#h02"><del rend="overstrike" seq="1">Kras</del><add place="left" seq="2">Kings</add></subst>
+    and students; not a few of them yet remaining in <subst hand="#h02"><del rend="overstrike" seq="1"><hi rend="underline" hand="#h06">Kras</hi></del> <add place="right" hand="#h06"><metamark function="question">&#10003;</metamark></add> <add place="left" seq="2">Kings</add></subst>
     and Queens Counties, and New York City, will remember "Jeff,"
     with old-time good-will and affection. He was mostly self-taught,
     and was a hard student.
    </p>
+     
   <p>
    He had been troubled of late years from a bad throat and from
    gastric affection, tending on typhoid, and had been rather seriously
@@ -135,6 +135,7 @@
    Mannahatta, died two years ago. Another daughter, Jessie
    Louisa, the only child left, in now living in St. Louis.
   </p>
+     
   <p>[When Jeff was born I was in my 15th year, and had much
   care of him for many years afterward, and he did not separate
   from me. He was a very handsome, healthy, affectionate, smart
@@ -153,6 +154,7 @@
   Once we made a long trip from New York City down over the
   Allegheny Mountains (the National Road) and via the Ohio and
   Mississippi Rivers from Cairo to New Orleans.]</p>
+     
   <p>
    God's blessing on your name and memory, dear brother Jeff!
   </p>
@@ -164,7 +166,7 @@
    <fw rend="right">55</fw>
   </div>
    
-   <div>
+   <div type="essay">
     <note type="work_relations" target="xxx.00588" cert="high"/>
    
    <head type="main">OLD ACTORS, SINGERS, SHOWS, &amp;c., IN NEW YORK.</head>
@@ -410,6 +412,7 @@
     <note place="bottom" hand="#h04" type="authorial">This to Printer</note>
     
    </div>
+  </div>
   
   <pb xml:id="leaf002v" facs="loc_ja.00090.jpg" type="verso"/>
   <note place="top" hand="#h02">
