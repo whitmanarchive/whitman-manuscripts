@@ -92,8 +92,6 @@
   <body>
    <pb xml:id="leaf001r" facs="loc_km.00101.jpg" type="recto"/>
    
-   <pb xml:id="leaf002r" facs="loc_ja.00206.jpg" type="recto"/>
-   
    <div type="section">
     <head type="main">SANDS AT SEVENTY.</head>
     
@@ -223,7 +221,7 @@
      </lg>
     
     <addSpan rend="pasteon" place="top" hand="#h02" spanTo="#a006"/>   
-    <pb xml:id="leaf003r" facs="loc_km.00102.jpg" type="recto"/>
+    <pb xml:id="leaf002r" facs="loc_km.00102.jpg" type="recto"/>
     
      <note type="authorial" place="top" hand="#h04">set up &amp; fill out bottom of page 20</note>
     
@@ -238,7 +236,7 @@
      </lg>
     <anchor xml:id="a006"/>
     
-    <metamark target="#a009"><add place="right" hand="#h02">tr to 21st page</add></metamark>
+    <metamark target="#a009" function="transpose"><add place="right" hand="#h02">tr to 21st page</add></metamark>
     
      
      <lg type="poem" xml:id="a009">
@@ -271,19 +269,23 @@
       <l>Once living men&#8212;once resolute courage, aspiration, strength,</l>
       <l>The stepping stones to thee to-day and here, America.</l>
      </lg>
-    <div>
-     <head type="main">THE FIRST DANDELION.</head>
+    
      <lg type="poem">
+      <note type="work_relations" target="xxx.00322" cert="high"/>
+      <head type="main">THE FIRST DANDELION.</head>
+      
       <l>Simple and fresh and fair from winter's close emerging,</l>
       <l>As if no artifice of fashion, business, politics, had ever been,</l>
       <l>Forth from its sunny nook of shelter'd grass&#8212;innocent, golden,<lb/>
        calm as the dawn,</l>
       <l>The spring's first dandelion shows its trustful face.</l>
      </lg>
-    </div>
-    <div>
-     <head type="main">AMERICA.</head>
+   
+     
      <lg type="poem">
+      <note type="work_relations" target="xxx.00323" cert="high"/>
+      <head type="main">AMERICA.</head>
+      
       <l>Centre of equal daughters, equal sons,</l>
       <l>All, all alike endear'd, grown, ungrown, young or old,</l>
       <l>Strong, ample, fair, enduring, capable, rich,</l>
@@ -291,21 +293,23 @@
       <l>A grand, sane, towering, seated Mother,</l>
       <l>Chair'd in the adamant of Time.</l>
      </lg>
-    </div>
-    <metamark target="#a011"><add hand="#h02" place="right">tr to p 22</add></metamark>
-    <div xml:id="a011">
-     <head type="main">TO-DAY AND THEE.</head>
-     <lg type="poem">
+    
+    <metamark target="#a011" function="transpose"><add hand="#h02" place="right">tr to p 22</add></metamark>
+    
+     <lg type="poem" xml:id="a011">
+      <note type="work_relations" target="xxx.00325" cert="high"/>
+      <head type="main">TO-DAY AND THEE.</head>
+      
       <l>The appointed winners in a long-stretch'd game;</l>
-      <l>the course of Time and nations&#8212;Egypt, India, Greece and<lb/>
+      <l>The course of Time and nations&#8212;Egypt, India, Greece and<lb/>
        Rome;</l>
       <l>The past entire, with all its heroes, histories, arts, experiments,</l>
       <l>Its store of songs, inventions, voyages, teachers, books,</l>
       <l>Garner'd for now and thee&#8212;To think of it!</l>
       <l>The heirdom all converged in thee!</l>
      </lg>
-    </div>
-    <note type="authorial" hand="#h02" place="bottom">take in <add place="below" hand="#h04"><metamark function="add" target="#a012">&#8248;</metamark></add><add hand="#h04" place="above" xml:id="a012">from proofs</add> <add hand="#h04" place="inline">"</add>the Calming Thought of all" to fill out this <add hand="#h04" place="above">21st</add> page</note>
+    
+    <note type="authorial" hand="#h02" place="bottom">take in <add place="below" hand="#h04"><metamark function="add" target="#a012">&#8248;</metamark></add><add hand="#h04" place="above" xml:id="a012">from proofs</add> <add hand="#h04">"</add>the Calming Thought of all" to fill out this <add hand="#h04" place="above">21st</add> page</note>
    </div>
    
 </body>
