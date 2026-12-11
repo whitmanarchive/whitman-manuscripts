@@ -6,7 +6,6 @@
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            
             <title level="m" type="main" rend="bracketed">Old Age's lambent Peaks</title>
             <title level="m" type="sub">a machine readable transcription</title>
             <author>Walt Whitman</author>
@@ -15,8 +14,8 @@
             <editor>Matt Cohen</editor>
             <respStmt>
                <resp>Transcription and encoding</resp>
-               
                <persName xml:id="cm">Cynthia Mbagwu</persName>
+               <persName xml:id="km">Kevin McMullen</persName>
             </respStmt>
             <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
             <sponsor>University of Iowa</sponsor>
@@ -28,7 +27,6 @@
             </edition>
          </editionStmt>
          <publicationStmt>
-            
             <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
             <address>
                <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -44,17 +42,12 @@
                   <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
                   (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
             </availability>
-            
-            
             <idno>uva.00164</idno>
          </publicationStmt>
          <notesStmt>
-            <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
+            <note type="project" target="#dat1">This appears to be a fairly late-stage draft, suggesting it was composed sometime in the middle of 1888.</note>
             
-            
-            <note type="work_relations" target="xxx.00375" cert="high">
-               <p></p>
-            </note>
+            <note type="work_relations" target="xxx.00375" cert="high">This manuscript contains a draft of "Old Age's Lambent Peaks," a poem first published in the September 1888 issue of the <hi rend="italic">Century</hi>. It was later included in <hi rend="italic">Good-Bye My Fancy</hi> (1891).</note>
          </notesStmt>
          
          <sourceDesc>
@@ -63,26 +56,25 @@
                
                <title>Old age's lambent peaks</title>  
                
-               <date when="1888" cert="high">1888</date>
+               <date notBefore="1888-04" notAfter="1888-09" cert="high">Mid-1888</date>
                
                <idno type="callno">MSS 3829 (18 Folders)</idno>
                
                <orgName xml:id="uva">Papers of Walt Whitman (MSS 3829), Clifton Waller Barrett Library of American Literature, Albert H. Small Special Collections Library, University of Virginia</orgName>
                
                <note>Transcribed from digital images of the original.</note>
-               
-               <note type="project" target="#rel01">The verso is blank.</note>
             </bibl>
          </sourceDesc>
       </fileDesc>
       <profileDesc>
          <handNotes>
-            <handNote medium="black ink" xml:id="h01" resp="#ww"/>
-            <handNote medium="pencil" xml:id="h02" resp="#ww"/>
+            <handNote medium="black ink" xml:id="h01" resp="#ww" scope="major"/>
+            <handNote medium="pencil" xml:id="h02" resp="#ww" scope="minor"/>
+            <handNote medium="pencil" xml:id="h03" resp="#unk" scope="minor"><name xml:id="unk">Unknown</name></handNote>
          </handNotes>
       </profileDesc>
       <revisionDesc>
-         
+         <change when="2026-12-10" who="#km">proofed</change>
          <change when="2025-10-08" who="#cm">transcribed and encoded</change>
       </revisionDesc>
    </teiHeader>
@@ -93,28 +85,27 @@
          
          <pb xml:id="leaf001r" facs="uva.00164.001.jpg" type="recto"/>
          
-  <lg>
-  <note type="authorial" place="top" rend="circled">Sent to Century accepted—paid</note>
+  <note type="authorial" place="top" rend="circled" hand="#h02">Sent to Century accepted—paid</note>
+         
+         <lg type="poem">
+  <head type="main" rend="underline">Old Age's <del hand="#h01" rend="overstrike">its</del> <subst><del seq="1" rend="overstrike">Mountain</del> <add place="above" seq="2">lambent</add></subst> Peaks.</head>
             
-  <head type="main" rend="underline">Old Age's <del hand="#h01" rend="overstrike"> its</del> <subst hand="#h01"><del seq="1" rend="overstrike">Mountain</del><add place="above" seq="2">Lambent</add></subst> Peak</head>
-            
-  <l>The touch of flame, the illuminating fire, the<lb/> <subst><del hand="#h01" rend="overstrike" seq="1">lofty</del><add hand="#h02" place="above" seq="2">loftiest</add></subst> <del hand="#h01" rend="overstrike">over</del>look at last.</l>
-  <l><subst hand="#h01"><del rend="overstrike" seq="1">On</del><add seq="2" place="above">O'er</add></subst> city, passion, sea,—<subst hand="#h01"><del rend="overstrike" seq="1">on</del> <add seq="2" place="above">—o'er</add></subst> prairie, mountain,<lb/> wood—the earth itself;</l>
-  <l>The airy, <subst hand="#h01"><del rend="overstrike" seq="1">luminous,</del><add seq="2" place="above">different,</add></subst> changing hues of all, in<lb/> falling twilight,</l>
+  <l>The touch of flame, the illuminating fire, the<lb/> <subst hand="#h02"><del rend="overstrike" seq="1">lofty</del> <add hand="#h02" place="above" seq="2">loftiest</add></subst> <del hand="#h01" rend="overstrike">over</del>look at last.</l>
+  <l><subst><del rend="overstrike" seq="1">On</del> <add seq="2" place="above">O'er</add></subst> city, passion, sea,—<subst><del rend="overstrike" seq="1">on</del> <add seq="2" place="above">—o'er</add></subst> prairie, mountain,<lb/> wood—the earth itself;</l>
+  <l>The airy, <subst><del rend="overstrike" seq="1">luminous,</del> <add seq="2" place="above">different,</add></subst> changing hues of all, in<lb/> falling twilight,</l>
   <l>Objects and groups, bearings, faces, reminiscences,</l>
   <l>The calmer sight—the golden setting, clear<lb/> and broad;</l>
-  <l>So much i' the atmosphere, <add hand="#h01" place="below"><metamark function="add" target="#a001">&#8248;</metamark></add><add place="above" hand="#h01" xml:id="a001"><del rend="overstrike">the age,</del></add> the points of view,<lb/> the situation<add hand="#h02">s whence we scan.</add></l>
-  <l>Bro't out by them <subst hand="#h01"><del rend="overstrike" seq="1">at last</del><add seq="2" place="above">alone</add></subst>—so much (perhaps<lb/> the best) unreck'd before,</l>
-  <l>The <subst hand="#h02"><del rend="overstrike" seq="1">best</del><add seq="2" place="above">light</add></subst> indeed 
-     <subst><del hand="#h01" rend="overstrike" seq="1">on</del><add hand="#h02" place="above" seq="2"><del hand="#h02" rend="overstrike" seq="3">by</del><add hand="#h02" place="above">? from <del hand="#h02" rend="overstrike">? of</del></add></add></subst> 
-     them—old age's <del rend="overstrike">its</del> <subst hand="#h01"><del rend="overstrike" seq="1">mountain</del><add seq="2" place="above">lambent</add></subst><lb/> peaks.</l>
-     <byline><hi rend="underline">Walt Whitman</hi></byline>
-            
-           
-            
-            
-            
+  <l>So much i' the atmosphere, <add place="below"><metamark function="add" target="#a001">&#8248;</metamark></add><del rend="overstrike"><add place="above" xml:id="a001">the age,</add></del> the point<add hand="#h02">s</add> of view,<lb/> the situation<add hand="#h02">s whence we scan.</add></l>
+  <l>Bro't out by them <subst><del rend="overstrike" seq="1">at last</del> <add seq="2" place="above">alone</add></subst>—so much (perhaps<lb/> the best) unreck'd before,</l>
+  <l>The <subst hand="#h02"><del rend="overstrike" seq="1">best</del> <add seq="2" place="above">light</add></subst> indeed 
+     <subst><del rend="overstrike" seq="1">on</del> <del hand="#h02" rend="overstrike" seq="3"><add place="above" seq="2">by</add></del> <add hand="#h02" place="above" seq="4">? from <del hand="#h02" rend="overstrike" seq="5">? of</del></add></subst> 
+     them—old age's <del rend="overstrike">its</del> <subst><del rend="overstrike" seq="1">mountain</del> <add seq="2" place="above">lambent</add></subst><lb/> peaks.</l>
+     <signed rend="right"><hi rend="underline">Walt Whitman</hi></signed>
          </lg>
+         
+         <pb xml:id="leaf001v" facs="uva_jc.00275.jpg" type="verso"/>
+         
+         <note type="archival" place="bottom" hand="#h03">B1-6-3829a(83)</note>
       </body>
    </text>
 </TEI>
