@@ -1,22 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?oxygen RNGSchema="http://digitalhumanities.unl.edu/resources/schemas/tei/TEIP5.3.6.0/tei_all.rng" type="xml"?>
 <?oxygen SCHSchema="http://whitmanarchive.org/downloads/whitmanarchive_rules_mss.sch"?>
-
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="yal.00146"> 
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    
     <title level="m" type="main">Walt Whitman's last&#8212;"Good-Bye my Fancy."</title>
     <title level="m" type="sub">a machine readable transcription</title>
     <author>Walt Whitman</author>
     <editor>Kenneth M. Price</editor>
     <editor>Ed Folsom</editor>
-    <editor>Matt Cohen</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
-     
      <persName xml:id="kmh">Kenneth Michael Hoover</persName>
+     <persName xml:id="bb">Brett Barney</persName>
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
     <sponsor>University of Iowa</sponsor>
@@ -28,7 +25,6 @@
     </edition>
    </editionStmt>
    <publicationStmt>
-    
     <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
     <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -39,40 +35,28 @@
                 </address>
     <availability>
      <p>The text of the original document is in the public domain. Subject to certain exceptions, public domain works may be freely copied or used in the creation of derivative works without permission, or authorization, of the former copyright owners.</p>
-     <p>
-      The text encoding was created and/or prepared by the Walt Whitman Archive and is governed by a
-      <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
-      (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
+     <p>The text encoding and editorial notes were created and/or prepared by the <hi rend="italic">Walt Whitman Archive</hi> and are licensed under a <ref target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref> (CC BY 4.0). Any reuse of the material should credit the <hi rend="italic">Walt Whitman Archive</hi>.</p>
     </availability>
-    
-
    <idno>yal.00146</idno>
    </publicationStmt>
    <notesStmt>
-    <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
+    <note type="project" target="#dat1"></note>
     
-     <note type="work_relations" target="xxx.00866" cert="high">
-      <p></p>
-     </note>
+     <note type="work_relations" target="xxx.00866" cert="high"> </note>
    </notesStmt>
-   
    <sourceDesc>
     <bibl>
      <author xml:id="ww">Whitman, Walt</author>
-     
      <title>"Walt Whitman's Last "Good-Bye My Fancy"," holograph manuscript, corrected</title>  
-     
-     <date notBefore="1891-05-25" notAfter="1891-08" cert="high">Between May 25, 1891 and August 1891</date>
-     
+     <date notBefore="1891-05-25" notAfter="1891-08" cert="high" xml:id="dat1">Between May 25, 1891 and August 1891</date>
      <idno type="callno">YCAL MSS 202, box 1, folder 52</idno>
-     
-     <orgName xml:id="yal">Yale Collection of American Literature, Beinecke Rare Book and Manuscript Library</orgName>
+     <orgName xml:id="yal">Walt Whitman Collection. Yale Collection of American Literature, Beinecke Rare Book and Manuscript Library</orgName>
      
      <note>Transcribed from digital images of the original.</note>
       
      <relatedItem type="text" xml:id="rel01" target="yal.00489"/>
      <relatedItem type="document" target="wwa.00652"/>
-     <note type="project" target="#rel01">The letter pasted onto the back from F. A. Hilliard is a price request for Whitman's available copies of Complete Poems signed by himself.</note>
+     <note type="project" target="#rel01">On the reverse is a letter from F. A. Hilliard.</note>
     </bibl>
    </sourceDesc>
 </fileDesc>
