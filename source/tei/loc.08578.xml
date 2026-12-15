@@ -128,8 +128,9 @@
      <l>The brain that shapes, the voice that chants this song.</l>
     </lg>
    
-    
-    <lg type="poem">
+   <metamark function="transpose" target="#tr02"><add hand="#h02" place="left" rend="marked">&lt;</add></metamark>
+   
+    <lg type="poem" xml:id="tr01">
      <note type="work_relations" target="xxx.00340" cert="high"/>
      <head type="main">WITH HUSKY-HAUGHTY LIPS, O SEA!</head>
      
@@ -158,10 +159,11 @@
      <l>And undertones of distant lion roar,</l>
      <l>(Sounding, appealing to the sky's deaf ear&#8212;but now, rapport for<lb/>
       once,</l>
-     <milestone unit="undeclared" rend="horbar-full"/>
-     <cb/>
-     <milestone unit="undeclared" rend="horbar-full"/>
-     <note type="editorial" place="top">26 <hi rend="italic">SANDS AT SEVENTY.</hi></note>
+     
+     <cb rend="vertbar-full"/>
+    
+     <fw><seg rend="left">26</seg> <seg rend="center">SANDS AT SEVENTY.</seg></fw>
+     
      <l>A phantom in the night thy confidant for once,)</l>
      <l>The first and last confession of the globe,</l>
      <l>Outsurging, muttering from thy soul's abysms,</l>
@@ -169,8 +171,9 @@
      <l>Thou tellest to a kindred soul.</l>
     </lg>
 
-    <metamark function="emphasize"><add hand="#h02" place="left" rend="marked">&lt;</add></metamark><head type="main">ELECTION DAY, NOVEMBER, 1884.</head>
-    <lg type="poem">
+    
+    <lg type="poem" xml:id="tr02">
+     <head type="main">ELECTION DAY, NOVEMBER, 1884.</head>
      <l>If I should need to name, O Western World, your powerfulest<lb/>
       scene and show,</l>
      <l>'Twould not be you, Niagara&#8212;nor you, ye limitless prairies&#8212;not<lb/>
@@ -198,7 +201,13 @@
      <l>These stormy gusts and winds waft precious ships,</l>
      <l>Swell'd Washington's, Jefferson's, Lincoln's sails.</l>
     </lg>
- 
+   <listTranspose>
+     <transpose>
+      <ptr target="#tr02"/>
+      <ptr target="#tr01"/>
+     </transpose>
+    </listTranspose>
+   
     <head type="main">DEATH OF GENERAL GRANT.</head>
     <lg>
      <l>As one by one withdraw the lofty actors,</l>
