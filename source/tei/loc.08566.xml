@@ -6,18 +6,15 @@
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    
-    <title level="m" type="main" rend="bracketed">Robert Burns as Poet and Person.</title>
+    <title level="m" type="main">Robert Burns as Poet and Person.</title>
     <title level="m" type="sub">a machine readable transcription</title>
     <author>Walt Whitman</author>
     <editor>Kenneth M. Price</editor>
     <editor>Ed Folsom</editor>
-    <editor>Matt Cohen</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
-     
-
      <persName xml:id="ja">JC Andrews</persName>
+     <persName xml:id="km">Kevin McMullen</persName>
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
     <sponsor>University of Iowa</sponsor>
@@ -29,7 +26,6 @@
     </edition>
    </editionStmt>
    <publicationStmt>
-    
     <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
     <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -45,17 +41,13 @@
       <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
       (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
     </availability>
-    
-
    <idno>loc.08566</idno>
    </publicationStmt>
    <notesStmt>
     <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
     
     
-     <note type="work_relations" target="xxx." cert="high">
-      <p></p>
-     </note>
+     <note type="work_relations" target="xxx." cert="high"></note>
    </notesStmt>
    
    <sourceDesc>
@@ -66,14 +58,11 @@
 
      <date when="1886" cert="high">1886</date>
      
-     <idno type="callno">series: Literary File, 1841-1919
-      mss18630, box 34; reel 22</idno>
+     <idno type="callno">mss18630, box 34</idno>
      
-
      <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
      
      <note>Transcribed from digital images of the original.</note>
-      
     </bibl>
     
     <bibl xml:id="source1">
@@ -139,22 +128,19 @@
      <title>The Odyssey, Book VIII</title>
      <date>1726</date>
     </bibl>
-    
-    
    </sourceDesc>
 </fileDesc>
   <profileDesc>
    <handNotes>
-    <handNote medium="letterpress" xml:id="h01" resp="#ww" scope="major"/>
+    <handNote medium="letterpress" xml:id="h01" resp="#unk" scope="major"><name xml:id="unk">Unknown</name></handNote>
     <handNote medium="black ink" xml:id="h02" resp="#ww" scope="minor"/>
-    <handNote medium="pencil" xml:id="h03" resp="#unk" scope="minor"><name xml:id="unk">Unknown</name></handNote>
+    <handNote medium="pencil" xml:id="h03" resp="#unk1" scope="minor"><name xml:id="unk1">Unknown</name></handNote>
     <handNote medium="pencil" xml:id="h04" resp="#ww" scope="minor"/>
-    <handNote medium="blue pencil" xml:id="h05" resp="#unk1" scope="minor"><name xml:id="unk1">Unknown</name></handNote>
+    <handNote medium="blue pencil" xml:id="h05" resp="#unk2" scope="minor"><name xml:id="unk2">Unknown</name></handNote>
    </handNotes>
   </profileDesc>
 <revisionDesc>
- 
-
+ <change when="2026-12-15" who="#km">proofed</change>
  <change when="2026-03-05" who="#ja">transcribed and encoded</change>
 </revisionDesc>
  </teiHeader>
@@ -164,7 +150,15 @@
    
 <div>
    <pb xml:id="leaf001r" facs="loc_ja.00186.jpg" type="recto"/>
+ 
+ <note type="collaborative" place="top" hand="#h03">1</note>
+ 
    <note place="top" type="collaborative" hand="#h03">Gray</note>
+ 
+ <div type="section">
+  
+  <div type="essay">
+   
    <head type="main">ROBERT BURNS AS POET AND PERSON.</head>
  
    <p>
@@ -185,7 +179,7 @@
     warm-blooded, proud-spirited, amative, alimentive, convivial,
     young and early-middle-aged man of the decent-born middle
     classes everywhere and any how. Without the race of which he
-    is a distant specimen, (and perhaps his poems) America and her
+    is a distinct specimen, (and perhaps his poems) America and her
     powerful Democracy could not exist to-day&#8212;could not project
     with unparallel'd historic sway into the future.
    </p>
@@ -194,7 +188,7 @@
     Perhaps the peculiar coloring of the era of Burns needs always
     first to be consider'd. It included the times of the '76-'83 Revolution
     in America, of the French Revolution, and an unparallel'd
-    chaos<del rend="overstrike" hand="#h02" xml:id="d001"><unclear reason="illegible" cert="low" resp="#ja">,</unclear></del><add place="left" hand="#h02"><metamark function="delete" target="#d001">&#948;</metamark></add> developement in Europe and elsewhere. In every department,
+    chaos<del rend="overstrike" hand="#h02" xml:id="d001"><unclear reason="illegible" cert="low" resp="#ja">-</unclear></del><add place="left" hand="#h02"><metamark function="delete" target="#d001">&#948;</metamark></add> developement in Europe and elsewhere. In every department,
     shining and strange names, like stars, some rising, some
     in meridian, some declining&#8212;Voltaire, Franklin, Washington,
     Kant, Goethe, Fulton, Napoleon, mark the era. And while so
@@ -222,7 +216,7 @@
     Burns, even for its own sake, requires the record of the whole
     and several, with nothing left out? Completely and every point
     minutely told out its fullest, explains and justifies itself&#8212;(as perhaps
-    almost any life does<subst hand="#h02"><del rend="overstrike" seq="1">)</del><del rend="overstrike" seq="2">.</del><add place="left" xml:id="e001" seq="3">.)<metamark target="#e001" function="emphasize">/</metamark></add></subst> He is very close to the earth. He
+    almost any life does<subst hand="#h02"><del rend="overstrike" seq="1">).</del><add place="left" xml:id="e001" seq="2">.)<metamark target="#e001" function="emphasize">/</metamark></add></subst> He is very close to the earth. He
     pick'd up his best words and tunes directly from the Scotch home-singers,
     but tells Thomson they would not please his, <subst hand="#h02"><del rend="overstrike" seq="3">T'<del rend="overstrike" seq="1"><unclear reason="illegible" cert="low" resp="#ja">s</unclear></del><add place="right" xml:id="e002" seq="2">s,<metamark target="#e002" function="emphasize">/</metamark></add></del><add place="right" seq="4"><hi rend="tripleUnderline">T</hi>'s,</add></subst>
     "learn'd lugs," adding, "I call them simple&#8212;you would pronounce
@@ -245,7 +239,7 @@
    galaxies, of the old world&#8212;and fairly inquiring and suggesting
    what out of these myriads he too may be to the Western Republic.
    In the first place no poet on record so fully bequeaths his own
-   personal magnetism,<ref xml:id="r1" target="#n1"><metamark function="link">*</metamark></ref> nor illustrates more pointedly how one's <add place="right" hand="#h02" xml:id="e005">mind the note &#9757;<metamark function="emphasize" target="#e005">/</metamark></add>
+   personal magnetism,* nor illustrates more pointedly how one's <note type="authorial" place="right" hand="#h02">mind the note &#9757;</note>
    verses, by time and reading, can so curiously fuse with the versifier's
    own life and death, and give final light and shade to all.
    </p>
@@ -1785,7 +1779,7 @@
     </p>
     
     <note hand="#h03" place="bottom">End of article</note>
-   </div>
+   </div></div>
    
    
 </body>
