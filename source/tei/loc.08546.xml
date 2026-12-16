@@ -2,7 +2,7 @@
 <?oxygen RNGSchema="http://digitalhumanities.unl.edu/resources/schemas/tei/TEIP5.3.6.0/tei_all.rng" type="xml"?>
 <?oxygen SCHSchema="http://whitmanarchive.org/downloads/whitmanarchive_rules_mss.sch"?>
 
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="loc.08456">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="loc.08546">
  <teiHeader>
   <fileDesc>
    <titleStmt>
@@ -12,12 +12,10 @@
     <author>Walt Whitman</author>
     <editor>Kenneth M. Price</editor>
     <editor>Ed Folsom</editor>
-    <editor>Matt Cohen</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
-     
-
      <persName xml:id="cm">Cynthia Mbagwu</persName>
+     <persName xml:id="km">Kevin McMullen</persName>
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
     <sponsor>University of Iowa</sponsor>
@@ -29,7 +27,6 @@
     </edition>
    </editionStmt>
    <publicationStmt>
-    
     <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
     <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -45,17 +42,13 @@
       <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
       (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
     </availability>
-    
-
    <idno>loc.08546</idno>
    </publicationStmt>
    <notesStmt>
-    <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
+    <note type="project" target="#dat1">Horace Trauble notes that on <ref target="med.00002.048">August 31, 1888</ref>, Whitman "[r]eceived second proof of title and contents page" of the volume and was "completely satisfied with both." Since the present proof has corrections, they must have been received and returned shortly before that date, sometime in late August 1888.</note>
     
     
-     <note type="work_relations" target="xxx.00460" cert="high">
-      <p></p>
-     </note>
+     <note type="work_relations" target="xxx.00460" cert="high">A corrected prooff of the title page of <hi rend="italic">November Boughs</hi> (1888).</note>
    </notesStmt>
    
    <sourceDesc>
@@ -64,13 +57,11 @@
      
      <title>November Boughs ( 1888 ); Proofs; Galley proofs (Container 23)</title>  
      
-
-     <date notBefore="1844" notAfter="1919" cert="high"></date>
+     <date notBefore="1888-08-15" notAfter="1888-08-31" cert="high">Late August 1888</date>
      
      <idno type="callno">mss18630</idno>
      
-
-     <orgName xml:id="loc">he Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
+     <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
      
      <note>Transcribed from digital images of the original.</note>
       
@@ -79,29 +70,59 @@
 </fileDesc>
   <profileDesc>
    <handNotes>
-    <handNote medium="printed type" xml:id="h01" resp="#unk"></handNote>
+    <handNote medium="printed type" xml:id="h01" resp="#unk"><name xml:id="unk">Unknown</name></handNote>
     <handNote medium="black ink" xml:id="h02" resp="#ww"/>
+    <handNote medium="pencil" xml:id="h03" resp="#ww"/>
    </handNotes>
   </profileDesc>
 <revisionDesc>
- 
+ <change when="2026-12-16" who="#km">proofed</change>
  <change when="2026-02-18" who="#cm">transcribed and encoded</change>
 </revisionDesc>
  </teiHeader>
 
  <text type="manuscript">
-  <body>
+ 
 
    <pb xml:id="leaf001r" facs="loc_ja.00148.jpg" type="recto"/>
    
+  <front> 
+   <titlePage>           
+    <titlePart type="main">
+     November<lb/>
+     Boughs
+    </titlePart>
+    
+    <lb/>
+    
+    <titlePart type="byline" xml:id="j001"><add hand="#h02"><metamark function="adjust" target="j001">Ital Caps &amp; one grade<lb/> smaller size</metamark></add><lb/> BY WALT WHITMAN</titlePart>
+    
+    <lb/>
+    
+    <titlePart type="publisher">
+     PHILADELPHIA<lb/>
+     DAVID McKAY, 23 S<hi rend="smallcaps">OUTH</hi> N<hi rend="smallcaps">INTH</hi> S<hi rend="smallcaps">TREET</hi><lb/>
+     1888
+    </titlePart>        
+   </titlePage> 
+   
+   <pb xml:id="leaf001v" facs="loc_ja.00149.jpg" type="verso"/>
+   
+   <addSpan hand="#h03" spanTo="#a001"/>
+   <milestone unit="undeclared" rend="horbar-short-center"/>
+   <docImprint><del rend="overstrike" hand="#h03">Copyright,</del><lb/> Copyright, 1888, by<lb/> Walt Whitman.</docImprint>
+   <milestone unit="undeclared" rend="horbar-short-center"/>
+   <anchor xml:id="a001"/>
+  </front>
+  
+  <body><!-- to create valid TEI -->
+   <ab/>
+  </body>
    
    
-   <head>november Boughs</head>
-   <note></note>
+  
    
-<!--  EDIT THE VALUE OF THE @FACS TO CORRESPOND WITH THE NAME OF THE VERSO IMAGE  -->
-   <pb xml:id="leaf001v" facs="duk_nhg.00754_large.jpg" type="verso"/>
    
-</body>
+   
 </text>
 </TEI>

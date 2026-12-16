@@ -6,18 +6,15 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                
                 <title level="m" type="main" rend="bracketed">Good-Bye My Fancy title page</title>
                 <title level="m" type="sub">a machine readable transcription</title>
                 <author>Walt Whitman</author>
                 <editor>Kenneth M. Price</editor>
                 <editor>Ed Folsom</editor>
-                <editor>Matt Cohen</editor>
                 <respStmt>
                     <resp>Transcription and encoding</resp>
-                    
                     <persName xml:id="sd">Sarah Danielson</persName>
-                    
+                    <persName xml:id="km">Kevin McMullen</persName>
                 </respStmt>
                 <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
                 <sponsor>University of Iowa</sponsor>
@@ -29,7 +26,6 @@
                 </edition>
             </editionStmt>
             <publicationStmt>
-                
                 <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
                 <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -45,16 +41,12 @@
                         <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
                         (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
                 </availability>
-                
-                
                 <idno>loc.08514</idno>
             </publicationStmt>
             <notesStmt>
-                <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
+                <note type="project" target="#dat1">Whitman has dated the page May 5, 1891, but <ref target="med.00008.082">Horace Traubel's comments</ref> in <hi rend="italic">With Walt Whitman in Camden</hi> suggest that this page was composed on May 3.</note>
                 
-                <note type="work_relations" target="xxx.00459" cert="high">
-                    <p></p>
-                </note>
+                <note type="work_relations" target="xxx.00459" cert="high">A handwritten draft of the title page for <hi rend="italic">Good-Bye My Fancy</hi> (1891).</note>
             </notesStmt>
             
             <sourceDesc>
@@ -63,46 +55,53 @@
                     
                     <title>Walt Whitman Papers in the Charles E. Feinberg Collection: Oversize, 1844-1952; Literary File; Books; Good-Bye My Fancy ( 1891); Manuscript draft (Container 20)</title>
                     
-                    <date when="1891" cert="high">1891</date>
+                    <date when="1891-05-03" cert="high">May 3, 1891</date>
                     
                     <idno type="callno">mss18630, box OV 2</idno>
                     
-                    <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839-1919, Library of Congress, Washington, D.C.</orgName>
+                    <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
                     
                     <note>Transcribed from digital images of the original.</note>
-                    
                 </bibl>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
             <handNotes>
-                <handNote medium="letterpress" xml:id="h01" resp="#unk"><name xml:id="unk">Unknown</name></handNote>
-                <handNote medium="black ink" xml:id="h02" resp="#ww"/>
-                <handNote medium="pencil" xml:id="h03" resp="#ww"/>
-                <handNote medium="pencil" xml:id="h04" resp="#unk"/>
-                <handNote medium="blue pencil" xml:id="h05" resp="#unk"/>
-                <handNote medium="red pencil" xml:id="h06" resp="#unk"/>
-                <handNote medium="red ink" xml:id="h07" resp="#ww"/>
+                <handNote medium="black ink" xml:id="h01" resp="#ww" scope="major"/>
+                <handNote medium="blue pencil" xml:id="h02" resp="#ww" scope="minor"/>
             </handNotes>
         </profileDesc>
         <revisionDesc>
-            
+            <change when="2026-12-16" who="#km">proofed</change>
             <change when="2026-04-01" who="#sd">transcribed and encoded</change>
-            
         </revisionDesc>
     </teiHeader>
     
     <text type="manuscript">
+        
+        <pb xml:id="leaf001r" facs="loc_ja.00099.jpg" type="recto"/>
+        
+        <front> 
+            <titlePage>           
+                <titlePart type="main">
+                    Good&#11840;Bye<lb/> My Fancy
+                </titlePart>
+                
+                <lb/>
+                
+                <titlePart type="sub">
+                    2<hi rend="superscript">d</hi> Annex to <subst><del rend="overstrike" seq="1">L of G.</del> <add place="above" seq="2">Leaves of Grass</add></subst>
+                </titlePart>
+            </titlePage>
+        </front>
+        
+        <note type="authorial" hand="#h02" place="bottom">5/5/91</note>
+        
+        <pb xml:id="leaf001v" type="verso"/>
+        
         <body>
-            
-            <pb xml:id="leaf001r" facs="loc_ja.00099.jpg" type="recto"/>
-            
-            <head type="main" hand="#h02">Good-Bye My Fancy</head>
-            
-            <head type="sub" hand="#h02">2<hi rend="superscript">d</hi> Annex to <subst hand="#h02"><del rend="overstrike" seq="1">L of G.</del><add place="above" seq="2">Leaves of Grass</add></subst></head>
-            
-            <note type="collaborative" hand="#h05" place="bottom">5/5/91</note>
-            
+            <ab/><!-- to make valid TEI -->
         </body>
+        
     </text>
 </TEI>
