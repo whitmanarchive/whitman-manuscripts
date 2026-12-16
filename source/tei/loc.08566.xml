@@ -44,9 +44,9 @@
    <idno>loc.08566</idno>
    </publicationStmt>
    <notesStmt>
-    <note type="project" target="#dat1">Whitman received, reviewed, and sent back corrected proof pages for <hi rend="italic">November Boughs</hi> in batches. According to Horace Traubel, Whitman began receiving proofs of the "Sands at Seventy" section on <ref target="med.00001.068">June 4, 1888</ref>. These corrections were therefore made sometime after that date, likely still in June 1888. The next batch of proofs that Whitman sent can be seen <ref target="loc.08578">here</ref>. Images of the versos, apart from that of leaf 7, are not currently available.</note><!-- THIS NEEDS TO BE UPDATED. KM -->    
+    <note type="project" target="#dat1">Whitman received, reviewed, and sent back corrected proof pages for <hi rend="italic">November Boughs</hi> in batches. According to Horace Traubel, Whitman had submitted most of the copy for the book by <ref target="med.00001.072">June 8, 1888</ref>. By <ref target="med.00002.011">July 25</ref>, Whitman had received page proofs of pages 105 to 108, which is the section of <hi rend="italic">November Boughs</hi> immediately following the text of the present galleys. The corrections on these pages were therefore made sometime between those two dates, in June or July 1888. Images of the versos, apart from that of leaf 7, are not currently available.</note>  
     
-     <note type="work_relations" target="xxx.00460" cert="high">Corrected galley proofs of a portion of the prose section of <hi rend="italic">November Boughs</hi> (1888). </note>
+     <note type="work_relations" target="xxx.00460" cert="high">Corrected galley proofs of a portion of the prose section of <hi rend="italic">November Boughs</hi> (1888).</note>
    </notesStmt>
    
    <sourceDesc>
@@ -55,7 +55,7 @@
      
      <title>Walt Whitman Papers in the Charles E. Feinberg Collection: Literary File, 1841-1919; Prose, 1841-1892; 1886; “Robert Burns as Poet and Person,” North American Review, galley proofs</title>  
 
-     <date when="1888-06" cert="high">June 1888</date><!-- update this if needed. KM -->
+     <date notBefore="1888-06-08" notAfter="1888-07-25" cert="high">June or July 1888</date>
      
      <idno type="callno">mss18630, box 34</idno>
      
@@ -1676,28 +1676,29 @@
     <p>
      It doesn't seem much like Sunday, to-day, on board the boat.
      The passengers are amusing themselves in various ways; or rather
-     trying to amus themselves, for it seems rather dull work with
+     trying to amuse themselves, for it seems rather dull work with
      most of them. We have as before a pretty full complement.
     </p>
     <anchor xml:id="d015"/>
     
     <p>
-     About 5 o'clock <subst hand="#h04"><del rend="overstrike" seq="1">this</del><add place="right" seq="2">one</add></subst> afternoon I heard the cry of "a woman
+     About 5 o'clock <subst hand="#h04"><del rend="overstrike" seq="1">this</del> <add place="right" seq="2">one</add></subst> afternoon I heard the cry of "a woman
      overboard." It proved to be a crazy lady, who had become so
      from the loss of her son a couple of weeks before. The small
      boat put off, and succeeded in picking her up, though she had
      been in the water 15 minutes. She was dead. Her husband was
      on board. They went off at the next stopping place. While
      she lay in the water she probably recover'd her reason, as she
-    </p>
+
+
+     <pb xml:id="leaf018v" type="verso"/>
     
     <pb xml:id="leaf019r" facs="loc_ja.00205.jpg" type="recto"/>
     
     <note hand="#h03" type="collaborative" place="top">26</note>
     
     <note place="top" hand="#h03" type="collaborative">George</note>
-    
-    <p>
+
      toss'd up her arms and lifted her face toward the boat.
     </p>
     
@@ -1725,18 +1726,18 @@
      were on the river above. Detroit seem'd to me a pretty place
      and thrifty. I especially liked the looks of the Canadian shore
      opposite and of the little village of Windsor, and, indeed, all
-     along the banks of the river. From the shrubbery an dthe neat
+     along the banks of the river. From the shrubbery and the neat
      appearance of some of the cottages, I think it must have been
      settled by the French. While I now write we can see a little
-     distance ahead the scene of the batter between Perry's fleet and
-     the British during hte last war with England. The lake looks to
+     distance ahead the scene of the battle between Perry's fleet and
+     the British during the last war with England. The lake looks to
      me a fine sheet of water. We are having a beautiful day.
     </p>
     
     <p>
      June 12.&#8212;We stopt last evening at Cleveland, and though it
      was dark, I took the opportunity of rambling about the place;
-     went up in the heart of the city and back o what appear'd to be
+     went up in the heart of the city and back to what appear'd to be
      the court-house. The streets are unusually wide, and the buildings
      appear to be substantial and comfortable. We went down
      through Main Street and found, some distance along, several
@@ -1772,9 +1773,12 @@
      but I pass'd it by. Next morning I started down the Hudson
      in the <add place="below" hand="#h03"><metamark target="#a026">&#8248;</metamark></add><add place="left" hand="#h03" rend="circled" xml:id="a026">"</add>Alida;<add place="below" hand="#h03"><metamark target="#a027">&#8248;</metamark></add><add place="left" hand="#h03" rend="circled" xml:id="a027">"</add> arriv'd safely in New York that evening.
     </p>
-    
-    <note hand="#h03" place="bottom">End of article</note>
-   </div></div>
+    </div>
+   </div>
+   
+   <note hand="#h03" place="bottom" type="collaborative">End of article</note>
+   
+   <pb xml:id="leaf019v" type="verso"/>
    
    
 </body>
