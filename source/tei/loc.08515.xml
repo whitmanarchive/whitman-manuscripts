@@ -26,7 +26,6 @@
                 </edition>
             </editionStmt>
             <publicationStmt>
-                
                 <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
                 <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -70,35 +69,50 @@
             <handNotes>
                 <handNote medium="letterpress" xml:id="h01" resp="#unk"><name xml:id="unk">Unknown</name></handNote>
                 <handNote medium="black ink" xml:id="h02" resp="#ww"/>
-                <handNote medium="pencil" xml:id="h03" resp="#ww"/>
-                <handNote medium="pencil" xml:id="h04" resp="#unk"/>
-                <handNote medium="blue pencil" xml:id="h05" resp="#unk"/>
-                <handNote medium="red pencil" xml:id="h06" resp="#unk"/>
-                <handNote medium="red ink" xml:id="h07" resp="#ww"/>
+                <handNote medium="pencil" xml:id="h03" resp="#unk1"><name xml:id="unk1">Unknown</name></handNote>
             </handNotes>
         </profileDesc>
         <revisionDesc>
-           
+           <change when="2026-12-16" who="#km">proofed</change>
             <change when="2026-04-06" who="#sd">transcribed and encoded</change>
-            
         </revisionDesc>
     </teiHeader>
     
     <text type="manuscript">
+        
+        <pb xml:id="leaf001r" facs="loc_ja.00100.jpg" type="recto"/>
+        
+        <front> 
+            <titlePage>           
+                <titlePart type="main">
+                    Good-Bye<lb/> My Fancy
+                </titlePart>
+                
+                <lb/>
+                
+                <titlePart type="sub">
+                    2<hi rend="smallcaps">D</hi> A<hi rend="smallcaps">NNEX TO</hi> L<hi rend="smallcaps">EAVES OF</hi> G<hi rend="smallcaps">RASS</hi>.
+                </titlePart>
+            </titlePage>
+    
+        
+        <lb/>
+        
+        <addSpan hand="#h02" spanTo="#a001"/>
+        <titlePart type="publisher">
+            David McKay, publisher,<lb/>
+            Philadelphia,<lb/>
+            1891.
+        </titlePart>     
+        <anchor xml:id="a001"/>
+      </front>
+        <note type="collaborative" hand="#h03" place="bottom">2 Proof</note>
+        
+        <pb xml:id="leaf001v" type="verso"/>
+        
         <body>
-            
-            <pb xml:id="leaf001r" facs="loc_ja.00100.jpg" type="recto"/>
-            
-            <head type="main">Good-Bye My Fancy</head>
-            
-            <head type="sub">2nd Annex to Leaves of Grass.</head>    
-            
-            <note type="authorial" hand="#h02" place="bottom" xml:id="j001">David McKay, Publisher, Philadelphia, 1891.<note type="collaborative" hand="#h04" place="right" target="#j001">)</note></note>
-            
-            <note type="collaborative" hand="#h04" place="bottom">2 proof</note>
-            
-            
-             
+            <ab/><!-- to make valid TEI -->
         </body>
+        
     </text>
 </TEI>
