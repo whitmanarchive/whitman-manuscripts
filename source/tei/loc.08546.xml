@@ -82,19 +82,45 @@
  </teiHeader>
 
  <text type="manuscript">
-  <body>
+ 
 
    <pb xml:id="leaf001r" facs="loc_ja.00148.jpg" type="recto"/>
    
-   <head>November<lb/> Boughs</head>
-   
-   <metamark function="adjust" target="j001"><add hand="#h02">Ital Caps &amp; one grade<lb/> smaller size</add></metamark>
-   
-   <byline xml:id="j001">BY WALT WHITMAN</byline>
-  
+  <front> 
+   <titlePage>           
+    <titlePart type="main">
+     November<lb/>
+     Boughs
+    </titlePart>
+    
+    <metamark function="adjust" target="j001"><add hand="#h02">Ital Caps &amp; one grade<lb/> smaller size</add></metamark>
+    
+    <titlePart type="byline" xml:id="j001">BY WALT WHITMAN</titlePart>
+    
+    <titlePart type="publisher">
+     PHILADELPHIA<lb/>
+     DAVID McKAY, 23 S<hi rend="smallcaps">OUTH</hi> N<hi rend="smallcaps">INTH</hi> S<hi rend="smallcaps">TREET</hi><lb/>
+     1888
+    </titlePart>        
+   </titlePage> 
    
    <pb xml:id="leaf001v" facs="loc_ja.00149.jpg" type="verso"/>
    
-</body>
+   <addSpan hand="#h03" spanTo="#a001"/>
+   <milestone unit="undeclared" rend="horbar-short-center"/>
+   <docImprint><del rend="overstrike" hand="#h03">Copyright,</del><lb/> Copyright, 1888, by<lb/> Walt Whitman.</docImprint>
+   <milestone unit="undeclared" rend="horbar-short-center"/>
+   <anchor xml:id="a001"/>
+  </front>
+  
+  <body><!-- to create valid TEI -->
+   <ab/>
+  </body>
+   
+   
+  
+   
+   
+   
 </text>
 </TEI>
