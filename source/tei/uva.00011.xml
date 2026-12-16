@@ -29,7 +29,6 @@
                 </edition>
             </editionStmt>
             <publicationStmt>
-                
                 <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
                 <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -45,17 +44,15 @@
                 <idno>uva.00011</idno>
             </publicationStmt>
             <notesStmt>
-                <note type="project" target="#dat1"></note>
-                <note type="work_relations" target="xxx.00366" cert="high">
-                    
-                </note>
+                <note type="project" target="#dat1">Whitman's note at the bottom indicates that he sent the poem to the editor at the <hi rend="italic">Herald</hi> on March 17, 1888. This manuscript was probably written not long before that date.</note>
+                <note type="work_relations" target="xxx.00366" cert="high">This manuscript is a partial draft (title and headnote) of the poem "Orange Buds by Mail From Florida," which was first published in the <hi rend="italic">New York Herald</hi> on 19 March 1888.</note>
             </notesStmt>
             
             <sourceDesc>
                 <bibl>
                     <author xml:id="ww">Whitman, Walt</author>
                     <title>"Orange Buds by Mail from Florida, " [ca. 1887]</title>  
-                    <date when="1887" cert="high">1887</date>
+                    <date when="1887" cert="high" xml:id="dat1">1887</date>
                     <idno type="callno">#3829-a, box 1, folder 71</idno>
                     <orgName xml:id="uva">Papers of Walt Whitman (MSS 3829), Clifton Waller Barrett Library of American Literature, Albert H. Small Special Collections Library, University of Virginia</orgName>
                     <note>Transcribed from digital images of the original.</note>
@@ -64,15 +61,12 @@
         </fileDesc>
         <profileDesc>
             <handNotes>
-                <handNote medium="pencil" xml:id="h01" resp="#ww"/>
-                <handNote medium="black ink" xml:id="h02" resp="#ww"/>
-                <handNote medium="black ink" xml:id="h03" resp="#unk"><name xml:id="unk">Unknown</name></handNote>
-                <handNote medium="pencil" xml:id="h04" resp="#unk1"><name xml:id="unk1">Unknown</name></handNote>
+                <handNote medium="pencil" xml:id="h01" resp="#ww" scope="major"/>
+                <handNote medium="black ink" xml:id="h02" resp="#ww" scope="minor"/>
             </handNotes>
         </profileDesc>
         <revisionDesc>
-            
-            
+            <change when="2026-12-16" who="#bb">separated into uva.00001, uva.00011, and uva.00012; proofed</change>
             <change who="#ja" when="2025-10-02" >transcribed and encoded</change>
             <change who="#nhg" when="2016-05-02">converted to P5</change>
             <change who="#bb" when="2016-02-12"/>
@@ -80,25 +74,22 @@
             <change who="#kt" when="2004-08-28">transcribed and encoded first leaf</change>
         </revisionDesc>
     </teiHeader>
-    
     <text type="manuscript">
         <body>
-            
             <pb xml:id="leaf001r" facs="uva.00165.003.jpg" type="recto"/>
+            <lg type="poem">
             <head type="main" rend="underline">Orange Buds by Mail from Florida</head>
-            <note type="authorial" hand="#h01" place="inline">[Voltaire closed a famous argument by
-                <subst><del rend="overstrike" seq="1">saying</del><add place="above" seq="2">claiming</add></subst> that a ship of war and the
+            <note type="textual" hand="#h01">[Voltaire closed a famous argument by
+                <subst><del rend="overstrike" seq="1">saying</del> <add place="above" seq="2">claiming</add></subst> that a ship of war and the
                 grand opera were <del rend="overstrike">the most signal</del>
-                proofs <add place="below"><metamark target="#a001" function="add">&#8248;</metamark></add><add place="above" xml:id="a001">enough</add> of civilization's <add place="below"><metamark target="#a002" function="add">&#8248;</metamark></add><add place="above" xml:id="a002">and France's</add> <del rend="overstrike">height</del>
-                progress his <subst><del rend="overstrike" seq="1">day</del><del rend="overstrike" seq="3"><add place="above" seq="2">time</add></del><add place="below" seq="4" hand="#h02"><metamark target="#a003" function="add">&#8248;</metamark></add><add place="above" seq="4" hand="#h02">day</add></subst>]</note>
+                proofs <add place="below"><metamark target="#a001" function="add">&#8248;</metamark></add><add place="above" xml:id="a001">enough</add> of civilization's <add place="below"><metamark target="#a002" function="add">&#8248;</metamark></add><add place="above" xml:id="a002">and France's</add> <del rend="overstrike">height</del>  progress, his <subst><add place="below" seq="4" hand="#h02"><metamark target="#a003" function="add">&#8248;</metamark></add><add place="above" seq="4" hand="#h02" xml:id="a003">day</add> <del rend="overstrike" seq="1">day</del> <del rend="overstrike" seq="3" hand="#h02"><add place="above" seq="2">time</add></del></subst>]</note>
             <note type="authorial" hand="#h02" rend="circled" place="right">sent to H March 17</note>
+                <l/>   <!-- ADDED TO CREATE VALID TEI -->
+            </lg>
             
             <pb xml:id="leaf001v" facs="uva.00165.004.jpg" type="verso"/>
-            <note type="editorial" hand="#h03" place="top">Walt Whitman,
-                Camden,
-                New Jersey.</note>
             
-            <note hand="#h04" type="archival" place="bottom">b1-7-3829a (81)</note>
+            <note hand="#h04" type="archival" place="right">B1-7-3829a (85)</note>
             
         </body>
     </text>
