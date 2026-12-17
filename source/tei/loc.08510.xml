@@ -216,44 +216,43 @@
    <metamark function="emphasize" rend="circled">2 leads</metamark>
    
    <milestone unit="glued"/>
-   
-   <p hand="#h04">
-    <del rend="overstrike" hand="#h01"><note type="authorial"><del rend="overstrike" hand="#h03">for the preface</del>&#8212;</note>
+   <delSpan rend="hashmark" hand="#h01" spanTo="#d002"/>
+    <note type="authorial" place="top" hand="#h04" rend="circled"><del rend="overstrike" hand="#h03">for the preface</del></note>
      
-    <note type="authorial"><subst><del rend="overstrike"  hand="#h03" seq="1">t</del><add place="inline" hand="#h03" seq="2">T</add></subst>oward la<retrace hand="#h03" cause="emphasize">st</retrace></note>
-    <add place="above" hand="#h03">&#182;<unclear reason="illegible" resp="#ja" cert="low">Put</unclear></add>
+    <note type="authorial" place="top" hand="#h04" rend="circled"><subst rend="overwrite"><del>t</del><add hand="#h03">T</add></subst>oward la<retrace hand="#h03" cause="emphasize">st</retrace></note>
+   
+   <p hand="#h04"><add place="above" hand="#h03"><metamark function="emphasize">&#182;</metamark> But</add> <del rend="overstrike">I th</del> It seems as though I have
+    <subst><del rend="overstrike" seq="1">said enough</del> <add place="above" seq="2">given sufficient</add></subst>&#8212;<del rend="overstrike">even</del> <del rend="overstrike" hand="#h01">if&#8212;a few</del> <add hand="#h03" place="above">&#8212;furnished <del rend="overstrike" hand="#h03">have given</del></add></p>
+    <anchor xml:id="d002"/>
     
-    <del rend="overstrike">I th</del> It seems as though I have
-    said enough&#8212;even if&#8212;a fine
-    <add place="below" hand="#h01"><metamark target="#a026" function="add">&#8248;</metamark></add></del><add place="above" xml:id="a026" hand="#h01">&#182;Haven't I given</add>specimen clues if no more<subst hand="#h01"><del rend="overstrike" seq="1">.</del><add place="inline" seq="2"></add></subst> At
-    any rate <retrace cause="emphasize" hand="#h01"><del rend="overstrike">what</del></retrace> I have written
-    <retrace hand="#h01"><del rend="overstrike">has wearied me long</del></retrace> <del rend="overstrike" hand="#h01"><add place="above" hand="#h01"><unclear reason="illegible" resp="#ja" cert="low">is</unclear></add></del> enough to weary
-    <subst><del rend="overstrike" hand="#h01" seq="1">me</del><add place="above" hand="#h03" seq="2">myself</add></subst><retrace hand="#h01" cause="emphasize">&#8212;</retrace>and I will dispatch it to the
-    printer<add place="inline" hand="#h01">s</add><subst hand="#h01"><del rend="overstrike" seq="1">.</del> <add place="below" seq="2"><metamark target="#a027" function="add">&#8248;</metamark></add><add place="above" seq="3" xml:id="a027">and cease.</add></subst> <subst><del rend="overstrike" hand="#h02" seq="1">But</del><del rend="overstrike" hand="#h01" seq="3"><add place="above" hand="#h02" seq="2">Yet</add></del></subst> how much&#8212;how
+    <addSpan spanTo="#a028" hand="#h01" rend="pasteon" place="right"/>
+    
+    <metamark function="emphasize" rend="circled">2 leads</metamark>
+   
+   <metamark function="emphasize">&#182;</metamark>
+    
+    <p>Essentially my <add place="below" rend="marked"><metamark target="#a029" function="add">&#8248;</metamark></add><add place="above" xml:id="a029">own printed</add> records, all my
+     volumes, are doubtless <add place="below"><metamark target="#a030" function="add">&#8248;</metamark></add><add place="above" xml:id="a030">but</add> off-hand utterance,
+     f'm <del rend="overstrike">my</del> <hi rend="tripleUnderline">P</hi>ersonality <del rend="overstrike">mainly more or
+      less</del> spontaneous following implicitly
+     the <del rend="overstrike"><unclear reason="illegible" cert="high" resp="#km">inter</unclear> interior invisible</del> inscrutible
+     command <add place="below"><metamark target="#a032" function="add" rend="marked circled">&#8248;</metamark></add><add place="left" xml:id="a032" rend="circled">dominated by that <hi rend="tripleUnderline">P</hi>ersonality, vaguely even if decidedly,</add> and <add place="below"><metamark target="#a031" function="add">&#8248;</metamark></add><add place="above" xml:id="a031">with</add> little or nothing of plan,
+     art, erudition, &amp;c. If I have chosen to
+     hold the reins, the mastery, it has <add place="below"><metamark target="#a033" function="add">&#8248;</metamark></add><add place="above" xml:id="a033">mainly</add> been
+     to give the way, the power, the road, to the
+     invisible steeds. (I wanted to see <add place="below"><metamark target="#a034" function="add">&#8248;</metamark></add><add place="above" xml:id="a034">how</add> a Person
+     of America, the last half of the 19th Century,
+     w'd appear, put <add place="below"><metamark target="#a035" function="add">&#8248;</metamark></add><add place="above" xml:id="a035">quite freely, and fairly</add> in honest type.)
+    </p>
+    <anchor xml:id="a028"/>
+    
+    <p><add place="below" hand="#h01"><metamark target="#a026" function="add">&#8248;</metamark></add><add place="above" xml:id="a026" hand="#h01"><metamark function="emphasize">&#182;</metamark> Haven't I given</add> specimen clues if no more<subst hand="#h01" rend="overwrite"><del>.</del><add>?</add></subst> At
+    any rate <del rend="overstrike" hand="#h01"><del rend="overstrike">what</del></del> I have written
+    <del rend="overstrike" hand="#h01"><del rend="overstrike">has wearied me</del></del> <del rend="overstrike" hand="#h01"><del hand="#h03" rend="overstrike">long</del></del> <del rend="overstrike" hand="#h01"><add place="above" hand="#h01">is</add></del> enough to weary
+    <subst><del rend="overstrike" hand="#h01" seq="1">me</del> <add place="above" hand="#h03" seq="2">myself</add></subst><retrace hand="#h01" cause="emphasize">&#8212;</retrace>and I will dispatch it to the
+    printer<add hand="#h01">s</add><del rend="overstrike" hand="#h01">.</del> <add place="below" hand="#h01"><metamark target="#a027" function="add">&#8248;</metamark></add><add place="above" xml:id="a027" hand="#h01">and cease.</add> <subst><del rend="overstrike" hand="#h02" seq="1">But</del> <del rend="overstrike" hand="#h01" seq="3"><add place="above" seq="2">Yet</add></del></subst> how much&#8212;how
     many topics of the greatest point and
-    cogency<subst hand="#h01"><del rend="overstrike" seq="1">&#8212;</del><add place="below" seq="2">,</add></subst>I am leaving untouched!
-   </p>
-   
-   <addSpan spanTo="#a028" hand="#h01" rend="circled"/>
-   
-   <metamark function="adjust" rend="circled">2 leads</metamark>
-   
-   <p>
-    &#182;Essentially my <add place="below" rend="marked"><metamark target="#a029" function="add">&#8248;</metamark></add><add place="above" xml:id="a029">own printed</add> records, all my
-    volumes, are doubtless <add place="below"><metamark target="#a030" function="add">&#8248;</metamark></add><add place="above" xml:id="a030">but</add> off-hand utterance,
-    I'm <del rend="overstrike">my</del> <hi rend="tripleUnderline">P</hi>ersonality <del rend="overstrike">mainly more or
-    less</del> spontaneous following implicitly
-    the <del rend="overstrike"><unclear reason="illegible" cert="low" resp="#ja">outer</unclear> interior invisible</del> inscrutible
-    command <add place="below"><metamark target="#a032" function="add" rend="marked circled">&#8248;</metamark></add><add place="above" xml:id="a032">dominated by that <hi rend="tripleUnderline">P</hi>ersonality, vaguely even if decidedly,</add> and <add place="below"><metamark target="#a031" function="add">&#8248;</metamark></add><add place="above" xml:id="a031">with</add> little or nothing of plan,
-    art, eradition, &amp;e. If I have chosen to
-    hold the reins, the mastery, it has <add place="below"><metamark target="#a033" function="add">&#8248;</metamark></add><add place="above" xml:id="a033">mainly</add> been
-    to give the way, the power, the road, to the
-    invisible steeds. (I wanted to see <add place="below"><metamark target="#a034" function="add">&#8248;</metamark></add><add place="above" xml:id="a034">how</add> a Person
-    of America, the last half of the 19th Century,
-    w'd appear, put <add place="below"><metamark target="#a035" function="add">&#8248;</metamark></add><add place="above" xml:id="a035">quite freely, and fairly</add> in honest type.)
-   </p>
-   <anchor xml:id="a028"/>
-   
+    cogency<subst hand="#h01"><add seq="2">,</add><del rend="overstrike" seq="1">&#8212;</del></subst> I am leaving untouched!</p>
 </body>
 </text>
 </TEI>
