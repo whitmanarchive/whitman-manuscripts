@@ -44,15 +44,15 @@
                 <idno>uva.00011</idno>
             </publicationStmt>
             <notesStmt>
-                <note type="project" target="#dat1">Whitman's note at the bottom indicates that he sent the poem to the editor at the <hi rend="italic">Herald</hi> on March 17, 1888. This manuscript was probably written not long before that date.</note>
-                <note type="work_relations" target="xxx.00366" cert="high">This manuscript is a partial draft (title and headnote) of the poem "Orange Buds by Mail From Florida," which was first published in the <hi rend="italic">New York Herald</hi> on 19 March 1888.</note>
+                <note type="project" target="#dat1">Whitman's note at the bottom indicates that he sent the poem to the editor of the <hi rend="italic">Herald</hi> on March 17, 1888. This manuscript was probably written not long before that date.</note>
+                <note type="work_relations" target="xxx.00366" cert="high">This manuscript is a partial draft (title and headnote) of the poem "Orange Buds by Mail From Florida," which was first published in the <hi rend="italic">New York Herald</hi> on 19 March 1888. It was later included in <hi rend="italic">November Boughs</hi> (1888) and subsequent issues of <hi rend="italic">Leaves of Grass</hi>.</note>
             </notesStmt>
             
             <sourceDesc>
                 <bibl>
                     <author xml:id="ww">Whitman, Walt</author>
                     <title>"Orange Buds by Mail from Florida, " [ca. 1887]</title>  
-                    <date when="1887" cert="high" xml:id="dat1">1887</date>
+                    <date notBefore="1888-01-01" notAfter="1888-03-17" cert="high" xml:id="dat1">Between January and March 1888</date>
                     <idno type="callno">#3829-a, box 1, folder 71</idno>
                     <orgName xml:id="uva">Papers of Walt Whitman (MSS 3829), Clifton Waller Barrett Library of American Literature, Albert H. Small Special Collections Library, University of Virginia</orgName>
                     <note>Transcribed from digital images of the original.</note>
@@ -63,6 +63,7 @@
             <handNotes>
                 <handNote medium="pencil" xml:id="h01" resp="#ww" scope="major"/>
                 <handNote medium="black ink" xml:id="h02" resp="#ww" scope="minor"/>
+                <handNote medium="pencil" xml:id="h03" resp="#unk1" scope="minor"><name xml:id="unk1">Unknown</name></handNote>
             </handNotes>
         </profileDesc>
         <revisionDesc>
@@ -89,7 +90,7 @@
             
             <pb xml:id="leaf001v" facs="uva.00165.004.jpg" type="verso"/>
             
-            <note hand="#h04" type="archival" place="right">B1-7-3829a (85)</note>
+            <note hand="#h03" type="archival" place="right">B1-7-3829a (85)</note>
             
         </body>
     </text>
