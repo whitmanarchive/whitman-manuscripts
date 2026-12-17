@@ -69,8 +69,9 @@
   <profileDesc>
    <handNotes>
     <handNote medium="black ink" xml:id="h01" resp="#ww" scope="major"/>
-    <handNote medium="blue pencil" xml:id="h02" resp="#ww" scope="minor"></handNote>
+    <handNote medium="blue pencil" xml:id="h02" resp="#unk" scope="minor"><name xml:id="unk">Unknown</name></handNote>
     <handNote medium="pencil" xml:id="h03" resp="#ww" scope="major"/>
+    
    </handNotes>
   </profileDesc>
 <revisionDesc>
@@ -81,17 +82,17 @@
 
  <text type="manuscript">
   <body>
-   <!-- metadata done; resume proofing here. KM -->
 
    <pb xml:id="leaf001r" facs="loc_ja.00080.jpg" type="recto"/>
    
-   <note hand="#h02" place="top" type="collaborative">brevier</note>
-   <note type="collaborative" rend="marked"><del rend="overstrike" hand="#h02">noup</del> caps</note>
-   <note type="collaborative" rend="circled">A at end</note>
-   <head type="main" rend="tripleUnderline">
-    Last <subst><del rend="overstrike" seq="1">little</del><add place="above" seq="2">saved</add></subst> items
-   <unclear reason="illegible" resp="#ja" cert="low">from</unclear> a vast batch <subst><add place="below" seq="2"><metamark target="#a001" function="add">&#8284;</metamark></add><add place="above" xml:id="a001" seq="3">left to oblivion.</add> <del rend="overstrike" seq="1">unprinted.</del></subst>
+   <note type="authorial" rend="circled" hand="#h01" place="top">A at end</note>
+   
+   <head type="main" xml:id="j001"><metamark function="adjust" target="#j001"><hi rend="circled"><subst hand="#h02"><del rend="overstrike" seq="1">nonp</del> <add place="left" seq="2">brevier</add></subst> caps</hi></metamark> Last <subst><del rend="overstrike" seq="1">little</del> <add place="above" seq="2">saved</add></subst> items</head>
+   
+    <head type="sub" xml:id="j002"><metamark function="adjust" target="#j002"><hi rend="circled">ital shove to right</hi></metamark> f'm a vast batch <subst><add place="below" seq="2"><metamark target="#a001" function="add">&#8284;</metamark></add><add place="above" xml:id="a001" seq="3">left to oblivion.</add> <del rend="overstrike" seq="1">unprinted.</del></subst>
    </head>
+   
+   
    
    <note place="left" rend="circled" type="collaborative">ital shove to right</note>
    
