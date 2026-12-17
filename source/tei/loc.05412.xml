@@ -6,18 +6,15 @@
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    
-    <title level="m" type="main" rend="bracketed">American National Literature</title>
+    <title level="m" type="main" rend="bracketed">Think a moment what are</title>
     <title level="m" type="sub">a machine readable transcription</title>
     <author>Walt Whitman</author>
     <editor>Kenneth M. Price</editor>
     <editor>Ed Folsom</editor>
-    <editor>Matt Cohen</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
-     
-
      <persName xml:id="ja">JC Andrews</persName>
+     <persName xml:id="km">Kevin McMullen</persName>
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
     <sponsor>University of Iowa</sponsor>
@@ -29,7 +26,6 @@
     </edition>
    </editionStmt>
    <publicationStmt>
-    
     <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
     <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -45,58 +41,47 @@
       <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
       (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
     </availability>
-    
-
    <idno>loc.05412</idno>
    </publicationStmt>
    <notesStmt>
     <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
     
     
-     <note type="work_relations" target="xxx." cert="high">
-      <p></p>
-     </note>
+     <note type="work_relations" target="xxx." cert="high"></note>
    </notesStmt>
    
    <sourceDesc>
     <bibl>
      <author xml:id="ww">Whitman, Walt</author>
      
-     <title>American National Literature</title>  
+     <title>Walt Whitman Papers: Literary file; Prose; "American National Literature," draft, circa 1891</title>  
      
-
      <date when="1891">1891</date>
      
-     <idno type="callno">Box 1, #20130316_0241 and #20130316_0240</idno>
+     <idno type="callno">mss77909, box 1</idno>
      
-
-     <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
+     <orgName xml:id="loc">Walt Whitman Papers (Miscellaneous Manuscript Collection), Library of Congress, Washington, D.C.</orgName>
      
      <note>Transcribed from digital images of the original.</note>
-     
     </bibl>
    </sourceDesc>
 </fileDesc>
   <profileDesc>
    <handNotes>
-    <handNote medium="pencil" xml:id="h01" resp="#ww"/>
-    <handNote medium="black ink" xml:id="h02" resp="#ww"/>
+    <handNote medium="pencil" xml:id="h01" resp="#ww" scope="major"/>
+    <handNote medium="black ink" xml:id="h02" resp="#ww" scope="minor"/>
     <handNote medium="black ink" xml:id="h03" resp="#ht" scope="minor"><name xml:id="ht">Horace Traubel</name></handNote>
    </handNotes>
   </profileDesc>
 <revisionDesc>
- 
-
+ <change when="2026-12-17" who="#km">proofed</change>
  <change when="2026-06-27" who="#ja">transcribed and encoded</change>
 </revisionDesc>
  </teiHeader>
- 
- 
-
  <text type="manuscript">
   
-  <pb xml:id="leaf001r" facs="duk_nhg.00755_large.jpg" type="recto"/>
-  
+  <pb xml:id="leaf001r" facs="loc_km.00103.jpg" type="recto"/>
+  <!-- metadata done (except for date and notes); resume proofing here. KM -->
   <body>
    <p>
     <add place="above">Think a moment what are <add place="below"><metamark target="#a001" function="add">&#8248;</metamark></add><del rend="overstrike"><add place="above" xml:id="a001"><gap reason="illegible" extent="two words" resp="#ja"/></add></del> the sub <unclear reason="illegible" resp="#ja" cert="low">bases</unclear></add> <add place="below" hand="#h02"><metamark target="#a002 #a003" function="add">&#8248;</metamark></add><add place="above" xml:id="a002">to-day</add><add place="above" xml:id="a003">to be</add>
@@ -140,7 +125,7 @@
     King<add place="inline" hand="#h02">s</add>
    </p>
 
-   <pb xml:id="leaf001v" facs="loc_gk.01391_large.jpg" type="verso"/>
+   <pb xml:id="leaf001v" facs="loc_km.00104.jpg" type="verso"/>
    
    <note type="collaborative" hand="#h03">
     
