@@ -6,18 +6,15 @@
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    
-    <title level="m" type="main" rend="bracketed">Written Impromptu in an Album</title>
+    <title level="m" type="main" rend="bracketed">Written Impromptu in an album</title>
     <title level="m" type="sub">a machine readable transcription</title>
     <author>Walt Whitman</author>
     <editor>Kenneth M. Price</editor>
     <editor>Ed Folsom</editor>
-    <editor>Matt Cohen</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
-     
-
      <persName xml:id="ja">JC Andrews</persName>
+     <persName xml:id="km">Kevin McMullen</persName>
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
     <sponsor>University of Iowa</sponsor>
@@ -29,7 +26,6 @@
     </edition>
    </editionStmt>
    <publicationStmt>
-    
     <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
     <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -45,17 +41,13 @@
       <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
       (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
     </availability>
-    
-
    <idno>yal.00343</idno>
    </publicationStmt>
    <notesStmt>
     <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
     
     
-     <note type="work_relations" target="xxx." cert="high">
-      <p></p>
-     </note>
+     <note type="work_relations" target="xxx." cert="high"></note>
    </notesStmt>
    
    <sourceDesc>
@@ -67,11 +59,10 @@
      <date when="1883-12" cert="high">December 1883</date>
      
      <idno type="callno">YCAL MSS 202</idno>
-     
 
      <orgName xml:id="yal">Walt Whitman Collection. Yale Collection of American Literature, Beinecke Rare Book and Manuscript Library</orgName>
      
-     
+     <note>Transcribed from digital images of the original.</note>
     </bibl>
    </sourceDesc>
 </fileDesc>
@@ -80,11 +71,11 @@
     <handNote medium="pencil" xml:id="h01" resp="#ww" scope="major"/>
     <handNote medium="black ink" xml:id="h02" resp="#ww" scope="minor"/>
     <handNote medium="pencil" xml:id="h03" resp="#unk" scope="minor"><name xml:id="unk">Unknown</name></handNote>
+    <handNote medium="pencil" xml:id="h04" resp="#unk1" scope="minor"><name xml:id="unk1">Unknown</name></handNote>
    </handNotes>
   </profileDesc>
 <revisionDesc>
- 
-
+ <change when="2026-12-18" who="#km">proofed</change>
  <change when="2026-06-19" who="#ja">transcribed and encoded</change>
 </revisionDesc>
  </teiHeader>
@@ -93,22 +84,23 @@
   <body>
    
 
-   <pb xml:id="leaf001r" facs="yal.00343.001_large.jpg" type="recto"/>
+   <pb xml:id="leaf001r" facs="yal_km.00010.jpg" type="recto"/>
+   
    <head type="main" hand="#h02" rend="underline">Written Impromptu in an album</head>
    
-   <dateline> Dec 26 1883</dateline>
+   <dateline> Dec 26 '83</dateline>
    <dateline>Germantown</dateline>
    <dateline><del rend="overstrike">Christmas</del> night</dateline>
    
    <p>
     In memory of these merry Christmas
-    days &amp; nights&#8212;<subst><del rend="overstrike" seq="1">T</del><add place="above" hand="#h02" seq="2">To</add></subst> <del rend="overstrike"><unclear reason="illegible" resp="#ja" cert="low">Mr</unclear></del> My dear
-    friends Mr and Mrs. Williams <gap reason="illegible" extent="one word" resp="#ja"/>
-    <del rend="overstrike">Che</del> Churchie, Mary, <unclear reason="illegible" resp="#ja" cert="low">Gurney</unclear>, and little
-    <retrace hand="#h02" cause="emphasize">Aubrey</retrace>&#8212;<retrace hand="#h02" cause="emphasize">&#182;</retrace>A heavy snow storm blocking
-    <del rend="overstrike">u</del> everything up <del rend="overstrike">u</del> keeping us <del rend="overstrike"><add place="above"><unclear reason="illegible" resp="#ja" cert="low">all</unclear></add></del> in&#8212;but
+    days &amp; nights&#8212;<add place="above" hand="#h02">To</add> <del rend="overstrike">T</del> <del rend="overstrike">Mr</del> My dear
+    friends Mr and Mrs. Williams&#8212;<gap reason="illegible" extent="one word" resp="#ja"/>
+    <del rend="overstrike">Che</del> Churchie, May, Gurney, and little
+    <retrace hand="#h02" cause="emphasize">Aubrey</retrace>&#8212;<retrace hand="#h02" cause="emphasize"><metamark function="adjust">&#182;</metamark></retrace> A heavy snow storm blocking
+    <del rend="overstrike">u</del> every thing up &amp; keeping us <del rend="overstrike"><add place="above">all</add></del> in&#8212;but
     sou<retrace hand="#h02" cause="emphasize">ls</retrace>, hearts, <del rend="overstrike">brains,</del> thoughts seem to have
-    been unloos'd <add place="above">and gone, and <unclear reason="illegible" resp="#ja" cert="low"><del rend="overstrike">fine</del>dively</unclear></add>&#8212;&amp; <subst><del rend="overstrike" seq="1">while in a <unclear reason="illegible" resp="#ja" cert="low">sooth</unclear>
+    been unloos'd <add place="above">and gone out <del rend="overstrike"><unclear reason="illegible" cert="low" resp="#km">f'm</unclear></del> dively</add>&#8212;&amp; <subst><del rend="overstrike" seq="1">while in a <unclear reason="illegible" resp="#ja" cert="low">sooth</unclear>
     we have all</del><add place="above" seq="2">&#8212;and so</add></subst> have haven't we <del rend="overstrike">all</del> had a
     good time, <subst><del rend="overstrike" seq="1"><gap reason="illegible" resp="#ja" extent="three words"/></del> <add place="below" seq="2">little &amp; big, <unclear reason="illegible" resp="#ja" cert="low">love</unclear> &amp; all</add></subst>
    </p>
@@ -116,6 +108,7 @@
    <note type="archival" hand="#h03" place="bottom">See page 107</note>
    <note type="archival" hand="#h03" place="bottom">Nov boughs</note>
    
+   <pb xml:id="leaf001v" facs="yal_km.00011.jpg" type="verso"/>
    
 </body>
 </text>
