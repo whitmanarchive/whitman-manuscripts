@@ -6,16 +6,15 @@
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    
     <title level="m" type="main" rend="bracketed">Then some reflections</title>
     <title level="m" type="sub">a machine readable transcription</title>
     <author>Walt Whitman</author>
     <editor>Kenneth M. Price</editor>
     <editor>Ed Folsom</editor>
-    <editor>Matt Cohen</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
      <persName xml:id="kmh">Kenneth Michael Hoover</persName>
+     <persName xml:id="km">Kevin McMullen</persName>
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
     <sponsor>University of Iowa</sponsor>
@@ -27,7 +26,6 @@
     </edition>
    </editionStmt>
    <publicationStmt>
-    
     <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
     <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -43,15 +41,11 @@
       <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
       (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
     </availability>
-    
-
    <idno>loc.08535</idno>
    </publicationStmt>
    <notesStmt>
     <note type="project" target="#dat1"></note>
-    <note type="work_relations" target="xxx.00468" cert="high">
-     <p></p>
-    </note>
+    <note type="work_relations" target="xxx.00468" cert="high"></note>
    </notesStmt>
    
    <sourceDesc>
@@ -81,7 +75,7 @@
    </handNotes>
   </profileDesc>
 <revisionDesc>
- 
+ <change when="2026-12-18" who="#km">proofed</change>
  <change when="2026-03-10" who="#kmh">transcribed and encoded</change>
 </revisionDesc>
  </teiHeader>
@@ -91,35 +85,46 @@
    
    <pb xml:id="leaf001r" facs="loc_ja.00136.jpg" type="recto"/>
    
-   <note type="archival" hand="#h02" place="top">Nov. Boughs 91</note>
-   <note type="collaborative" hand="#h03" place="left">&#10003;To be set</note>
-   <note type="collaborative" place="above" hand="#h03"><unclear reason="illegible" resp="#kmh" cert="low">Close</unclear></note>
+   <note type="authorial" hand="#h02" place="top">Nov. Boughs</note>
+   
+   <note type="authorial" hand="#h02" place="top">91</note>
+   
+   <note type="collaborative" place="above" hand="#h03">Cl<gap reason="illegible" extent="two to four characters"/></note>
+   
+   <note type="collaborative" hand="#h03" place="left">&#10003; To be set</note>
    
    <addSpan rend="pasteon" spanTo="#a001"/>
     <p>of view. Then some reflections, down to the hard-pan of this sort of thing.</p>
-    <note type="collaborative" place="inline" hand="#h03"><unclear reason="illegible" resp="#kmh" cert="low">Timing</unclear></note>
+   
+    <note type="collaborative" hand="#h03">T<gap reason="illegible" extent="six or seven characters"/></note>
+   
     <note type="collaborative" place="right" hand="#h03" rend="marked">6</note>
+   
     <note type="collaborative" place="right" hand="#h03">Campbell</note>
-    <p>The course of progressive politics (democracy) is so certain and resistless, not only in America but in Europe,  that we can well afford the warning calls, threats, checks, neutralizings, in imaginative literature, or any department, of such deep-sounding and high-soaring voices as Carlyle's and Tennyson's. Nay, the blindness, excesses, of the prevalent tendency&#8212;the dangers of the urgent trends of our times&#8212;in my opinion, need such voices almost more than any. I should, too, call it a signal instance of democratic humanity's luck that it has such enemies to contend with&#8212;so candid, so fervid, so heroic. But why do I say enem<subst hand="#h04"><del rend="overstrike" seq="1">y</del><add place="right" seq="2" xml:id="q001">ies<add hand="#h05" seq="3">?</add>/</add></subst>? Upon the whole is not Tennyson&#8212;and was not Carlyle (like an honest and stern physician)&#8212;the true friend of our age?</p>
-   <p>Let me assume to pass a verdict, or perhaps momentary judgement, for the United States on this poet&#8212;a remov<subst hand="#h05"><del rend="overstrike" seq="1">e</del><add place="right" seq="2" xml:id="e001">'<metamark function="emphasize" target="#e001">&#711;</metamark></add></subst>d and distant position giving some advantages over a nigh one. What is Tennyson's service to his race, times, and especially to America? First, I should say,<add place="below"><metamark function="add" target="#a001">&#8248;</metamark></add><add place="right" rend="marked">&#8212;or at least not forget&#8212;</add> his personal character. He is not to be mention<subst hand="#h05"><del rend="overstrike" seq="1">e</del><add place="right" seq="2" xml:id="e002">'<metamark function="emphasize" target="#e002">&#711;</metamark></add></subst>d as a rugged, evolutionary, aboriginal force&#8212;but (and a great lesson is in it) he has been consistent throughout with the native, <del rend="overstrike" hand="#h05">personal,</del> healthy, patriotic spinal element and promptings of himself. His moral line is local and conventional, but it is vital and genuine. He reflects the upper-crust of his time, its pale of cast of thought&#8212;even its <hi rend="italic">ennui</hi>. Then the simile of my friend John Burroughs is entirely true, 'his glove is a glove of silk, but the hand is a hand of iron.' He shows how one can be a royal laureate, quite elegant and 'aristocratic,' and a little queer and affected, and at the same time perfectly manly and natural. As to his non-democracy, it fits him well, and I like him the better for it. I guess we all like to have (I am sure I do) some one who presents those sides of a thought, or possibility, different from our own&#8212;different, and yet with a sort of home-likeness&#8212;a tartness and contradiction offsetting the theory as we view it, and construed from tastes and proclivities not at all our own.</p>
+   
+    <p>The course of progressive politics (democracy) is so certain and resistless, not only in America but in Europe, that we can well afford the warning calls, threats, checks, neutralizings, in imaginative literature, or any department, of such deep-sounding and high-soaring voices as Carlyle's and Tennyson's. Nay, the blindness, excesses, of the prevalent tendency&#8212;the dangers of the urgent trends of our times&#8212;in my opinion, need such voices almost more than any. I should, too, call it a signal instance of democratic humanity's luck that it has such enemies to contend with&#8212;so candid, so fervid, so heroic. But why do I say enem<subst hand="#h04"><del rend="overstrike" seq="1">y</del><add place="right" seq="2" xml:id="q001">ies<add hand="#h05" seq="3">?</add>/</add></subst>? Upon the whole is not Tennyson&#8212;and was not Carlyle (like an honest and stern physician)&#8212;the true friend of our age?</p>
+   
+   <p>Let me assume to pass a verdict, or perhaps momentary judgement, for the United States on this poet&#8212;a remov<subst hand="#h05"><del rend="overstrike" seq="1">e</del><add place="right" seq="2" xml:id="e001">'<metamark function="emphasize" target="#e001">&#711;</metamark></add></subst>d and distant position giving some advantages over a nigh one. What is Tennyson's service to his race, times, and especially to America? First, I should say, <add place="below"><metamark function="add" target="#a001">&#8248;</metamark></add><add place="right" rend="marked">&#8212;or at least not forget&#8212;</add> his personal character. He is not to be mention<subst hand="#h05"><del rend="overstrike" seq="1">e</del><add place="right" seq="2" xml:id="e002">'<metamark function="emphasize" target="#e002">&#711;</metamark></add></subst>d as a rugged, evolutionary, aboriginal force&#8212;but (and a great lesson is in it) he has been consistent throughout with the native, <del rend="overstrike" hand="#h05">personal,</del> healthy, patriotic spinal element and promptings of himself. His moral line is local and conventional, but it is vital and genuine. He reflects the upper-crust of his time, its pale cast of thought&#8212;even its <hi rend="italic">ennui</hi>. Then the simile of my friend John Burroughs is entirely true, 'his glove is a glove of silk, but the hand is a hand of iron.' He shows how one can be a royal laureate, quite elegant and 'aristocratic,' and a little queer and affected, and at the same time perfectly manly and natural. As to his non-democracy, it fits him well, and I like him the better for it. I guess we all like to have (I am sure I do) some one who presents those sides of a thought, or possibility, different from our own&#8212;different, and yet with a sort of home-likeness&#8212;a tartness and contradiction offsetting the theory as we view it, and construed from tastes and proclivities not at all our own.</p>
+   
     <p>To me, Tennyson shows more than any poet I know (perhaps has been a warning to me) how much there is in finest verbalism. There is such a latent charm in mere words, cunning collocutions, and in the voice ringing them, which he has caught and brought out, beyond all others&#8212;as in the line,
-    <add place="left" rend="circled"><metamark function="adjust" target="#j001">brev.</metamark></add>
-    <q who="Alfred Tennyson" xml:id="j001">
+     
+    <add place="left" hand="#h05"><metamark function="adjust" target="#j001">brev.)</metamark></add>
+    <q xml:id="j001">
      <floatingText>
       <body>
-       <lg type="poem">
         <lg type="linegroup">
-         <l>And hollow, hollow, hollow, all delight,</l>
+         <l><add hand="#h05"><metamark function="emphasize">&#8212;</metamark></add> And hollow, hollow, hollow, all delight,</l>
         </lg>
-       </lg>
       </body>
      </floatingText>
     </q>
-    in 'The Passing of Arthur,' and evidenced in 'The Lady of Shalott,' 'The Deserted House,' and many other pieces.
-    
-    <anchor xml:id="a001"/>
-    <note type="authorial" place="bottom">71 44 115</note>
      
+    in 'The Passing of Arthur,' and evidenced in 'The Lady of Shalott,' 'The Deserted House,' and many other pieces.
+    <anchor xml:id="a001"/>
+     
+    <note type="authorial" place="bottom">71<lb/><hi rend="underline">44</hi><lb/>115</note>
+     
+     <pb xml:id="leaf001v" type="verso"/>
     
     <pb xml:id="leaf002r" facs="loc_ja.00137.jpg" type="recto"/>
     
