@@ -44,8 +44,9 @@
    <idno>loc.08535</idno>
    </publicationStmt>
    <notesStmt>
-    <note type="project" target="#dat1"></note>
-    <note type="work_relations" target="xxx.00468" cert="high"></note>
+    <note type="project" target="#dat1">Since these corrections were made for the essay's publication in <hi rend="italic">November Boughs</hi>, it is likely that they were made sometime in 1888. Images of the versos are not currently available.</note>
+    
+    <note type="work_relations" target="xxx.00468" cert="high">A corrected proof of a portion of the essay "A Word About Tennyson," which was first published in <hi rend="italic">The Critic</hi> on January 1, 1887. It was then included in the volumes <hi rend="italic">Democratic Vistas and Other Papers</hi> (1888) and <hi rend="italic">November Boughs</hi> (1888). As indicated by Whitman's note at the top of both leaves, this proof was seemingly used as copy for the printing of <hi rend="italic">November Boughs</hi>; the numbering at the top is similar to several other extant manuscripts that contributed to the volume (see, for example, <ref target="loc.08535">loc.08534</ref>).</note>
    </notesStmt>
    
    <sourceDesc>
@@ -128,12 +129,15 @@
     
     <pb xml:id="leaf002r" facs="loc_ja.00137.jpg" type="recto"/>
     
-    <note type="archival" hand="#h02" place="top">Nov. Boughs 92</note>
+    <note type="authorial" hand="#h02" place="top">Nov. Boughs</note>
+     
+     <note type="authorial" hand="#h02" place="top">92</note>
     
-    <addspan rend="pasteon" spanto="#a002"/>
-    Among the best (I often linger over them again and again) are 'Lucretius,' 'The Lotos Eaters,' and 'The Northern Farmer.' His mannerism is great, but it is a noble and welcome mannerism. His very best work, to me, is contained in the books of 'The Idyls of the King,' <del rend="overstrike" hand="#h05" xml:id="e003">all of them,</del><add place="right" hand="#h05"><metamark function="emphasize" target="#e003">&#977;</metamark></add> and all that has grown out of them. Though indeed we could spare nothing of Tennyson, however small or however peculiar&#8212;not 'Break, Break,' nor 'Flower in the Crannied Wall' nor the old, eterally&#8211;told passion of 'Edward Gray:'
+    <addSpan rend="pasteon" spanTo="#a002"/>
+     Among the best (I often linger over them again and again) are 'Lucretius,' 'The Lotos Eaters,' and 'The Northern Farmer.' His mannerism is great, but it is a noble and welcome mannerism. His very best work, to me, is contained in the books of 'The Idyls of the King,' <del rend="overstrike" hand="#h05" xml:id="e003">all of them,</del><add place="right" hand="#h05"><metamark function="delete" target="#e003">&#948;</metamark></add> and all that has grown out of them. Though indeed we could spare nothing of Tennyson, however small or however peculiar&#8212;not 'Break, Break,' nor 'Flower in the Crannied Wall' nor the old, <choice><sic>eterally</sic><corr>eternally</corr></choice>-told passion of 'Edward Gray:'
+     
     <add place="right" hand="#h03" rend="marked"><metamark function="adjust" target="#j002">Brev</metamark></add>
-    <q who="Alfred Tennyson" xml:id="j002">
+    <q xml:id="j002">
      <floatingText>
       <body>
        <lg type="poem">
@@ -147,15 +151,20 @@
       </body>
      </floatingText>
     </q>
+     <add place="left" hand="#h03" rend="marked"><metamark function="unknown" target="#j002">&#10003;</metamark></add>
     </p>
-   <p>Yes, Alfred Tennyson's is a superb character, and will help give illustriousness, through the long roll of time, to our Nineteenth Century. In its bunch of orbic names, shining like a constellation of stars, his will be one of the brightest. His very faults, doubts, swervings, doublings upon himself, have been typical of our age. We are like the voyagers of a ship, casting off for new seas, distant shores. We would still dwell in the old suffocating and dead haunts, remembering and magnifying their pleasant experiences only, and more than once <choice><orig>impell<subst hand="#h05"><del rend="overstrike" seq="1">e</del><add place="right" seq="2"><metamark function="emphasize" target="#e004">&#8964;</metamark></add><add place="right" seq="3" xml:id="e004">'</add></subst>d</orig><reg>impell'd</reg></choice> to jump ashore before it is too late, and stay where our fathers <choice><orig>stay<subst hand="#h05"><del rend="overstrike" seq="1">e</del><add place="left" seq="2"><metamark function="emphasize" target="#e005">&#8964;</metamark></add><add place="left" seq="3" xml:id="e005">'</add></subst>d</orig><reg>stay'd</reg></choice>, and live as they lived.</p>
-   <p>May&#8211;be I am non&#8211;literary and non&#8211;decorous (let me at least be human, and pay part of my debt) in this word about Tennyson. I want him to realize that here is a great and ardent Nation that absorbs his songs, and has a respect and affection for him personally, as almost for no other foreigner. I want this word to go to the old man at Farringford as conveying no more than the simple truth; and that truth (a little Christmas gift) no slight one either. I have written impromptu, and shall let it all go at that. The readers of more than fifty millions of people in the New World not only owe to him some of their most agreeable and harmless and healthy hours, but he has <choice><orig>enter<subst hand="#h05"><del rend="overstrike" seq="1">e</del><add place="right" seq="2"><metamark function="emphasize" target="#e006">&#8964;</metamark></add><add place="right" seq="3" xml:id="e006">'</add></subst>d</orig><reg>enter'd</reg></choice> into the formative influences of character here, not only in the Atlantic cities, but inland and far West, out in Missouri, in Kansas, and away in Oregon, in farmer's house and miner's cabin.</p>
+   
+   <p>Yes, Alfred Tennyson's is a superb character, and will help give illustriousness, through the long roll of time, to our Nineteenth Century. In its bunch of orbic names, shining like a constellation of stars, his will be one of the brightest. His very faults, doubts, swervings, doublings upon himself, have been typical of our age. We are like the voyagers of a ship, casting off for new seas, distant shores. We would still dwell in the old suffocating and dead haunts, remembering and magnifying their pleasant experiences only, and more than once impell<subst hand="#h05"><del rend="overstrike" seq="1">e</del><add place="right" seq="2" xml:id="e004">'<metamark function="emphasize" target="#e004">&#711;</metamark></add></subst>d to jump ashore before it is too late, and stay where our fathers stay<subst hand="#h05"><del rend="overstrike" seq="1">e</del><add place="left" seq="2" xml:id="e005">'<metamark function="emphasize" target="#e005">&#711;</metamark></add></subst>d, and live as they lived.</p>
+   
+   <p>May-be I am non-literary and non-decorous (let me at least be human, and pay part of my debt) in this word about Tennyson. I want him to realize that here is a great and ardent Nation that absorbs his songs, and has a respect and affection for him personally, as almost for no other foreigner. I want this word to go to the old man at Farringford as conveying no more than the simple truth; and that truth (a little Christmas gift) no slight one either. I have written impromptu, and shall let it all go at that. The readers of more than fifty millions of people in the New World not only owe to him some of their most agreeable and harmless and healthy hours, but he has enter<subst hand="#h05"><del rend="overstrike" seq="1">e</del><add place="right" seq="2" xml:id="e006">'<metamark function="emphasize" target="#e006">&#711;</metamark></add></subst>d into the formative influences of character here, not only in the Atlantic cities, but inland and far West, out in Missouri, in Kansas, and away in Oregon, in farmer's house and miner's cabin.</p>
+   
      <p>Best thanks, anyhow, to Alfred Tennyson&#8212;thanks and appreciation in America's name.</p>
-     <signed><del rend="overstrike" hand="#h03" xml:id="e007">W<hi rend="smallcaps">ALT</hi> W<hi rend="smallcaps">HITMAN</hi></del><add place="right" hand="h03"><metamark function="emphasize" target="#e007">&#977;</metamark></add></signed>
+   
+   <signed><del rend="overstrike" hand="#h03" xml:id="e007">W<hi rend="smallcaps">ALT</hi> W<hi rend="smallcaps">HITMAN</hi>.</del><add place="right" hand="h03"><metamark function="delete" target="#e007">&#948;</metamark></add></signed>
     <milestone unit="undeclared" rend="horbar-short-center"/>
     <anchor xml:id="a002"/>
    
-   
+   <pb xml:id="leaf002v" type="verso"/>
 
 </body>
 </text>
