@@ -6,18 +6,15 @@
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    
     <title level="m" type="main">Walt Whitman's Last</title>
     <title level="m" type="sub">a machine readable transcription</title>
     <author>Walt Whitman</author>
     <editor>Kenneth M. Price</editor>
     <editor>Ed Folsom</editor>
-    <editor>Matt Cohen</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
-     
-
      <persName xml:id="cm">Cynthia Mbagwu</persName>
+     <persName xml:id="km">Kevin McMullen</persName>     
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
     <sponsor>University of Iowa</sponsor>
@@ -29,7 +26,6 @@
     </edition>
    </editionStmt>
    <publicationStmt>
-    
     <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
     <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -45,17 +41,13 @@
       <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
       (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
     </availability>
-    
-
    <idno>yal.00334</idno>
    </publicationStmt>
    <notesStmt>
     <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
     
     
-    <note type="work_relations" target="xxx.00589" cert="high">
-      <p></p>
-     </note>
+    <note type="work_relations" target="xxx.00589" cert="high"></note>
    </notesStmt>
    
    <sourceDesc>
@@ -63,14 +55,12 @@
      <author xml:id="ww">Whitman, Walt</author>
      
      <title>"The Van Velsors," holograph manuscript and clipping, corrected, n.d.</title>  
-     
 
      <date when="1873" cert="high">1873</date>
      
      <idno type="callno">YCAL MSS 202, Series V, Box: 3, Folder: 125</idno>
      
-
-     <orgName xml:id="yal">Yale Collection of American Literature, Beinecke Rare Book and Manuscript Library</orgName>
+     <orgName xml:id="yal">Walt Whitman Collection. Yale Collection of American Literature, Beinecke Rare Book and Manuscript Library</orgName>
      
      <note>Transcribed from digital images of the original.</note>
    
@@ -79,15 +69,14 @@
 </fileDesc>
   <profileDesc>
    <handNotes>
-   
     <handNote medium="black ink" xml:id="h01" resp="#ww" scope="major"/>
-    <handNote medium="printed type" xml:id="h02" resp="#unk" scope="minor"><name xml:id="unk">Unknown</name></handNote>
+    <handNote medium="letterpress" xml:id="h02" resp="#unk" scope="minor"><name xml:id="unk">Unknown</name></handNote>
     <handNote medium="red ink" xml:id="h03" resp="#ww" scope="minor"/>
     <handNote medium="pencil" xml:id="h04" resp="#unk2" scope="minor"><name xml:id="unk2">Unknown</name></handNote>
    </handNotes>
   </profileDesc>
 <revisionDesc>
- 
+ <change when="2026-12-22" who="#km">proofed</change>
  <change when="2025-10-13" who="#cm">transcribed and encoded</change>
 </revisionDesc>
  </teiHeader>
@@ -96,18 +85,19 @@
   <body>
   
    
-   <pb xml:id="leaf001r" facs="yal.00334.001_large.jpg" type="recto"/>
+   <pb xml:id="leaf001r" facs="yal_km.00012.jpg" type="recto"/>
    
-   <note hand="#h03" type="authorial" place="left">book</note>
+   <note hand="#h03" type="authorial" place="top">book</note>
+   
    <note hand="#h03" type="authorial" place="top">3</note>
    
-   <head><hi rend="underline">The Van Velsor. <del rend="overstrike">The Maternal Side.</del></hi></head>
+   <head type="main"><hi rend="underline">The Van Velsors. <del rend="overstrike">the maternal side.</del></hi></head>
    <note hand="#h04" type="archival" place="left">541</note>
    
    <addSpan rend="pasteon" hand="#h02" spanTo="#a001"/>
    <floatingText>
     <body>
-     <p>The poet<subst  hand="#h01"><del rend="overstrike" seq="1">s'</del><add seq="2" place="above">'s</add></subst> mother, Louisa Van Velsor, <add hand="#h01" place="below"><metamark function="add" target="#a003">&#8248;</metamark></add><add hand="#h01" place="left" rend="marked" xml:id="a003">born Sept. 22, 1795,</add> was of Dutch descent, her <add hand="#h02"><metamark function="delete" target="#d001" place="left">&#948;</metamark></add>ancestors<del hand="#h01" rend="overstrike" xml:id="d001">,</del> a race of sea folks and mariners<add hand="#h01">.</add> <del>being genuine Hollanders.</del> The Van Velsors were also passionately fond of <subst hand="#h01"><del rend="overstrike" seq="1">books,</del><add place="left" seq="2">horses</add></subst> and Louisa, when a girl, was a daring and spirited rider. As a woman, she was<add hand="#h01" place="below"><metamark function="add" target="#a002">&#8248;</metamark></add><del rend="erasure"><add hand="#h01" place="right">in</add></del><del rend="erasure"><add hand="#h01" place="right">of s</add></del><add hand="#h01" place="right" rend="marked">of marked spiritual and intuitive nature, <del rend="overstrike" hand="#h01">yet</del></add> healthy and strong, possessed of a kind and generous heart, <del hand="#h01" rend="overstrike">and</del> good sense, <retrace cause="emphasize" hand="#h01">,</retrace> <subst hand="#h01"><del rend="overstrike" seq="1">she was</del><add place="above" seq="2">and</add></subst> cheerful and equable in temper<add hand="#h01">.</add>
+     <p>The poet<subst hand="#h01"><del rend="overstrike" seq="1">s'</del><add seq="2" place="above">'s</add></subst> mother, Louisa Van Velsor, <add hand="#h01" place="below"><metamark function="add" target="#a003">&#8248;</metamark></add><add hand="#h01" place="left" rend="marked" xml:id="a003">born Sept. 22, 1795,</add> was of Dutch descent, her ancestors<del hand="#h01" rend="overstrike" xml:id="d001">,</del><add hand="#h02"><metamark function="delete" target="#d001" place="left">&#948;</metamark></add> a race of sea folks and mariners<add hand="#h01">.</add> <del>being genuine Hollanders.</del> The Van Velsors were also passionately fond of <subst hand="#h01"><del rend="overstrike" seq="1">books,</del><add place="left" seq="2">horses</add></subst> and Louisa, when a girl, was a daring and spirited rider. As a woman, she was<add hand="#h01" place="below"><metamark function="add" target="#a002">&#8248;</metamark></add><del rend="erasure"><add hand="#h01" place="right">in</add></del><del rend="erasure"><add hand="#h01" place="right">of s</add></del><add hand="#h01" place="right" rend="marked">of marked spiritual and intuitive nature, <del rend="overstrike" hand="#h01">yet</del></add> healthy and strong, possessed of a kind and generous heart, <del hand="#h01" rend="overstrike">and</del> good sense, <retrace cause="emphasize" hand="#h01">,</retrace> <subst hand="#h01"><del rend="overstrike" seq="1">she was</del><add place="above" seq="2">and</add></subst> cheerful and equable in temper<add hand="#h01">.</add>
      </p>
     </body>   
    </floatingText>
@@ -117,7 +107,7 @@
    
    <metamark function="adjust" target="#j001"><add hand="#h03">&#182;</add></metamark><p xml:id="j001">Like the Whitmans the Van Velsors too were farmers on their own land. <milestone unit="glued"/>Though both families were well -to-do for those times, the biblical prayer for "neither poverty nor riches" might have been considered fulfilled in either case. The <add place="above">poet's</add> father died in Brooklyn New York July 11, 1855. The "dear dear mother" in Camden, New jersey, may 23, 1873.</p>
   
-   <pb xml:id="leaf001v" facs="yal.00334.002_large.jpg" type="verso"/>  
+   <pb xml:id="leaf001v" facs="yal_km.00013.jpg" type="verso"/>  
   
   <note type="authorial" hand="#h04">W.W.</note>
   
