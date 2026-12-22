@@ -6,18 +6,15 @@
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    
     <title level="m" type="main">A Glint Inside of Abraham Lincoln</title>
     <title level="m" type="sub">a machine readable transcription</title>
     <author>Walt Whitman</author>
     <editor>Kenneth M. Price</editor>
     <editor>Ed Folsom</editor>
-    <editor>Matt Cohen</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
-     
-
      <persName xml:id="ja">JC Andrews</persName>
+     <persName xml:id="km">Kevin McMullen</persName>
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
     <sponsor>University of Iowa</sponsor>
@@ -29,7 +26,6 @@
     </edition>
    </editionStmt>
    <publicationStmt>
-    
     <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
     <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -45,17 +41,13 @@
       <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
       (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
     </availability>
-    
-
    <idno>uva.00406</idno>
    </publicationStmt>
    <notesStmt>
     <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
     
     
-     <note type="work_relations" target="xxx." cert="high">
-      <p></p>
-     </note>
+     <note type="work_relations" target="xxx." cert="high"></note>
    </notesStmt>
    
    <sourceDesc>
@@ -68,21 +60,20 @@
      
      <idno type="callno">#9778 item 5</idno>
      
-
      <orgName xml:id="uva">Papers of Walt Whitman (MSS 3829), Clifton Waller Barrett Library of American Literature, Albert H. Small Special Collections Library, University of Virginia</orgName>
      
+     <note>Transcribed from digital images of the original.</note>
     </bibl>
    </sourceDesc>
 </fileDesc>
   <profileDesc>
    <handNotes>
-    <handNote medium="black ink" xml:id="h01" resp="#ww"/>
-    <handNote medium="pencil" xml:id="h02" resp="#unk"><name xml:id="unk">Unknown</name></handNote>
+    <handNote medium="black ink" xml:id="h01" resp="#ww" scope="major"/>
+    <handNote medium="pencil" xml:id="h02" resp="#unk" scope="minor"><name xml:id="unk">Unknown</name></handNote>
    </handNotes>
   </profileDesc>
 <revisionDesc>
- 
-
+ <change when="2026-12-22" who="#km">proofed</change>
  <change when="2025-09-18" who="#ja">transcribed and encoded</change>
 </revisionDesc>
  </teiHeader>
@@ -92,36 +83,41 @@
    
 
    <pb xml:id="leaf001r" facs="uva_ej.00025_large.jpg" type="recto"/>
+   
    <note type="editorial" hand="#h02" place="top">4</note>
-   <head type="main" rend="underline">A glint inside of Abrahm Lincoln's Cabinet<lb/> appointment<add><metamark target="#a001" function="add">&#8248;</metamark></add><add rend="doubleUnderline" xml:id="a001">before</add>&#8212;one item of many.&#8212;</head>
-   <p><add place="below"><metamark target="#a002" function="add">&#8248;</metamark></add><note xml:id="a002" place="left" rend="circled" type="authorial" hand="#h01">give head ital.</note> 
-    <del rend="overstrike">When</del> While it was <del rend="overstrike">h<gap extent="a few characters" reason="illegible"/></del> hanging in 
+   
+   <head type="main" rend="underline" xml:id="j001">A glint inside of Abrahm Lincoln's Cabinet<lb/> appointment<add place="below"><metamark target="#a001" function="add">&#8248;</metamark></add><add rend="doubleUnderline" xml:id="a001" place="above">before</add>&#8212;one item of many.&#8212;</head>
+   
+   <milestone unit="glued"/>
+   
+   <p><add place="left" rend="circled"><metamark function="adjust" target="j001">side head ital.</metamark></add> <add place="below"><metamark target="#a002" function="add">&#8248;</metamark></add> 
+    <del rend="overstrike">When</del> While it was <del rend="overstrike"><unclear reason="illegible" cert="low" resp="#km">haing</unclear></del> hanging in 
    suspense who should be appointed Secretary
-   of the Interior, (to take the place of Caleb <note type="editorial" hand="#h02" place="right">?</note>
-   Smith) the <del rend="overstrike">nom</del> choice was very close <del rend="overstrike"><gap extent="one character" reason="illegible"></gap></del>
-   between Jim Harlan &amp; Col. Jesse K. Dubois
+   of the Interior, (to take the place of Caleb <add><metamark function="question">?</metamark></add>
+   Smith) the <del rend="overstrike">nom</del> choice was very close <del rend="overstrike">b</del>
+   between <unclear reason="illegible" cert="low" resp="#km">Mr.</unclear> Harlan &amp; Col. Jesse K. Dubois
    of Illinois. The latter had many friends.
-   He was competent, he was honest &amp; he
+   He was competent, he was honest, &amp; he
    was a <hi rend="underline">man</hi>. Mr. Harlan, <del rend="overstrike">was pressed</del>
-   in the race, finally <gap reason="illegible" extent="one word"></gap> <add place="above">gain'd</add> the Methodist
+   in the race, finally <subst><del rend="overstrike" seq="1"><unclear reason="illegible" cert="high" resp="#km">ran in</unclear></del> <add place="above" seq="2">gain'd</add></subst> the Methodist
    interest, &amp; got himself to be considered
-   as identified with it, &amp; <add place="above">his appointment was apparently</add> asked for by
-   that powerful body. Bishop Simpson
-   of Philadelphia came on &amp; spoke for
-   <add place="below"><metamark target="#a003" function="add">&#8248;</metamark></add><add xml:id="a003" place="above">the appointment.</add><del rend="overstrike"><gap extent="a few characters" reason="illegible"></gap></del>. The President was much perplexed.
+   as identified with it, &amp; <add place="below"><metamark function="add" target="#a009">&#8248;</metamark></add><add place="above" xml:id="a009">his appointment was apparently</add> asked for by
+   that powerful body. Bishop Simpson,
+   of Philadelphia, came on &amp; spoke for
+   <subst><del rend="overstrike" seq="1">them.</del> <add place="below" seq="2"><metamark target="#a003" function="add">&#8248;</metamark></add><add xml:id="a003" place="above" seq="2">the appointment.</add></subst> The President was much perplexed.
    <del rend="overstrike">Col. Col. Dubois's</del> The reasons for appointing
-   Col. Dubois were very strong, almost insuperable,&#8212;
-   <del rend="overstrike"><note type="authorial" place="above"><gap extent="a few characters" reason="illegible"></gap></note></del>yet the argument for Mr. Harlan,
-   under the <subst><del rend="overstrike" seq="1">circumstances</del><add place="above" seq="2">adroit position he had placed himself,</add></subst> <del rend="overstrike">in,</del>
+   Col. Dubois were very strong, almost insuperable, <del rend="overstrike"><add place="above"><unclear reason="illegible" cert="low" resp="#km">sun</unclear></add></del>&#8212;yet the argument for Mr. Harlan,
+   under the <del rend="overstrike">circumstances</del> <add place="above">adroit position he had placed</add> himself, <del rend="overstrike">in,</del>
    was heavy. Those who pressed him adduced
    the magnitude of the Methodists as a body,
-   their loyalty more <add place="below"><metamark target="#a004" function="add">&#8248;</metamark></add><add place="above" xml:id="a004">general &amp; <del rend="overstrike"><gap extent="one word" reason='illegible'></gap></del>genuine</add> than any other sect,</p>
+   their loyalty more <add place="below"><metamark target="#a004" function="add">&#8248;</metamark></add><add place="above" xml:id="a004">general &amp; <del rend="overstrike">thorough</del> genuine</add> than any other sect,
 
    <pb xml:id="leaf001v" facs="uva_ej.00026_large.jpg" type="verso"/>
    
    <pb xml:id="leaf002r" facs="uva_ej.00027_large.jpg" type="recto"/>
-   <p>that thy represented the West, &amp; had a
-   right to be heard&#8212;That <del rend="overstrike">al<gap extent="a few characters" reason="illegible"></gap></del> all <add><metamark target="#a005" function="add" place="below">&#8248;</metamark></add><add xml:id="a005" place="above">or <gap extent="one word" reason="illegible"></gap> all</add> the <note type="editorial" hand="#h02">2</note>   other great denominations had their
+   
+   that thy represented the West, &amp; had a
+   right to be heard&#8212;That <del rend="overstrike">almo</del> all <add place="below"><metamark target="#a005" function="add" place="below">&#8248;</metamark></add><add xml:id="a005" place="above">or nearly all</add> the <note type="editorial" hand="#h02" place="right">2</note> other great denominations had their
    representatives in the Heads of the
    government, that thy as a body <add><metamark target="#a006" function="add" place="below">&#8248;</metamark></add><add xml:id="a006" place="above">&amp; the great secretarian power of the West,</add>
    formally asked Mr. Harlan's appointment&#8212;
