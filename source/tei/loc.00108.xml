@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?oxygen RNGSchema="http://digitalhumanities.unl.edu/resources/schemas/tei/TEIP5.3.6.0/tei_all.rng" type="xml"?>
+<?oxygen SCHSchema="http://whitmanarchive.org/downloads/whitmanarchive_rules_mss.sch"?>
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="loc.00108"> 
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title level="m" type="main">The Buried Army</title>
+    <title level="m" type="sub">a machine-readable transcription</title>
+    <author>Walt Whitman</author>
+    <editor>Kenneth M. Price</editor>
+    <editor>Ed Folsom</editor>
+    <respStmt>
+     <resp>Transcription and encoding</resp>
+     <persName xml:id="tb">Tara Ballard</persName>
+     <persName xml:id="ew">Emma Whaley</persName>
+     <persName xml:id="bb">Brett Barney</persName>
+    </respStmt>
+    <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
+    <sponsor>University of Iowa</sponsor>
+    <funder>The National Endowment for the Humanities</funder>
+   </titleStmt>
+   <editionStmt>
+    <edition>
+     <date>2026</date>
+    </edition>
+   </editionStmt>
+   <publicationStmt>
+    <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
+    <address>
+                    <addrLine>Center for Digital Research in the Humanities</addrLine>
+                    <addrLine>319 Love Library</addrLine>
+                    <addrLine>University of Nebraska-Lincoln</addrLine>
+                    <addrLine>P.O. Box 884100</addrLine>
+                    <addrLine>Lincoln, NE 68588-4100</addrLine>
+                </address>
+    <availability>
+     <p>The text of the original document is in the public domain. Subject to certain exceptions, public domain works may be freely copied or used in the creation of derivative works without permission, or authorization, of the former copyright owners.</p>
+     <p>The text encoding and editorial notes were created and/or prepared by the <hi rend="italic">Walt Whitman Archive</hi> and are licensed under a <ref target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref> (CC BY 4.0). Any reuse of the material should credit the <hi rend="italic">Walt Whitman Archive</hi>.</p>
+    </availability>
+   <idno>loc.00108</idno>
+   </publicationStmt>
+   <notesStmt>
+    <note type="project" target="#dat1">It is impossible to be more specific about the date of creation for the present manuscript than to say that it must have been written after the date of the Camden postmark on the reverse:  August 25, 1885. Whitman's typical practice was to reuse envelopes as drafting surfaces within weeks or months after receiving them. One possibility, then, is that this manuscript was created in late 1885 but that Whitman did not use it as the basis for publishable writing until several years later.</note>
+    <note type="work_relations" target="xxx.00398 xxx.00384" cert="medium">Connections between this manuscript and the Whitman's published poems are suggestive rather than conclusive, but the lines drafted here were possibly involved in the creation of one or both of two poems that were first published in <hi rend="italic">Century Illustrated Monthly Magazine</hi>. "My 71st Year," which portrays the speaker as a soldier under the command of "the Officer over all," appeared in the November 1889 issue. "A Twilight Song" appeared in the May 1890 issue and pays tribute to the Civil War dead as an army of spectral soldiers whose "unwrit names" appear in a "mystic roll." After making minor revisions, Whitman included both poems in <hi rend="italic">Good-Bye My Fancy</hi> (1891) and in the "Good-Bye My Fancy" annex to <hi rend="italic">Leaves of Grass</hi> (1891-1892). </note>
+   </notesStmt>
+   <sourceDesc>
+    <bibl>
+     <author xml:id="ww">Whitman, Walt</author>
+     <title>Walt Whitman Papers in the Charles E. Feinberg Collection: Literary File, 1841-1919; Poetry, 1842-1892; “The Buried Army” ( 1885 ), draft</title>  
+     <date notBefore="1885-08-25" notAfter="1890-02-26" cert="high" xml:id="dat1">Between August 1885 and February 1890</date>
+     <idno type="callno">MSS 18630, box 26</idno>
+      <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
+     <note>Transcribed from digital images of the original.</note>
+    </bibl>
+   </sourceDesc>
+</fileDesc>
+  <profileDesc>
+   <handNotes>
+    <handNote medium="pencil" xml:id="h01" resp="#ww" scope="sole"/>
+    </handNotes>
+  </profileDesc>
+<revisionDesc>
+ <change when="2026-12-17" who="#bb">proofed</change>
+ <change when="2024-09-24" who="#ew">updated image links</change>
+ <change when="2024-04-08" who="#tb">transcribed and encoded</change>
+</revisionDesc>
+ </teiHeader>
+ <text type="manuscript">
+  <body>
+   <pb xml:id="leaf001r" facs="loc_ew.00131.jpg" type="recto"/>
+   <lg type="poem">
+     <head rend="underline">The <add place="above">A</add> Buried army</head>
+    <l>As one of <add place="below"><metamark function="add" target="#a001">&#8248;</metamark></add><add place="above" xml:id="a001" seq="1"><subst><del rend="overstrike" seq="1">sever</del> <add place="above" seq="2">the passing ages'</add></subst></add> countless armies <add place="above">halting</add></l>
+    <l><subst><del rend="overstrike" seq="1">Halting</del> <add place="below" seq="2">Halted</add></subst> their equipage aside depositing <add place="above" xml:id="a002"><metamark function="unknown">*</metamark>here</add></l>
+     <l>Under the mystic march, the
+      <lb/>Officer over all,</l>
+     <l>The silent</l>
+     <l>orderly, silent, decent, gather'd
+      <lb/>here</l>
+     <l>From out the press departing</l>
+     <l>To other invisible campaigns bent
+      <lb/>and ready,</l>
+    <l>Haply</l>
+    <l><metamark function="unknown">*</metamark>The <del rend="overstrike">A</del> bod<subst><del rend="overstrike" seq="1">ies</del><add place="above" seq="2">y's</add></subst> and earth's chemistr<gap extent="about one character" reason="torn away"/></l>
+    <note>Great, great campaigns <add place="below"><metamark function="add" target="#a003">&#8248;</metamark></add><add place="above" xml:id="a003">unthought, unwrit</add> unknown</note>
+   </lg>
+   <pb xml:id="leaf001v" facs="loc_ew.00132.jpg" type="verso"/>
+</body>
+</text>
+</TEI>
