@@ -6,18 +6,15 @@
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    
     <title level="m" type="main" rend="bracketed">November Boughs</title>
     <title level="m" type="sub">a machine readable transcription</title>
     <author>Walt Whitman</author>
     <editor>Kenneth M. Price</editor>
     <editor>Ed Folsom</editor>
-    <editor>Matt Cohen</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
-     
-
      <persName xml:id="ja">JC Andrews</persName>
+     <persName xml:id="km">Kevin McMullen</persName>
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
     <sponsor>University of Iowa</sponsor>
@@ -29,7 +26,6 @@
     </edition>
    </editionStmt>
    <publicationStmt>
-    
     <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
     <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -45,17 +41,13 @@
       <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
       (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
     </availability>
-    
-
    <idno>loc.02484</idno>
    </publicationStmt>
    <notesStmt>
-    <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
+    <note type="project" target="#dat1">The corrections here were likely made sometime in late 1887 or 1888.</note>
     
     
-     <note type="work_relations" target="xxx." cert="high">
-      <p></p>
-     </note>
+     <note type="work_relations" target="xxx." cert="high">A corrected proof of "November Boughs," a cluster of  poems that was published in the November 1887 issue of <hi rend="italic">Lippincott's Monthly Magazine</hi>. The lone poetic correction on this proof did not appear in the <hi rend="italic">Lippincott's</hi> printing, and was likely made as Whitman was preparing to include these poems in the standalone volume <hi rend="italic">November Boughs</hi> (1888).</note>
    </notesStmt>
    
    <sourceDesc>
@@ -63,14 +55,12 @@
      <author xml:id="ww">Whitman, Walt</author>
      
      <title>Walt Whitman Papers in the Charles E. Feinberg Collection: Literary File, 1841-1919; Poetry, 1842-1892; “You Lingering Sparse Leaves of Me” ( 1877 ); Proof sheets with signed corrections and notations</title>  
-     
 
-     <date when="1887" cert="high">1887</date>
+     <date notBefore="1887-11" notAfter="1888-10" cert="high">Late 1887 or 1888</date>
      
-     <idno type="callno">mss18630, box 30; reel 18-19</idno>
+     <idno type="callno">mss18630, box 30</idno>
      
-
-     <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman</orgName>
+     <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
      
      <note>Transcribed from digital images of the original.</note>
       
@@ -80,12 +70,11 @@
   <profileDesc>
    <handNotes>
     <handNote medium="letterpress" xml:id="h01" resp="#unk" scope="major"><name xml:id="unk">Unknown</name></handNote>
-    <handNote medium="black ink" xml:id="h02" resp="#ww"/>
+    <handNote medium="black ink" xml:id="h02" resp="#ww" scope="minor"/>
    </handNotes>
   </profileDesc>
 <revisionDesc>
- 
-
+<change when="2026-12-22" who="#km">proofed</change>
  <change when="2025-09-04" who="#ja">transcribed and encoded</change>
 </revisionDesc>
  </teiHeader>
@@ -93,15 +82,19 @@
  <text type="manuscript">
   <body>
    
-   <pb xml:id="leaf001r" facs="P1010602.jpg" type="recto"/>
+   <pb xml:id="leaf001r" facs="loc_km.00105.jpg" type="recto"/>
+   
    <note type="authorial" hand="#h02" place="top">From Lippincotts' Magazine</note>
+   
    <head type="main" rend="italic">NOVEMBER BOUGHS.</head>
-  <note type="authorial" hand="#h02" place="inline">By Walt Whitman</note>
+   
+  <byline><add hand="#h02">By Walt Whitman</add></byline>
    
    
  
    <lg type="poem">
     <head type="main">YOU LINGERING SPARSE LEAVES OF ME.</head>
+    
    <l><hi rend="smallcaps">YOU</hi> lingering sparse leaves of me on winter-nearing boughs,</l>
      <l>And I some well-shorn tree of field or orchard-row;</l>
      <l>You tokens diminute and lorn&#8212;(not now the flush of May, nor July<lb/> clover-bloom&#8212;no grain of August now;)</l>
@@ -133,10 +126,11 @@
    <l>A far-stretching journey awaits him, to return no more,)</l>
    <l>Shunning, postponing severance&#8212;seeking to ward off the last word<lb/> ever so little,</l>
    <l>E'en at the exit-door turning&#8212;charges superfuous calling back&#8212;e'en<lb/> as he descends the steps,</l>
-   <l>Something to eke out a minute additional&#8212;shadows of nightfall <choice><orig>deepen-<lb/>ing</orig><reg>deepening<lb/></reg></choice></l>
+   <l>Something to eke out a minute additional&#8212;shadows of nightfall <choice><orig>deepen-<lb/>ing,</orig><reg>deepening,</reg></choice></l>
    <l>Farewells, messages lessening&#8212;dimmer the forth-goer's visage and<lb/> form,</l>
    <l>Soon to be lost for aye in the darkness&#8212;loth, O so loth to depart!</l>
-   <l>Garrulous to the very last.</l></lg>
+   <l>Garrulous to the very last.</l>
+   </lg>
    
    
    
@@ -146,8 +140,7 @@
    <l>But haply for some sunny day, (who knows?) some future spring, some<lb/> summer&#8212;bursting forth,</l>
    
    <l>To <del rend="overstrike" hand="#h02" xml:id="d001">blossoms,</del><add hand="#h02" place="left"><metamark function="delete" target="#d001">&#977;</metamark></add> verdant leaves, or sheltering shade&#8212;to nourishing fruit,</l>
-   <l>Apples and grapes&#8212;the stalwart limbs of trees emerging&#8212;the fresh,</l>
-   <l>free, open air,</l>
+   <l>Apples and grapes&#8212;the stalwart limbs of trees emerging&#8212;the fresh,<lb/> free, open air,</l>
    <l>And love and faith, like scented roses blooming.</l></lg>
    
    <byline rend="right"><del rend="overstrike" hand="#h02">Walt Whitman.</del></byline>
