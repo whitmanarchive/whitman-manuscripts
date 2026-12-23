@@ -6,18 +6,15 @@
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    
     <title level="m" type="main" rend="bracketed">Let me not dare</title>
     <title level="m" type="sub">a machine readable transcription</title>
     <author>Walt Whitman</author>
     <editor>Kenneth M. Price</editor>
     <editor>Ed Folsom</editor>
-    <editor>Matt Cohen</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
-     
-
      <persName xml:id="ja">JC Andrews</persName>
+     <persName xml:id="km">Kevin McMullen</persName>
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
     <sponsor>University of Iowa</sponsor>
@@ -29,7 +26,6 @@
     </edition>
    </editionStmt>
    <publicationStmt>
-    
     <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
     <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -45,17 +41,13 @@
       <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
       (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
     </availability>
-    
-
    <idno>loc.07381</idno>
    </publicationStmt>
    <notesStmt>
-    <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
+    <note type="project" target="#dat1">This manuscript is written on the back of a letter dated June 13, 1885, so it must have been composed sometime between that date and late 1886, just before the essay's publication.</note>
     
     
-     <note type="work_relations" target="xxx." cert="high">
-      <p></p>
-     </note>
+    <note type="work_relations" target="xxx.00410" cert="high">This is a partial manuscript draft of Whitman's essay "My Book and I," which appeared in <hi rend="italic">Lippincott's Monthly Magazine</hi> in January 1887. The piece was combined with two other essays ("A Backward Glance on My Own Road" [<hi rend="italic">The Critic</hi>, January 5, 1884] and "How I Made a Book" [<hi rend="italic">Philadelphia Press</hi>, July 11, 1886]) to form "A Back Glance O'er Travel'd Roads," an essay that introduces <hi rend="italic">November Boughs</hi> (1888) and concludes the so-called deathbed edition of <hi rend="italic">Leaves of Grass</hi> (1891–92).</note>
    </notesStmt>
    
    <sourceDesc>
@@ -64,11 +56,9 @@
      
      <title>Walt Whitman Papers in the Charles E. Feinberg Collection: Literary File, 1841-1919; Prose, 1841-1892; 1885; June, “A Backward Glance O'er Travel'd Roads,” draft</title>  
      
-
-     <date when="1885" cert="high">about 1885</date>
+     <date notBefore="1885-06-13" notAfter="1886-12-31" cert="high" xml:id="dat1">Late 1885 or 1886</date>
      
-     <idno type="callno">mss18630, box 34; reel 22</idno>
-     
+     <idno type="callno">mss18630, box 34</idno>
      
      <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
      
@@ -76,20 +66,18 @@
       
      <relatedItem type="text" xml:id="rel01" target="loc.04625"/>
      <relatedItem type="document" target="wwa.00066"/>
-     <note type="project" target="#rel01">On the verso of this manuscript is a letter from George Weaver to Walt Whitman dated 13 June 1885.</note>
+     <note type="project" target="#rel01">On the verso of this manuscript is a letter from George Weaver to Walt Whitman dated June 13, 1885.</note>
     </bibl>
    </sourceDesc>
 </fileDesc>
   <profileDesc>
    <handNotes>
     <handNote medium="pencil" xml:id="h01" resp="#ww" scope="major"/>
-    <handNote medium="black ink" xml:id="h02" resp="#ww" scope="minor"></handNote>
-    <handNote medium="black ink" xml:id="h03" resp="#gw" scope="minor"><name xml:id="gw">George Weaver</name></handNote>
+    <handNote medium="black ink" xml:id="h02" resp="#ww" scope="minor"/>
    </handNotes>
   </profileDesc>
 <revisionDesc>
- 
-
+ <change when="2026-12-23" who="#km">proofed</change>
  <change when="2026-02-18" who="#ja">transcribed and encoded</change>
 </revisionDesc>
  </teiHeader>
@@ -98,30 +86,28 @@
   <body>
    
 
-   <pb xml:id="leaf001r" facs="loc_sd.00390.jpg" type="recto"/>
+   <pb xml:id="leaf001r" facs="loc_km.00108.jpg" type="recto"/>
    
-   <p>
-    <subst><del rend="overstrike" seq="1">I dare not</del><add place="above" seq="2">Let me not dare</add></subst> <add place="below" hand="#h02"><metamark target="#a001" function="add">&#8248;</metamark></add><add place="above" xml:id="a001">here or anywhere to</add> attempt
+   <p><subst><del rend="overstrike" seq="1">I dare not</del> <add place="above" seq="2">Let me not dare</add></subst> <add place="below" hand="#h02"><metamark target="#a001" function="add">&#8248;</metamark></add><add place="above" xml:id="a001" hand="#h02">here or anywhere to</add> attempt
     any <del rend="overstrike">statement or</del> definition
-    of Poetry,<del rend="overstrike"><gap extent="two units" reason="illegible"/></del><del rend="overstrike"><gap extent="one unit" reason="illegible"/></del>&#8212;<subst><del rend="overstrike" seq="1">or answering</del><add place="above" seq="2">nor answer</add></subst>
-    the question <hi rend="tripleUnderline">W</hi>hat it is.
+    of Poetry,<del rend="overstrike">its</del> <del rend="overstrike"><add place="above">&#8212;</add></del>&#8212;<subst><del rend="overstrike" seq="1">or answering</del> <add place="above" seq="2">nor answer</add></subst>
+    the question <hi rend="tripleUnderline">W</hi>hat it <hi rend="underline">is.</hi>
     Like Religion, Love,
-    Nature, while <subst><del rend="overstrike" seq="1">the</del><add place="above" seq="2">these</add></subst> terms
-    are indispensable and we <add place="above">all</add>
+    Nature, while <subst><del rend="overstrike" seq="1">the</del> <add place="above" seq="2">those</add></subst> terms
+    are indispensable, and we <add place="above">all</add>
     give a sufficiently definite
-    meaning to them <subst><del rend="overstrike" seq="1">these</del><add place="below" rend="marked" seq="2"><metamark target="#a002" function="add">&#8248;</metamark></add><add place="above" xml:id="a002" seq="3">yet same as in their cases,</add></subst>
-    <del rend="overstrike" seq="1">probably</del><add place="below" seq="2"><metamark target="#a003" function="add">&#8248;</metamark></add><add xml:id="a003">perhaps as for them,</add> no defiition
+    meaning to them <add place="below"><metamark target="#a002" function="add">&#8248;</metamark></add><add place="above" xml:id="a002" rend="marked">yet <unclear reason="illegible" cert="low" resp="#km">by some</unclear> as in their cases,</add> <del rend="overstrike">there</del>
+    <subst><del rend="overstrike" seq="1">probably</del> <add place="below" seq="2"><metamark target="#a003" function="add">&#8248;</metamark></add><del rend="overstrike" seq="3"><add xml:id="a003" seq="2">perhaps as for them,</add></del></subst> no definition
     that has ever been made
-    sufficiently encloses <subst><del rend="overstrike" seq="1">them</del><add place="above" seq="2">the <unclear reason="illegible" cert="low" resp="#ja">name</unclear></add></subst>,
+    sufficiently encloses <subst><del rend="overstrike" seq="1">them</del> <add place="above" seq="2">the name Poetry</add></subst>,
     nor <add place="above">can</add> any rule <del rend="overstrike">possibly
     made</del> or convention ever so
-    <add place="above">absolutely</add> <unclear reason="illegible" resp="#ja" cert="low">obtuse</unclear> but some great
-    exception may <subst><del rend="overstrike" seq="1">resistlessly
-    break through</del><add place="above" seq="2">arise and</add><add place="inline" seq="3">and <del rend="overstrike" seq="4"><gap extent="six units" reason="illegible"/></del> it</add></subst> <seg xml:id="alt001">overturn</seg><add place="above" xml:id="alt002">disregard <del rend="overstrike">it</del></add> <alt target="#alt001 #alt002"/>
-    </p>
+    <add place="above">absolutely</add> obtain but some great
+    exception may <add place="above">arise and</add> <del rend="overstrike">resistlessly
+    break through</del> <add place="above">disregard <del rend="overstrike">it</del></add> <add>and</add> <subst><del rend="overstrike" seq="1"><unclear reason="illegible" cert="low" resp="#km">dominate</unclear></del> <add place="above" seq="2">overturn</add></subst> it</p>
   
 
-   <pb xml:id="leaf001v" facs="loc_sd.00391.jpg" type="verso"/>
+   <pb xml:id="leaf001v" facs="loc_km.00109.jpg" type="verso"/>
   
    
 </body>
