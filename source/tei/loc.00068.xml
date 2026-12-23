@@ -29,11 +29,10 @@
             </titleStmt>
             <editionStmt>
                 <edition>
-                    <date>2003</date>
+                    <date>2026</date>
                 </edition>
             </editionStmt>
             <publicationStmt>
-                
                 <distributor>The Walt Whitman Archive</distributor>
                 <address>
 <addrLine>The Institute for Advanced Technology in the Humanities</addrLine>
@@ -46,22 +45,23 @@
                 <availability>
                     <p>The text of the original item is in the public domain. The text encoding and editorial notes were created and/or prepared by the <hi rend="italic">Walt Whitman Archive</hi> and are licensed under a <ref target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref> (CC BY 4.0). Any reuse of the material should credit the <hi rend="italic">Walt Whitman Archive</hi>.</p>
                 </availability>
-            <idno>loc.00068</idno></publicationStmt>
+            <idno>loc.00068</idno>
+            </publicationStmt>
             <notesStmt>
-                <note type="project" target="#dat1">This manuscript was probably composed in <date notBefore="1887" notAfter="1888">late 1887 or early 1888</date>. "Old Salt Kossabone" was first published in the New York <hi rend="italic">Herald</hi> on
-                    <date when="1888-02-25">February 25, 1888</date>.</note>
-                    <note type="work_relations" target="xxx.00347" cert="high">
-                        <p>"Old Salt Kossabone" was first published in the New York <hi rend="italic">Herald</hi> on
-                            <date when="1888-02-25">February 25, 1888</date>.</p>
-                    </note>
+                <note type="project" target="#dat1">Whitman received, reviewed, and sent back corrected proof pages for <hi rend="italic">Good-Bye My Fancy</hi> in batches. Whitman had sent in the copy for most of the prose section of the volume in mid-March 1891 (see <ref target="loc.08498">loc.08498</ref>). Whitman received page proofs of a portion of the prose section sometime in late March. At that time, there was no content for half of page 41 and all of page 42. Whitman provided additional copy to fill out those pages, returning it to the printer, along with corrections to the surrounding pages, on April 5 (see <ref target="loc.08503">loc.08503</ref>). On or just after April 7, Whitman sent back additional corrections, as well as copy for two additional prose pieces: "Perfect Health" and "Gay-Heartedness" (see <ref target="loc.08519">loc.08519</ref>). Whitman then received the current proof page, making and sending back the corrections around April 12 or 13. An image of the verso is currently unavailable.</note>                
+            
+                    <note type="work_relations" target="xxx.00347" cert="high">"Old Salt Kossabone" was first published in the New York <hi rend="italic">Herald</hi> on February 25, 1888.</note>
             </notesStmt>
             
             <sourceDesc>
-                <bibl><author xml:id="ww">Whitman, Walt</author>
+                <bibl>
+                    <author xml:id="ww">Whitman, Walt</author>
                     
                     <date xml:id="dat1" cert="high" notBefore="1887" notAfter="1888-02-25">Late 1887 or early
                         1888</date>
+                    
                     <title>Old Salt Kossabone</title>
+                    
                     <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
                     <note type="project">Transcribed from digital images of the original.</note>
                 </bibl>
@@ -69,10 +69,13 @@
         </fileDesc>
         <profileDesc>
             <handNotes>
-                <handNote xml:id="h1" scribeRef="#et" medium="black-ink"><persName xml:id="et">Ellen Terry</persName></handNote>
+                <handNote medium="pencil" xml:id="h01" resp="#ww" scope="major"/>
+                <handNote medium="black ink" xml:id="h02" resp="#et" scope="minor"><name xml:id="et">Ellen Terry</name></handNote>
+                <handNote medium="pencil" xml:id="h03" resp="#et" scope="minor"/>
             </handNotes>
         </profileDesc>
         <revisionDesc>
+            <change when="2026-12-23" who="#km">proofed</change>
             <change when="2022-06-06" who="#km">updated relations encoding</change>
             <change when="2022-04-14" who="#as">regularized name for infrastructure</change>
             <change when="2016-09-08" who="#nhg">proofed</change>
@@ -90,15 +93,18 @@
     </teiHeader>
     <text type="manuscript">
         <body>
-            <pb facs="loc.00068.001.jpg" xml:id="leaf001r" type="recto"/>
-            <note rend="circled" place="top" type="authorial">Personal</note>
-            <note rend="circled" place="right" type="authorial">follow copy strictly</note>
+            <pb facs="loc_km.00106.jpg" xml:id="leaf001r" type="recto"/>
+            
+            <note place="top" type="authorial" hand="#h01" rend="underline">Personal</note>
+            
+            <note rend="circled" place="right" type="authorial" hand="#h01">follow copy strictly</note>
+            
             <lg type="poem">
-                <head rend="underline" type="main">Old Salt Kossabone.</head>
+                <head rend="underline" type="main">Old Salt <hi rend="tripleUnderline">K</hi>ossabone.</head>
+                
                 <l>Far back, related on my mother's side,</l>
-                <l>Old Salt Kossabone, I'll tell you how he died;</l>
-                <l>
-                    (Had been a sailor all his life—was nearly 90—
+                <l>Old Salt <hi rend="tripleUnderline">K</hi>ossabone, I'll tell you how he died;</l>
+                <l>(Had been a sailor all his life—was nearly 90—
                     <lb/>lived with his married grandchild Jenny,
                 </l>
                 <l>House on a hill with view of bay at hand, and
@@ -107,57 +113,35 @@
                 <l>The last of afternoons, the evening hours, for many
                     <lb/>a year his regular custom,
                 </l>
-                <l>In his great <add place="supralinear" rend="insertion">arm‑</add>chair by the <del rend="overstrike">front</del> window
-                        seated,
+                <l>In his great <add place="below"><metamark function="add" target="#a001">&#8248;</metamark></add><add place="above" xml:id="a001">arm&#11840;</add>chair by the <del rend="overstrike">front</del> window seated,
                     <lb/>(sometimes indeed through half the day,)
                 </l>
                 <l>Watching the coming, going of the vessels, he
                     <lb/>
-<add place="supralinear" rend="insertion">mutters</add> to
-                        himself—And now the close of all:
+                    <add place="below"><metamark function="add" target="#a002">&#8248;</metamark></add><add place="above" xml:id="a002">mutters</add> to himself—<hi rend="tripleUnderline">A</hi>nd now the close of all:
                 </l>
-                <l>One struggling <add place="supralinear" rend="insertion">out‑bound</add> brig one day baffled for
+                <l>One struggling <add place="below"><metamark function="add" target="#a003">&#8248;</metamark></add><add place="above" xml:id="a003">out&#11840;bound</add> brig one day baffled for
                         long—
-                    <lb/>cross-tides and much wrong‑going.
+                    <lb/>cross-tides and much wrong&#11840;going.
                 </l>
                 <l>At last at night-fall strikes the breeze aright,
                     <lb/>her whole luck veering,
                 </l>
-                <l>And swiftly <subst>
-                            
-                                <del rend="overstrike" seq="1">out</del>
-                                                        
-                                <del rend="overstrike" seq="3"><add place="supralinear" rend="unmarked" seq="2">on</add></del>
-                                                    </subst>
-<subst>
-                            
-                                <del rend="overstrike" seq="1">around</del>
-                                                        
-                                <add place="supralinear" rend="insertion" seq="2">bending round</add>
-                                                    </subst> the cape, the darkness
+                <l>And swiftly <subst><del rend="overstrike" seq="1">out</del> <del rend="overstrike" seq="3"><add place="above" seq="2">on</add></del></subst> <subst><del rend="overstrike" seq="1">around</del> <add place="below" seq="2"><metamark function="add" target="#a004"></metamark></add><add place="above" seq="2" xml:id="a004">bending round</add></subst> the cape, the darkness
                     <lb/>proudly entering, cleaving, as he watches,
                 </l>
-                <l>"She's free—she's on her <subst>
-                            
-                                <del rend="overstrike" seq="1">course</del>
-                                                        
-                                <add place="supralinear" rend="unmarked" seq="2">destination</add></subst>"—these <subst>
-                            
-                                <del rend="overstrike" seq="1">his</del>
-                                                        
-                                <add place="supralinear" rend="unmarked" seq="2">the</add>
-                                                    </subst> last
+                <l>"She's free—she's on her <subst><del rend="overstrike" seq="1">course</del> <add place="above" seq="2">destination</add></subst>"—these <subst><del rend="overstrike" seq="1">his</del> <add place="above" seq="2">the</add></subst> last
                     <lb/>words—when Jenny came, he sat there dead;
                 </l>
-                <l>Dutch Kossabone, Old Salt, related on my
-                    <lb/>mother's side, far back.
-                </l>
-                <closer>
-                    <signed rend="right"><hi rend="underline">Walt Whitman</hi></signed>
-                </closer>
+                <l>Dutch Kossabone, <hi rend="tripleUnderline">O</hi>ld <hi rend="tripleUnderline">S</hi>alt, related on my
+                    <lb/>mother's side, far back.</l>
             </lg>
+            
+            <signed rend="right"><hi rend="underline">Walt Whitman</hi></signed>
+            
             <pb facs="loc.00068.002.jpg" xml:id="leaf001v" type="verso"/>
-            <note type="editorial" resp="#h1" place="bottom">Walt Whitman's Autograph &amp; written lines by him: given me by W. W.—in America in 18[88] —<hi rend="underline">Ellen Terry</hi></note>
+            
+            <note type="editorial" resp="#h02" place="bottom">Walt Whitman's Autograph &amp; written lines by him: given me <add place="above" rend="underline">Ellen Terry=</add> by W. W.&#8212;in America in 18&#8212;<add hand="#h03">[88]</add></note>
         </body>
     </text>
 </TEI>
