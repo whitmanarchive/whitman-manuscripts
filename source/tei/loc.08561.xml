@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?oxygen RNGSchema="http://digitalhumanities.unl.edu/resources/schemas/tei/TEIP5.3.6.0/tei_all.rng" type="xml"?>
+<?oxygen SCHSchema="http://whitmanarchive.org/downloads/whitmanarchive_rules_mss.sch"?>
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="loc.08561"> 
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title level="m" type="main" rend="bracketed">Sands at Seventy</title>
+                <title level="m" type="sub">a machine readable transcription</title>
+                <author>Walt Whitman</author>
+                <editor>Kenneth M. Price</editor>
+                <editor>Ed Folsom</editor>
+                <respStmt>
+                    <resp>Transcription and encoding</resp>
+                    <persName xml:id="km">Kevin McMullen</persName>
+                </respStmt>
+                <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
+                <sponsor>University of Iowa</sponsor>
+                <funder>The National Endowment for the Humanities</funder>
+            </titleStmt>
+            <editionStmt>
+                <edition>
+                    <date>2026</date>
+                </edition>
+            </editionStmt>
+            <publicationStmt>
+                <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
+                <address>
+                    <addrLine>Center for Digital Research in the Humanities</addrLine>
+                    <addrLine>319 Love Library</addrLine>
+                    <addrLine>University of Nebraska-Lincoln</addrLine>
+                    <addrLine>P.O. Box 884100</addrLine>
+                    <addrLine>Lincoln, NE 68588-4100</addrLine>
+                </address>
+                <availability>
+                    <p>The text of the original document is in the public domain. Subject to certain exceptions, public domain works may be freely copied or used in the creation of derivative works without permission, or authorization, of the former copyright owners.</p>
+                    <p>
+                        The text encoding was created and/or prepared by the Walt Whitman Archive and is governed by a
+                        <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
+                        (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
+                </availability>
+                <idno>loc.08561</idno>
+            </publicationStmt>
+            <notesStmt>
+                <note type="project" target="#dat1">Whitman received, reviewed, and sent back proof pages for <hi rend="italic">November Boughs</hi> in batches. Horace Traubel's comments in <hi rend="italic">With Walt Whitman in Camden</hi> suggest that the corrections on this page were made by <ref target="med.00001.079">June 15, 1888</ref>, by which date Traubel notes that Whitman had finished correcting proofs up to page 36, which would have included the present page. The corrections were therefore likely made sometime in early-to-mid June 1888. The next grouping of pages can be viewed <ref target="loc.08560">here</ref>. An image of the verso is not currently available.</note>
+                
+                <note type="work_relations" target="xxx.00310" cert="high">A corrected page proof of a portion of the "Sands at Seventy" section of <hi rend="italic">November Boughs</hi> (1888).</note>
+            </notesStmt>
+            
+            <sourceDesc>
+                <bibl>
+                    <author xml:id="ww">Whitman, Walt</author>
+                    
+                    <title>Walt Whitman Papers in the Charles E. Feinberg Collection: Oversize, 1844-1952; Literary File; Books; November Boughs ( 1888 ); Proofs; Galley proofs (Container 23)</title>  
+                    
+                    <date notBefore="1888-06-01" notAfter="1888-06-15" cert="high" xml:id="dat1">Early-to-mid June 1888</date>
+                    
+                    <idno type="callno">mss18630, box OV 4</idno>
+                    
+                    <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
+                    
+                    <note>Transcribed from digital images of the original.</note>
+                    
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <handNotes>
+                <handNote medium="pencil" xml:id="h01" resp="#ww" scope="minor"/>
+                <handNote medium="letterpress" xml:id="h02" resp="#unk" scope="major"><name xml:id="unk">Unknown</name></handNote>
+                <handNote medium="pencil" xml:id="h03" resp="#unk1" scope="major"><name xml:id="unk1">Unknown</name></handNote>
+            </handNotes>
+        </profileDesc>
+        <revisionDesc>
+            <change when="2026-12-23" who="#km">transcribed, encoded, and proofed</change>
+        </revisionDesc>
+    </teiHeader>
+    
+    <text type="manuscript">
+        <body>
+            
+            <pb xml:id="leaf001r" facs="loc_ja.00168.jpg" type="recto"/>
+            
+            <fw><seg rend="left">28</seg> <seg rend="center">SANDS AT SEVENTY.</seg></fw>
+            
+            <lg type="poem">
+                <note type="work_relations" target="xxx.00344"></note>
+                <head type="main">OF THAT BLITHE THROAT OF THINE.</head>
+                
+                <note type="textual" rend="small">[More than eighty-three degrees north—about a good day's steaming distance to the Pole by one of our fast oceaners in clear water—Greely the explorer heard the <lb/>song of a single snow-bird merrily sounding over the desolation.]</note>
+                
+                <l>Of that blithe throat of thine from arctic bleak and blank,</l>
+                <l>I'll mind the lesson, solitary bird—let me too welcome chilling <lb/>drifts,</l>
+                <l>E'en the profoundest chill, as now—a torpid pulse, a brain <choice><orig>un-<lb/>nerv'd</orig><reg>unnerv'd</reg></choice>,</l>
+                <l>Old age land-lock'd within its winter bay—(cold, cold, O cold!)</l>
+                <l>These snowy hairs, my feeble arm, my frozen feet,</l>
+                <l>For them thy faith, thy rule I take, and grave it to the last;</l>
+                <l>Not summer's zones alone—not chants of youth, or south's warm <lb/>tides alone,</l>
+                <l>But held by sluggish floes, pack'd in the northern ice, the cumulus <lb/>of years,</l>
+                <l>These with gay heart I also sing.</l>
+            </lg>
+               
+                <lg type="poem"> 
+                    <note type="work_relations" target="xxx.00345"></note>
+                    <head type="main">BROADWAY.</head>
+                    
+                    <l>What hurrying human tides, or day or night!</l>
+                    <l>What passions, winnings, losses, ardors, swim thy waters!</l>
+                    <l>What whirls of evil, bliss and sorrow, stem thee!</l>
+                    <l>What curious questioning glances—glints of love!</l>
+                    <l>Leer, envy, scorn, contempt, hope, aspiration!</l>
+                    <l>Thou portal—thou arena—thou of the myriad long-drawn lines <lb/>and groups!</l>
+                    <l>(Could but thy flagstones, curbs, façades, tell their inimitable <lb/>tales;</l>
+                    <l>Thy windows rich, and huge hotels—thy side<hi rend="underline" hand="#h03" xml:id="j001"> </hi><add place="right" hand="#h03"><metamark function="question" target="#j001">?</metamark></add><add place="right" hand="#h01" xml:id="a001">&#11840;<metamark function="emphasize" target="#a001">/</metamark></add>walks wide;)</l>
+                    <l>Thou of the endless sliding, mincing, shuffling
+                        feet!</l>
+                    <l>Thou, like the parti-colored world itself—like infinite, teeming, <lb/>mocking life!</l>
+                    <l>Thou visor'd, vast, unspeakable show and lesson!</l>
+                </lg>
+                
+                <lg type="poem">
+                    <note type="work_relations" target="xxx.00346"></note>
+                    <head type="main">TO GET THE FINAL LILT OF SONGS.</head>
+                    
+                    <l>To get the final lilt of songs,</l>
+                    <l>To penetrate the inmost lore of poets—to know the mighty ones,</l>
+                    <l>Job, Homer, Eschylus, Dante, Shakspere, Tennyson, Emerson;</l>
+                    <l>To diagnose the shifting-delicate tints of love and pride and <lb/>doubt—to truly understand,</l>
+                    <l>To encompass these, the last keen faculty and entrance-price,</l>
+                    <l>Old age, and what it brings from all its past experiences.</l>
+                </lg>
+            
+            <pb xml:id="leaf001v" type="verso"/>
+            
+        </body>
+    </text>
+</TEI>
