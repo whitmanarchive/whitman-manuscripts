@@ -6,7 +6,6 @@
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    
     <title level="m" type="main" rend="bracketed">Old Poets.</title>
     <title level="m" type="sub">a machine readable transcription</title>
     <author>Walt Whitman</author>
@@ -15,8 +14,8 @@
     <editor>Matt Cohen</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
-     
      <persName xml:id="sd">Sarah Danielson</persName>
+     <persName xml:id="km">Kevin McMullen</persName>
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
     <sponsor>University of Iowa</sponsor>
@@ -28,7 +27,6 @@
     </edition>
    </editionStmt>
    <publicationStmt>
-    
     <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
     <address>
      <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -44,17 +42,13 @@
       <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
       (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
     </availability>
-    
-    
     <idno>loc.08520</idno>
    </publicationStmt>
    <notesStmt>
     <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
     
     
-    <note type="work_relations" target="xxx." cert="high">
-     <p></p>
-    </note>
+    <note type="work_relations" target="xxx." cert="high"></note>
    </notesStmt>
    
    <sourceDesc>
@@ -63,30 +57,27 @@
      
      <title>Walt Whitman Papers in the Charles E. Feinberg Collection: Oversize, 1844-1952; Literary File; Books; Good-Bye My Fancy ( 1891); Proofs; Proof sheets; Second set (Container 20)</title>  
      
-     
      <date when="1891">1891</date>
      
      <idno type="callno">mss18630, box OV 3</idno>
      
-     
      <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
      
      <note>Transcribed from digital images of the original.</note>
-     
     </bibl>
    </sourceDesc>
   </fileDesc>
   <profileDesc>
    <handNotes>
     <handNote medium="black ink" xml:id="h01" resp="#ww"/>
-    <handNote medium="printed type" xml:id="h02" resp="#unk" scope="major"><name xml:id="unk">Unknown</name></handNote>
-    <handNote medium="pencil" xml:id="h03" resp="#unk"/>
+    <handNote medium="letterpress" xml:id="h02" resp="#unk" scope="major"><name xml:id="unk">Unknown</name></handNote>
+    <handNote medium="pencil" xml:id="h03" resp="#unk1"><name xml:id="unk1">Unknown</name></handNote>
     <handNote medium="pencil" xml:id="h04" resp="#ww"/>
     <handNote medium="blue pencil" xml:id="h05" resp="#unk"/>
    </handNotes>
   </profileDesc>
   <revisionDesc>
-   
+   <change when="2026-12-23" who="#km">proofed</change>
    <change when="2026-01-13" who="#sd">transcribed and encoded</change>
    <change when="2026-01-15" who="#sd">transcribed and encoded</change>
    <change when="2026-01-20" who="#sd">transcribed and encoded</change>
@@ -108,16 +99,20 @@
    
    <note type="editorial" hand="#h03" place="top" rend="underline"><unclear reason="illegible" cert="low" resp="#sd">P</unclear></note>
    
-   <note type="editorial" hand="#h05" place="top">Except <unclear reason="illegible" cert="low" resp="#sd">Swift</unclear></note>
-   
    <head type="main">OLD POETS.</head>
    
-   <p>
-    P<hi rend="smallcaps">OETRY</hi> (I am clear) is eligible of something far more ripen'd and ample, our lands and pending days, than it has yet produced from any utterance old or new. Modern or new poetry, too, (viewing or challenging it with severe criticism,) is largely a <hi rend="marked" hand="#h03" xml:id="j003">v<add place="above"><metamark target="#j003" function="adjust">wf</metamark></add></hi>oid&#8212;while the very cognizance, or even suspicion of that void, and the need of filling it, proves a certainty of the hidden and waiting supply. Leaving other lands and languages to speak for themselves, we can abruptly but deeply suggest it best from our own&#8212;going first to oversea illustrations, and standing on them. Think of Byron, Burns, Shelley, Keats, (even first-raters, "the brothers of the radiant summit," as William O'Connor calls them,) as having done only their precursory and 'prentice work, and all their best and real poems being left yet un<del rend="overstrike" hand="#h03" xml:id="d001">w</del><add place="left" hand="#h03"><metamark target="#d001" function="delete">X</metamark></add>rought, untouch'd. Is it difficult to imagine ahead of us and them, evolv'd from them, poesy completer far than any they themselves fulfill'd? One has in his eye and mind some very large, very old, entirely sound and vital tree or vine, like certain hardy, ever-fruitful specimens in California and Canada, or down in Mexico, (and indeed in all lands) beyond the chronological records&#8212;illustrations of growth, continuity, power, amplitude and <hi rend="italics">exploitation</hi>, almost beyond statement, but proving fact and possibility, outside of argument. 
+   <p>P<hi rend="smallcaps">OETRY</hi> (I am clear) is eligible of something far more ripen'd and ample, our lands and pending days, than it has yet produced from any utterance old or new. Modern or new poetry, too, (viewing or challenging it with severe criticism,) is largely a <hi rend="circled" hand="#h03" xml:id="j003">v<add place="above" rend="marked"><metamark target="#j003" function="adjust">wf</metamark></add></hi>oid&#8212;while the very cognizance, or even suspicion of that void, and the need of filling it, proves a certainty of the hidden and waiting supply. Leaving other lands and languages to speak for themselves, we can abruptly but deeply suggest it best from our own&#8212;going first to oversea illustrations, and standing on them. Think of Byron, Burns, Shelley, Keats, (even first-raters, "the brothers of the radiant summit," as William O'Connor calls them,) as having done only their precursory and 'prentice work, and all their best and real poems being left yet un<del rend="overstrike" hand="#h03" xml:id="d001">w</del><add place="left" hand="#h03"><metamark target="#d001" function="delete">X</metamark></add>rought, untouch'd. Is it difficult to imagine ahead of us and them, evolv'd from them, poesy completer far than any they themselves fulfill'd? One has in his eye and mind some very large, very old, entirely sound and vital tree or vine, like certain hardy, ever-fruitful specimens in California and Canada, or down in Mexico, (and indeed in all lands) beyond the chronological records&#8212;illustrations of growth, continuity, power, amplitude and <hi rend="italics">exploitation</hi>, almost beyond statement, but proving fact and possibility, outside of argument. 
    </p>
    
    <p>
-    Perhaps, indeed, the rarest and most blessed quality of transcendent noble poetry&#8212;as of law, and of the profoundest wisdom and aestheticism&#8212;is, (I would suggest,) from the sane, completed, vital, capable old age. The final proof of song or personality is a sort of matured, accreted, superb, evoluted, almost divine, impalpable diffuseness and atmosphere or invisible magnetism, dissolving and embracing all&#8212;and not any special achievement of passion, pride, metrical form, epigram, plot, thought, or what is call'd beauty. The bud of the rose or the half-brown flower is beautiful, of course, but only the perfected bloom or apple or finish'd wheat-head is beyond the rest. Completed fruitage like this comes (in my opinion) to a grand age, in man or woman, through an essentially sound continuated physiology and psychology (both important) and is the culminating glorious aureole of all and several preceding. Like the tree or vine just mention'd,<fw rend="left">(24)</fw><cb/> <fw rend="center" xml:id="d003"><subst hand="#h05"><del rend="overstrike" seq="1">OLD POETS.</del><add place="top" seq="2" xml:id="a003" rend="marked">Good-bye My Fancy.</add></subst></fw><add hand="#h03" rend="marked"><metamark function="emphasize" target="#d003">)</metamark></add><add hand="#h03" place="top"><metamark function="emphasize" target="#d003">)</metamark></add><fw rend="right">25</fw>it stands at last in a beauty, power and productiveness of its own, above all others, and of a sort and style uniting all criticisms, proofs and adherences.
+    Perhaps, indeed, the rarest and most blessed quality of transcendent noble poetry&#8212;as of law, and of the profoundest wisdom and aestheticism&#8212;is, (I would suggest,) from the sane, completed, vital, capable old age. The final proof of song or personality is a sort of matured, accreted, superb, evoluted, almost divine, impalpable diffuseness and atmosphere or invisible magnetism, dissolving and embracing all&#8212;and not any special achievement of passion, pride, metrical form, epigram, plot, thought, or what is call'd beauty. The bud of the rose or the half-brown flower is beautiful, of course, but only the perfected bloom or apple or finish'd wheat-head is beyond the rest. Completed fruitage like this comes (in my opinion) to a grand age, in man or woman, through an essentially sound continuated physiology and psychology (both important) and is the culminating glorious aureole of all and several preceding. Like the tree or vine just mention'd,<fw rend="left">(24)</fw>
+    
+    <cb rend="vertbar-full"/> 
+    
+    <fw rend="center" xml:id="d003"><subst hand="#h05"><del rend="overstrike" seq="1">OLD POETS.</del><add place="top" seq="2" xml:id="a003" rend="marked">Good-bye My Fancy.</add></subst></fw><add hand="#h03" rend="marked"><metamark function="emphasize" target="#d003">)</metamark></add><add hand="#h03" place="top"><metamark function="emphasize" target="#d003">)</metamark></add><fw rend="right">25</fw><note type="collaborative" hand="#h05" place="top">Except <unclear reason="illegible" cert="low" resp="#km">sink</unclear></note>
+    
+    
+    it stands at last in a beauty, power and productiveness of its own, above all others, and of a sort and style uniting all criticisms, proofs and adherences.
    </p>
    
    <p>
@@ -155,7 +150,7 @@
    
    <pb xml:id="leaf001v" facs="loc_cm.00021.jpg" type="verso"/>
    
-   <note type="authorial" hand="#h01" place="top">Ferguson printer 15 n 7th st; Phila:</note>
+   <note type="authorial" hand="#h01" place="top">Ferguson<lb/> printer<lb/> 15 n 7th st;<lb/> Phila:</note>
    
    
    </body>
