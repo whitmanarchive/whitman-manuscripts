@@ -6,17 +6,15 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                
-                <title level="m" type="main" rend="bracketed">Sands at Seventy.</title>
+                <title level="m" type="main" rend="bracketed">Sands at Seventy</title>
                 <title level="m" type="sub">a machine readable transcription</title>
                 <author>Walt Whitman</author>
                 <editor>Kenneth M. Price</editor>
                 <editor>Ed Folsom</editor>
-                <editor>Matt Cohen</editor>
                 <respStmt>
                     <resp>Transcription and encoding</resp>
-                    
                     <persName xml:id="sd">Sarah Danielson</persName>
+                    <persName xml:id="km">Kevin McMullen</persName>
                 </respStmt>
                 <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
                 <sponsor>University of Iowa</sponsor>
@@ -28,7 +26,6 @@
                 </edition>
             </editionStmt>
             <publicationStmt>
-                
                 <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
                 <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -44,17 +41,12 @@
                         <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
                         (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
                 </availability>
-                
-                
                 <idno>loc.08559</idno>
             </publicationStmt>
             <notesStmt>
-                <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
+                <note type="project" target="#dat1">Whitman received, reviewed, and sent back proof pages for <hi rend="italic">November Boughs</hi> in batches. Horace Traubel's comments in <hi rend="italic">With Walt Whitman in Camden</hi> suggest that the corrections on this page were made by <ref target="med.00001.079">June 15, 1888</ref>, by which date Traubel notes that Whitman had finished correcting proofs up to page 36, which would have included the present page. The corrections were therefore likely made sometime in early-to-mid June 1888. The previous grouping of proof pages can be viewed <ref target="loc.08560">here</ref>; the next grouping of pages can be viewed <ref target="loc.08558">here</ref>. An image of the verso is not currently available.</note>
                 
-                
-                <note type="work_relations" target="xxx." cert="high">
-                    <p></p>
-                </note>
+                <note type="work_relations" target="xxx.00310" cert="high">A corrected page proof of a portion of the "Sands at Seventy" section of <hi rend="italic">November Boughs</hi> (1888).</note>
             </notesStmt>
             
             <sourceDesc>
@@ -63,33 +55,26 @@
                     
                     <title>Walt Whitman Papers in the Charles E. Feinberg Collection: Oversize, 1844-1952; Literary File; Books; November Boughs ( 1888 ); Proofs; Galley proofs (Container 23)</title>  
                     
-                    
-                    <date when="1891">1891</date>
+                    <date notBefore="1888-06-01" notAfter="1888-06-15" cert="high" xml:id="dat1">Early-to-mid June 1888</date>
                     
                     <idno type="callno">mss18630, box OV 4</idno>
-                    
                     
                     <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
                     
                     <note>Transcribed from digital images of the original.</note>
-                    
                 </bibl>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
             <handNotes>
-                <handNote medium="black ink" xml:id="h01" resp="#ww"/>
-                <handNote medium="printed type" xml:id="h02" resp="#unk" scope="major"><name xml:id="unk">Unknown</name></handNote>
-                <handNote medium="pencil" xml:id="h03" resp="#unk"/>
-                <handNote medium="pencil" xml:id="h04" resp="#ww"/>
-                <handNote medium="blue pencil" xml:id="h05" resp="#ww"/>
+                <handNote medium="pencil" xml:id="h01" resp="#ww" scope="minor"/>
+                <handNote medium="letterpress" xml:id="h02" resp="#unk" scope="major"><name xml:id="unk">Unknown</name></handNote>
+                <handNote medium="pencil" xml:id="h03" resp="#unk1" scope="major"><name xml:id="unk1">Unknown</name></handNote>
             </handNotes>
         </profileDesc>
         <revisionDesc>
-            
-            
+            <change when="2026-12-23" who="#km">proofed</change>
             <change when="2026-02-10" who="#sd">transcribed and encoded</change>
-            
         </revisionDesc>
     </teiHeader>
     
@@ -98,11 +83,14 @@
             
             <pb xml:id="leaf001r" facs="loc_ja.00166.jpg" type="recto"/>
             
-            <fw rend="center">SANDS AT SEVENTY.</fw> <fw rend="right">33</fw>
+            <fw><seg rend="center">SANDS AT SEVENTY.</seg> <seg rend="right">33</seg></fw> 
             
-            <div>
-                <head type="main">THE VOICE OF THE RA<gap reason="illegible" extent="three characters" xml:id="j001"/><add hand="#h03" place="above"><metamark target="#j001" function="emphasize">&#10003;</metamark></add></head>
+          
+                
                 <lg type="poem">
+                    <note type="work_relations" target="xxx.00359" cert="high"/>
+                    <head type="main">THE VOICE OF THE RAI<gap reason="illegible" extent="two character" xml:id="j001"/><add hand="#h03" place="above"><metamark target="#j001" function="emphasize">&#10003;</metamark></add></head>
+                    
                     <l>And who are thou? said I to the soft-falling shower,</l>
                     <l>Which, strange to tell, gave me an answer, as here translated:</l>
                     <l>I am the Poem of Earth, said the voice of the rain,</l>
@@ -111,42 +99,42 @@
                     <l>I descend to lave the drouths, atomies, dust-layers of the globe,</l>
                     <l>And all that in them without me were seeds only, latent, unborn;</l>
                     <l>And forever, by day and night, I give back life to my own<lb/> origin, and make pure and beautify it:</l>
-                    <l>(For song, issuing from its birth-place, after fulfilment, <choice><orig>wander-<lb/>ing</orig><reg>wandering</reg></choice>,</l>
+                    <l>(For song, issuing from its birth-place, after fulfilment, <choice><orig>wander-<lb/>ing,</orig><reg>wandering,</reg></choice></l>
                     <l>Reck'd or unreck'd, duly with love returns.)</l>
                 </lg>
-            </div>
             
-            <div>
-                <head type="main">SOON SHALL THE WINTER'S FOIL BE HERE.</head>
                 <lg type="poem">
+                    <note type="work_relations" target="xxx.00360" cert="high"/>
+                    <head type="main">SOON SHALL THE WINTER'S FOIL BE HERE.</head>
+                    
                     <l>Soon shall the winter's foil be here;</l>
                     <l>Soon shall these icy ligatures unbind and melt&#8212;A little while,</l>
                     <l>And air, soil, wave, suffused shall be in softness, bloom and<lb/> growth&#8212;a thousand forms shall rise</l>
-                    <l>From the<gap reason="illegible" extent="one character"/>e dead clods and chills as from low burial graves.</l>
+                    <l>From the<gap reason="page torn" extent="one character"/>e dead clods and chills as from low burial graves.</l>
                     <l>Thine eyes, ears&#8212;all thy best attributes&#8212;all that takes cognizance<lb/> of natural beauty,</l>
                     <l>Shall wake and fill. Thou shalt perceive the simple shows, the<lb/> delicate miracles of earth,</l>
-                    <l>Dandelions, clover, the emerald grass, the early scents and <choice><orig>flow-<lb/>ers</orig><reg>flowers</reg></choice>,</l>
-                    <l>The arbutus under foot, the willow's yellow-green, the <choice><orig>blossom-<lb/>ing</orig><reg>blossoming</reg></choice> plum and cherry;</l>
+                    <l>Dandelions, clover, the emerald grass, the early scents and <choice><orig>flow-<lb/>ers,</orig><reg>flowers,</reg></choice></l>
+                    <l>The arbutus under foot, the willow's yellow-green, the <choice><orig>blossom-<lb/>ing</orig><reg>blossoming<lb/></reg></choice> plum and cherry;</l>
                     <l>With these the robin, lark and thrush, singing their songs&#8212;the<lb/> flitting bluebird;</l>
                     <l>For such the scenes the annual play brings on.</l>
                 </lg>
-            </div>
             
-            <div>
-                <head type="main">WHILE NOT THE PAST FORGETTING.</head>
                 <lg type="poem">
+                    <note type="work_relations" target="xxx.00361" cert="high"/>
+                    <head type="main">WHILE NOT THE PAST FORGETTING.</head>
+                    
                     <l>While not the past forgetting,</l>
-                    <l>To-day, at least, contention sunk entire&#8212;peace, brotherhood <choice><orig>up-<lb/>risen</orig><reg>uprisen</reg></choice>;</l>
+                    <l>To-day, at least, contention sunk entire&#8212;peace, brotherhood <choice><orig>up-<lb/>risen;</orig><reg>uprisen;</reg></choice></l>
                     <l>For sing reciprocal out Northern, Southern hands,</l>
-                    <l>Lay on the graves of all dead soldiers, North or South<add hand="#h03" xml:id="a001">&#8248;</add><add hand="#h03" place="right">,<metamark target="#a001" function="emphasize">/</metamark></add></l>
+                    <l>Lay on the graves of all dead soldiers, North or South<add hand="#h01" xml:id="a001">&#8248;</add><add hand="#h01" place="right">,<metamark target="#a001" function="emphasize">/</metamark></add></l>
                     <l>(Nor for the past alone&#8212;for meanings to the future,)</l>
                     <l>Wreaths of roses and branches of palm.</l>
                 </lg>
-                <note target="authorial">Publish'd May 30, 1888.</note>
-            </div>
+                <note target="textual" rend="small">Publish'd May 30, 1888.</note>
             
-            <fw rend="left">3</fw>
+            <fw><seg rend="left">3</seg></fw>
             
+            <pb xml:id="leaf001v" type="verso"/>
             
         </body>
     </text>
