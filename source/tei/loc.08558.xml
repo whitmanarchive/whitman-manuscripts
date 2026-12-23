@@ -44,8 +44,7 @@
                 <idno>loc.08558</idno>
             </publicationStmt>
             <notesStmt>
-                <note type="project" target="#dat1">Whitman received, reviewed, and sent back proof pages for <hi rend="italic">November Boughs</hi> in batches. Horace Traubel's comments in <hi rend="italic">With Walt Whitman in Camden</hi> suggest that the corrections on this page were made sometime between <ref target="med.00001.084">June 20</ref> and <ref target="med.00001.088">June 24, 1888</ref> (on this latter date, Traubel notes that he suggested a change to "An Evening Lull," a suggestion that has been implemented in the present proof).</note>
-                
+                <note type="project" target="#dat1">Whitman received, reviewed, and sent back proof pages for <hi rend="italic">November Boughs</hi> in batches. Horace Traubel's comments in <hi rend="italic">With Walt Whitman in Camden</hi> suggest that the corrections on this page were made by <ref target="med.00001.079">June 15, 1888</ref>, by which date Traubel notes that Whitman had finished correcting proofs up to page 36, which would have included the present page. The corrections were therefore likely made sometime in early-to-mid June 1888. The previous grouping of proof pages can be viewed <ref target="loc.08559">here</ref>; the next grouping of pages can be viewed <ref target="loc.08557">here</ref>.</note>
                 
                 <note type="work_relations" target="xxx.00310" cert="high">A corrected page proof of a portion of the "Sands at Seventy" section of <hi rend="italic">November Boughs</hi> (1888).</note>
             </notesStmt>
@@ -56,26 +55,21 @@
                     
                     <title>Walt Whitman Papers in the Charles E. Feinberg Collection: Oversize, 1844-1952; Literary File; Books; November Boughs ( 1888 ); Proofs; Galley proofs (Container 23)</title>  
                     
-                    
-                    <date when="1891">1888</date><!-- update -->
+                    <date notBefore="1888-06-01" notAfter="1888-06-15" cert="high" xml:id="dat1">Early-to-mid June 1888</date>
                     
                     <idno type="callno">mss18630, box OV 4</idno>
-                    
                     
                     <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
                     
                     <note>Transcribed from digital images of the original.</note>
-                    
                 </bibl>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
             <handNotes>
-                <handNote medium="black ink" xml:id="h01" resp="#ww"/>
-                <handNote medium="printed type" xml:id="h02" resp="#unk" scope="major"><name xml:id="unk">Unknown</name></handNote>
-                <handNote medium="pencil" xml:id="h03" resp="#unk"/>
-                <handNote medium="pencil" xml:id="h04" resp="#ww"/>
-                <handNote medium="blue pencil" xml:id="h05" resp="#ww"/>
+                <handNote medium="pencil" xml:id="h01" resp="#ww" scope="minor"/>
+                <handNote medium="letterpress" xml:id="h02" resp="#unk" scope="major"><name xml:id="unk">Unknown</name></handNote>
+                <handNote medium="pencil" xml:id="h03" resp="#unk1" scope="major"><name xml:id="unk1">Unknown</name></handNote>
             </handNotes>
         </profileDesc>
         <revisionDesc>
@@ -89,30 +83,33 @@
             
             <pb xml:id="leaf001r" facs="loc_ja.00165.jpg" type="recto"/>
             
-            <fw rend="center">SANDS AT SEVENTY.</fw> <fw rend="right">35</fw>
+            <fw><seg rend="center">SANDS AT SEVENTY.</seg> <seg rend="right">35</seg></fw> 
             
-            <div>
-                <head type="main"><del rend="overstrike" hand="#h04" xml:id="d001"><hi rend="underline" hand="#h03" xml:id="j001">AFTER</hi></del><add hand="#h03" place="right"><metamark target="#j001" function="unknown">?</metamark></add><add hand="#h04" place="right"><metamark target="#d001" function="delete">&#948;</metamark></add> TWENTY YEARS.</head>
+                
                 <lg type="poem">
+                    <note type="work_relations" target="xxx.00365" cert="high"/>
+                    <head type="main"><del rend="overstrike" hand="#h01" xml:id="d001"><hi rend="underline" hand="#h03" xml:id="j001">AFTER</hi></del><add hand="#h03" place="right"><metamark target="#j001" function="unknown">?</metamark></add> <add hand="#h01" place="right"><metamark target="#d001" function="delete">&#948;</metamark></add> TWENTY YEARS.</head>
+                    
                     <l>Down on the ancient wharf, the sand, I sit, with a new-comer<lb/> chatting:</l>
-                    <l>He shipp'd as green-hand boy, and sail'd away, (took some <choice><orig>sud-<lb/> den</orig><reg>sudden</reg></choice> vehement notion;)</l>
+                    <l>He shipp'd as green-hand boy, and sail'd away, (took some <choice><orig>sud-<lb/> den</orig><reg>sudden<lb/></reg></choice> vehement notion;)</l>
                     <l>Since, twenty years and more have circled round and round,</l>
                     <l>While he the globe was circling round and round,&#8212;and now<lb/> returns:</l>
                     <l>How changed the place&#8212;all the old land-marks gone&#8212;the<lb/> parents dead;</l>
-                    <l>(Yes, he comes back <hi rend="italics">to lay in port for good&#8212;to settle</hi>&#8212;has a <choice><orig>well-<lb/> filled</orig><reg>well-fill'd</reg></choice> purse&#8212;no spot will do but this;)</l>
-                    <l>The little boat that scull'd him from the sloop, now held in leash I see,</l>
+                    <l>(Yes, he comes back <hi rend="italics">to lay in port for good&#8212;to settle</hi>&#8212;has a <choice><orig>well-<lb/> filled</orig><reg>well-fill'd<lb/></reg></choice> purse&#8212;no spot will do but this;)</l>
+                    <l>The little boat that scull'd him from the sloop, now held in<lb/> leash I see,</l>
                     <l>I hear the slapping waves, the restless keel, the rocking in the<lb/> sand,</l>
                     <l>I see the sailor kit, the canvas bag, the great box bound with<lb/> brass,</l>
                     <l>I scan the face all berry-brown and bearded&#8212;the stout-strong<lb/> frame,</l>
                     <l>Dress'd in its russet suit of good Scotch cloth:</l>
                     <l>(Then what the told-out story of those twenty years? What of<lb/> the future?)</l>
                 </lg>
-            </div>
             
-            <div>
-                <head type="main">ORANGE BUDS BY MAIL FROM FLORIDA.</head>
                 <lg type="poem">
-                    <note type="authorial">[Voltaire closed a famous argument by claiming that a ship of war and the grand opera were proofs enough of civilization's and France's progress, in his day.]</note>
+                    <note type="work_relations" target="xxx.00366" cert="high"/>
+                    <head type="main">ORANGE BUDS BY MAIL FROM FLORIDA.</head>
+                    
+                    <note type="textual" rend="small">[Voltaire closed a famous argument by claiming that a ship of war and the grand opera were proofs enough of civilization's and France's progress, in his day.]</note>
+                    
                     <l>A lesser proof than old Voltaire's, yet greater,</l>
                     <l>Proof of this present time, and thee, thy broad expanse,<lb/> America,</l>
                     <l>To my plain Northern hut, in outside clouds and snow,</l>
@@ -121,16 +118,17 @@
                     <l>Now here their sweetness through my room unfolding,</l>
                     <l>A bunch of orange buds by main from Florida.</l>
                 </lg>
-            </div>
-            
-            <div>
-                <head type="main">TWILIGHT.</head>
+         
+                
                 <lg type="poem">
+                    <note type="work_relations" target="xxx.00367" cert="high"/>
+                    <head type="main">TWILIGHT.</head>
+                    
                     <l>The soft voluptuous opiate shades,</l>
                     <l>The sun just gone, the eager light dispell'd&#8212;(I too will soon be<lb/> gone, dispell'd,)</l>
                     <l>A haze&#8212;nirwana&#8212;rest and night&#8212;oblivion.</l>
                 </lg>
-            </div>
+         
           
             <pb xml:id="leaf001v" type="verso"/>
         </body>
