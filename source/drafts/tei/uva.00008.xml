@@ -1,23 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?oxygen RNGSchema="http://digitalhumanities.unl.edu/resources/schemas/tei/TEIP5.3.6.0/tei_all.rng" type="xml"?>
 <?oxygen SCHSchema="http://whitmanarchive.org/downloads/whitmanarchive_rules_mss.sch"?>
-
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="<!-- ADD THE UNIQUE ID HERE -->"> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="uva.00008"> 
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    
-    <title level="m" type="main" rend="bracketed"><!-- ADD THE TITLE HERE--></title>
+    <title level="m" type="main" rend="bracketed">As I conclude</title>
     <title level="m" type="sub">a machine readable transcription</title>
     <author>Walt Whitman</author>
     <editor>Kenneth M. Price</editor>
     <editor>Ed Folsom</editor>
-    <editor>Matt Cohen</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
-     
-<!-- IF YOU ARE NOT TARA, TYPE YOUR FIRST AND LAST NAME BELOW AND UPDATE INITIALS -->
-     <persName xml:id="tb">Tara Ballard</persName>
+     <persName xml:id="bb">Brett Barney</persName>
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
     <sponsor>University of Iowa</sponsor>
@@ -29,7 +24,6 @@
     </edition>
    </editionStmt>
    <publicationStmt>
-    
     <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
     <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -40,74 +34,54 @@
                 </address>
     <availability>
      <p>The text of the original document is in the public domain. Subject to certain exceptions, public domain works may be freely copied or used in the creation of derivative works without permission, or authorization, of the former copyright owners.</p>
-     <p>
-      The text encoding and editorial notes were created and/or prepared by the Walt Whitman Archive and are governed by a
-      <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
-      (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
+     <p>The text encoding and editorial notes were created and/or prepared by the Walt Whitman Archive and are governed by a <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref> (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
     </availability>
-    
-
-   <idno><!-- ADD THE UNIQUE ID HERE --></idno>
+   <idno>uva.00008</idno>
    </publicationStmt>
    <notesStmt>
-    <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
+    <note type="project" target="#dat1">In a <ref target="loc.07522">letter to Richard Maurice Bucke</ref>, dated November 4, 1888, Whitman notes that he is in the process of working on a "short concluding note at end" for what he <hi rend="italic">Complete Poems &amp; Prose</hi>. Whitman dated a later, <ref target="loc.02148">complete draft</ref> of the "Note at End" <ref target="loc.07465">November 10</ref>, so the present manuscript was almost certainly composed sometime in the first weeks of November 1888.</note>
     
-    
-    <note type="work_relations" target="xxx." cert="high"><!-- IF YOU KNOW THE WORK TO WHICH THIS MANUSCRIPT LED, INCLUDE THE WORK ID AS THE VALUE OF "TARGET"; IF THERE IS AN EAD ENTRY FOR THE MANUSCRIPT, COPY AND PASTE THE MANUSCRIPT DESCRIPTION HERE, AS THE CONTENT OF THIS NOTE; IT WILL BE EDITED LATER BY KEVIN OR BRETT --></note>
+    <note type="work_relations" cert="high" target="xxx.00934">This manuscript comprises the earliest known extant draft material for "Note at Beginning" and "Note at End," the short prose pieces Whitman wrote especially for the 1888 volume <hi rend="italic">Complete Poems and Prose</hi>. They were not reprinted during his lifetime.</note>
    </notesStmt>
    
    <sourceDesc>
     <bibl>
      <author xml:id="ww">Whitman, Walt</author>
-     
-     <title><!-- IF THE REPOSITORY PROVIDES A TITLE FOR THIS SPECIFIC MANUSCRIPT, ENTER IT HERE, EXACTLY AS IT APPEARS IN THEIR DOCUMENTATION. IF THE REPOSITORY DOES NOT SUPPLY A TITLE, REPEAT THE TITLE USED ABOVE (IN TITLESTMT). IF IT'S BRACKETED, RENDER IT WITH THE BRACKETS (E.G., [The most immense]). IF WE ARE USING OUR OWN TITLE, ADD A "RESP" ATTRIBUTE TO TITLE, WITH A VALUE OF "#wwa" (<title resp="#wwa">)--></title>  
-     
-<!--   USE THE <DATE> BELOW TO PROVIDE INFORRMATION ABOUT WHEN THE MANUSCRIPT WAS PROBABLY WRITTEN. THE CONTENT OF THE ELEMENT SHOULD BE A HUMAN-READABLE PHRASE. IF YOU DON'T HAVE A GOOD GUESS, LEAVE EVERYTHING HERE BLANK. IF THE MANUSCRIPT HAPPENS TO BE DATED SPECIFICALLY, DELETE
-       BOTH @NOTBEFORE AND @NOTAFTER AND ADD, INSTEAD, @WHEN WITH THE APPROPRIATE VALUE. "CERT" ALWAYS STAYS. -->
-     <date notBefore="" notAfter="" cert="" xml:id="dat1"></date>
-     
-     <idno type="callno"><!--   THE CONTENT HERE SHOULD BE WHATEVER THE REPOSITORY USES AS A LOCATING ID FOR THE MANUSCRIPT OR THE LARGER GROUPING OF MANUSCRIPTS OF WHICH IT IS A COMPONENT. OFTEN, THIS WILL BE A BOX NUMBER AND FOLDER NAME, OR SIMILAR. --></idno>
-     
-<!--  CONSULT THE ENCODING GUIDELINES FOR THE PREFERRED REFERENCE TO THE COLLECTION, WHICH YOU SHOULD PUT AS THE CONTENT OF THE FOLLOWING <ORGNAME>. 
-      FOR THE VALUE OF @XML:ID, USE THE THREE-LETTER REPOSITORY CODE LISTED IN THE ENCODING GUIDELINES. -->
-     <orgName xml:id=""></orgName>
-     
+     <title>Unknown (A million hidden names), ca. 1865 or 1888</title>  
+     <date notBefore="1888-11-01" notAfter="1888-11-10" cert="high" xml:id="dat1">November 1888</date>
+     <idno type="callno">MSS 3829, box 1, folder 4, page 5</idno>
+     <orgName xml:id="uva">Papers of Walt Whitman (MSS 3829), Clifton Waller Barrett Library of American Literature, Albert H. Small Special Collections Library, University of Virginia</orgName>
      <note>Transcribed from digital images of the original.</note>
-      <!-- THE FOLLOWING INFORMATION ABOUT A RELATED ITEM ON THE MANUSCRIPT IS SAMPLE ENCODING AND SHOULD BE UPDATED WITH THE INFORMATION FOR YOUR SPECIFIC MANUSCRIPT, IF APPLICABLE. IF THERE IS NO RELATED ITEM(S), DELETE THE FOLLOWING THREE TAGS (both <relatedItem>s and the <note type="project">)-->
-     <relatedItem type="text" xml:id="rel01" target="duk.00003"/>
-     <relatedItem type="document" target="wwa.00041"/>
-     <note type="project" target="#rel01">The prose drafted on the back of these and several other related manuscript leaves includes ideas and phrases that resemble those used in "Unnamed Lands," a poem published first in the 1860 edition of <hi rend="italic">Leaves of Grass</hi>.</note>
+     <relatedItem type="text" xml:id="rel01" target="uva.00005"/>
+     <relatedItem type="document" target="wwa.00738"/>
+     <note type="project" target="#rel01">On the reverse of this manuscript leaf is a draft of "A Twilight Song," a poem first published in the May 1890 issue of <hi rend="italic">Century Illustrated Monthly Magazine</hi>.</note>
     </bibl>
    </sourceDesc>
 </fileDesc>
   <profileDesc>
-   <handNotes><!-- THE FOLLOWING INFORMATION ABOUT HANDS IS SAMPLE ENCODING AND SHOULD BE UPDATED WITH THE INFORMATION FOR YOUR SPECIFIC MANUSCRIPT. IF THERE IS ONLY ONE HAND, USE THE VALUE "SOLE" FOR THE SCOPE ATTRIBUTE -->
-    <handNote medium="black ink" xml:id="h01" resp="#ww" scope="major"/>
-    <handNote medium="blue ink" xml:id="h02" resp="#unk1" scope="minor"><name xml:id="unk1">Unknown</name></handNote>
-    <handNote medium="red ink" xml:id="h03" resp="#ww" scope="minor"/>
+   <handNotes>
+    <handNote medium="pencil" xml:id="h01" resp="#ww" scope="major"/>
+    <handNote medium="black ink" xml:id="h02" resp="#ww" scope="minor"/>
    </handNotes>
   </profileDesc>
 <revisionDesc>
- 
-<!-- IN THE FOLLOWING <CHANGE> ELEMENT EDIT THE @WHEN TO REFLECT TODAY'S DATE. IF YOU AREN'T TARA, CHANGE THE INITIALS AFTER THE POUND SIGN IN @WHO -->
- <change when="2024-01-20" who="#tb">transcribed and encoded</change>
+ <change when="2026-12-22" who="#bb">transcribed and encoded</change>
 </revisionDesc>
  </teiHeader>
-
  <text type="manuscript">
   <body>
+   <pb xml:id="leaf001r" facs="uva.00005.002.jpg" type="recto"/>
+   <delSpan rend="hashmark" spanTo="#d001" hand="#h02"/>
+   <div type="essay">
+    <p>As I conclude&#8212;and <add place="below"><metamark function="add" target="#a001">&#8248;</metamark></add><add place="above" xml:id="a001">(to get typographic correctness) <add place="above">only been the <del rend="overstrike"><gap reason="illegible" extent="one or two characters"/></del></add></add> <add place="below"><metamark function="add" target="#a002">&#8248;</metamark></add><add place="above" xml:id="a002">after</add> running <add place="below"><metamark function="add" target="#a003">&#8248;</metamark></add><add place="above" xml:id="a003">sufficiently</add> through the three big divisions of the preceding Volume&#8212;<del rend="overstrike"><add place="above">it</add></del> the <del rend="overstrike">question</del> wonder rises <add place="above">in me</add> whether <add place="below"><metamark function="add" target="#a004">&#8248;</metamark></add><add place="above" xml:id="a004">(if it be not too arrogant to claim,<gap reason="illegible" extent="one or two characters"/></add> the <del rend="overstrike">preceding</del> <subst><del rend="overstrike" seq="1">thirty-eight</del> <add place="belo" seq="2">38</add></subst> years <add place="below"><metamark function="add" target="#a005">&#8248;</metamark></add><add place="above" xml:id="a005">of our current time</add> (1850&#8211;1888)<add place="below"><metamark function="add" target="#a006">&#8248;</metamark></add><add place="above" xml:id="a006">&#8212;with the aggregate of our New world History and People&#8212;</add> have not <del rend="overstrike">sounded</del> <del rend="overstrike">and</del> created and <add place="below"><metamark function="add" target="#a007">&#8248;</metamark></add><add place="above" xml:id="a007">formulated <del rend="overstrike">and</del></add> <del rend="overstrike">uttered,</del> directly and indirectly not only <add place="below"><metamark function="add" target="#a008">&#8248;</metamark></add><add place="above" xml:id="a008">the preceding</add> <hi rend="italic">Leaves of Grass</hi>, but <subst><del rend="overstrike" seq="1">the other clusters</del> <add place="above">the other <subst><del rend="overstrike" seq="1">aforesaid</del> <add place="above" seq="2">two</add></subst> divisions</add></subst>&#8212;<del rend="overstrike">forming</del> feeling <add place="below"><metamark function="add" target="#a009">&#8248;</metamark></add><del rend="overstrike"><add place="above" xml:id="a009">and formed</add></del>
+     and forced <del rend="overstrike">to them,</del> <add place="below"><metamark function="add" target="#a010">&#8248;</metamark></add><add place="above" xml:id="a010">their utturance</add> as they are&#8212;rather than <del rend="overstrike">my individual voice or</del> any <del rend="overstrike">attempting</del> epic or lyrical <subst><add place="above" seq="2">attempt or spirit, or my or</add> <del rend="overstrike" seq="1">voice</del></subst> <del rend="overstrike">or</del> any individual <del rend="overstrike">or</del> voice <del rend="overstrike">or</del> <del rend="overstrike">spririt</del>. If so, the preceding book would be&#8212;or <add place="below"><metamark function="add" target="#a011">&#8248;</metamark></add><add place="above" xml:id="a011">might</add> assume to be &#8212;<subst><del rend="overstrike" seq="1">the</del> <del rend="overstrike" seq="3"><add place="above" seq="2">a</add></del> <add place="above" seq="4">my <add place="above">own</add> emotional</add></subst> record and expression (freely <del rend="overstrike">g</del> render'd, &amp; in <add place="below"><metamark function="add" target="#a012">&#8248;</metamark></add><add place="above" xml:id="a012">aspiration and</add> spirit more than letter) of the <add place="below"><metamark function="add" target="#a013">&#8248;</metamark></add><add place="above" xml:id="a013">typical &amp; salient points of the</add> last 30 or <subst><del rend="overstrike" seq="1">35</del> <add place="above" seq="2">40</add></subst> years of America (&amp; of course <add place="above">of</add> <add place="below"><metamark function="add" target="#a014">&#8248;</metamark></add><add place="above" xml:id="a014">more or less, the common people</add> the whole civilized world, <del rend="overstrike">more or less</del>) <del rend="overstrike">for</del></p>
+   </div>
    
-<!--  EDIT THE VALUE OF @FACS TO CORRESPOND WITH THE NAME OF THE RECTO IMAGE  -->
-   <pb xml:id="leaf001r" facs="duk_nhg.00755_large.jpg" type="recto"/>
-   <lg type="poem">
-     <l></l>
-     <l></l>
-     <l></l>
-   </lg>
-   
-<!--  EDIT THE VALUE OF THE @FACS TO CORRESPOND WITH THE NAME OF THE VERSO IMAGE  -->
-   <pb xml:id="leaf001v" facs="duk_nhg.00754_large.jpg" type="verso"/>
-   
+   <div type="essay">
+    <p>There is a gleaning &amp; <add hand="#h02" place="below"><metamark function="add" target="#a015">&#8248;</metamark></add><add hand="#h02" place="above" xml:id="a015">tally &amp;</add> record-result of <subst><del rend="overstrike" seq="1">in age</del> <add place="above" seq="2">period<add>s</add></add></subst> and Nation<add>s</add>&#8212;very <del rend="overstrike">l</del> elusive<del rend="overstrike">,</del> <del rend="overstrike">like</del> <add place="below"><metamark function="add" target="#a016">&#8248;</metamark></add><add place="above" xml:id="a016">removed, <del rend="overstrike">&amp;</del></add> at second, or even third or fourth hand&#8212;<del rend="overstrike">&amp;</del> <subst><del rend="overstrike" seq="1">often</del> <add place="above" seq="2">generally</add></subst> escaping the historian of matter-of-fact events <del rend="overstrike">a</del> or <add hand="#h02" place="below"><metamark function="add" target="#a017">&#8248;</metamark></add><add hand="#h02" place="above" xml:id="a017">politics or</add> persons or ups &amp; downs <add place="below"><metamark function="add" target="#a018">&#8248;</metamark></add><add place="above" xml:id="a018">or statistics</add>&#8212;might be call'd its spiritual storms or spiritual <unclear reason="illegible" resp="#bb" cert="medium">storms</unclear> <unclear reason="illegible" resp="#bb" cert="medium">or</unclear> spiritual <gap reason="illegible" extent="one word"/></p>
+   </div>
+   <anchor xml:id="d001"/>
+   <pb xml:id="leaf001v" facs="uva.00005.001.jpg" type="verso"/>
 </body>
 </text>
 </TEI>
