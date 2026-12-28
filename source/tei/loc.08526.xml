@@ -6,17 +6,15 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                
                 <title level="m" type="main" rend="bracketed">Good-Bye My Fancy.</title>
                 <title level="m" type="sub">a machine readable transcription</title>
                 <author>Walt Whitman</author>
                 <editor>Kenneth M. Price</editor>
                 <editor>Ed Folsom</editor>
-                <editor>Matt Cohen</editor>
                 <respStmt>
                     <resp>Transcription and encoding</resp>
-                    
                     <persName xml:id="sd">Sarah Danielson</persName>
+                    <persName xml:id="km">Kevin McMullen</persName>
                 </respStmt>
                 <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
                 <sponsor>University of Iowa</sponsor>
@@ -28,7 +26,6 @@
                 </edition>
             </editionStmt>
             <publicationStmt>
-                
                 <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
                 <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -44,17 +41,12 @@
                         <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
                         (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
                 </availability>
-                
-                
                 <idno>loc.08526</idno>
             </publicationStmt>
             <notesStmt>
-                <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
+                <note type="project" target="#dat1">Whitman received, reviewed, and sent back proof pages for <hi rend="italic">Good-Bye My Fancy</hi> in batches. According to Horace Traubel's comments in <hi rend="italic">With Walt Whitman in Camden</hi>, by <ref target="med.00008.078">April 29, 1891,</ref> nearly all of the proofs had been cast into plates for printing, meaning that the corrections made on this page must have been made sometime in April 1891, likely towards the end of it. The previous batch of proofs can be viewed <ref target="loc.08525">here</ref>. An image of the verso of the first leaf is not currently available.</note>
                 
-                
-                <note type="work_relations" target="xxx." cert="high">
-                    <p></p>
-                </note>
+                <note type="work_relations" target="xxx.00563" cert="high">A corrected page proof for a portion of the "Some Laggards Yet" section of <hi rend="italic">Good-Bye My Fancy</hi> (1891). Whitman's note to the printer at the top suggests that this was the final round of corrections before the typeset pages were cast into plates for printing. The other two pages that Whitman references in his note are seemingly not extant.</note><!-- UPDATE THIS. KM -->
             </notesStmt>
             
             <sourceDesc>
@@ -64,30 +56,25 @@
                     <title>Walt Whitman Papers in the Charles E. Feinberg Collection: Oversize, 1844-1952; Literary File; Books; Good-Bye My Fancy ( 1891); Proofs; Proof sheets; Second set (Container 20)
                     </title>  
                     
-                    
                     <date when="1891">1891</date>
                     
                     <idno type="callno">mss18630, box OV 3</idno>
                     
-                    
                     <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
                     
                     <note>Transcribed from digital images of the original.</note>
-                    
                 </bibl>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
-            <handNotes><!-- THE FOLLOWING INFORMATION ABOUT HANDS IS SAMPLE ENCODING AND SHOULD BE UPDATED WITH THE INFORMATION FOR YOUR SPECIFIC MANUSCRIPT. -->
-                <handNote medium="black ink" xml:id="h01" resp="#ww"/>
-                <handNote medium="printed type" xml:id="h02" resp="#unk" scope="major"><name xml:id="unk">Unknown</name></handNote>
-                <handNote medium="pencil" xml:id="h03" resp="#unk"/>
-                <handNote medium="pencil" xml:id="h04" resp="#ww"/>
-                <handNote medium="blue pencil" xml:id="h05" resp="#unk"/>
+            <handNotes>
+                <handNote medium="black ink" xml:id="h01" resp="#ww" scope="minor"/>
+                <handNote medium="letterpress" xml:id="h02" resp="#unk" scope="major"><name xml:id="unk">Unknown</name></handNote>
+                <handNote medium="pencil" xml:id="h03" resp="#unk1" scope="minor"><name xml:id="unk1">Unknown</name></handNote>
             </handNotes>
         </profileDesc>
         <revisionDesc>
-            
+            <change when="2026-12-28" who="#km">proofed</change>
             <change when="2026-01-30" who="#sd">transcribed and encoded</change>
             <change when="2026-02-04" who="#sd">transcribed and encoded</change>
             <change when="2026-02-05" who="#sd">transcribed and encoded</change>
