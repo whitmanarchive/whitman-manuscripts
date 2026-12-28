@@ -6,20 +6,16 @@
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    
-
     <title level="m" type="main" rend="bracketed">Hicks (1748-1830)</title>
     <title level="m" type="sub">a machine-readable transcription</title>
     <author>Walt Whitman</author>
     <editor>Kenneth M. Price</editor>
     <editor>Ed Folsom</editor>
-    <editor>Matt Cohen</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
-     
-
      <persName xml:id="tb">Tara Ballard</persName>
      <persName xml:id="ew">Emma Whaley</persName>
+     <persName xml:id="km">Kevin McMullen</persName>
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
     <sponsor>University of Iowa</sponsor>
@@ -31,7 +27,6 @@
     </edition>
    </editionStmt>
    <publicationStmt>
-    
     <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
     <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -47,44 +42,39 @@
       <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
       (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
     </availability>
-    
-
    <idno>loc.03677</idno>
    </publicationStmt>
    <notesStmt>
-    <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
+    <note type="project" target="#dat1">Whitman planned to write an essay about Elias Hicks for many years. While finishing preparations for the printing of <hi rend="italic">November Boughs</hi>, Whitman told Horace Traubel, "Some of these bits were written as many as thirty years ago. Some of them I have written within the past year. They are a miscellaneous lot but they all belong in the same stream." (See Traubel, <hi rend="italic">With Walt Whitman in Camden</hi>, <ref target="med.00002.012">2:42</ref>.) It is therefore difficult to determine the exact date of the present manuscript, although the paper and handwriting suggest a date in the 1870s.</note>
     
     
-     <note type="work_relations" target="xxx.00486" cert="high">
-      <p>Notes on the life dates of various famous figures. Whitman used this information for "Notes (such as they are) founded on Elias Hicks," an essay that was first published in <hi rend="italic">November Boughs</hi> (1888) and later reprinted in <hi rend="italic">Complete Prose Works</hi> (1892). The fragmentary names at the top of the list are those of Thomas Jefferson and Johann Heinrich Pestalozzi. Whitman planned to write an essay about Elias Hicks for many years. While finishing preparations for the printing of <hi rend="italic">November Boughs</hi>, Whitman told Horace Traubel, "Some of these bits were written as many as thirty years ago. Some of them I have written within the past year. They are a miscellaneous lot but they all belong in the same stream." (See Traubel, <hi rend="italic">With Walt Whitman in Camden</hi>, 2: 42.)</p>
-     </note>
+    <note type="work_relations" target="xxx.00486" cert="high">Notes on the life dates of various famous figures. Whitman used this information for "Notes (such as they are) founded on Elias Hicks," an essay that was first published in <hi rend="italic">November Boughs</hi> (1888) and later reprinted in <hi rend="italic">Complete Prose Works</hi> (1892). The fragmentary names at the top of the list are those of Thomas Jefferson and Johann Heinrich Pestalozzi.</note>
    </notesStmt>
    
    <sourceDesc>
     <bibl>
      <author xml:id="ww">Whitman, Walt</author>
      
-     <title>[Hicks (1748-1830)]</title>  
+     <title>Walt Whitman Papers in the Charles E. Feinberg Collection: Notes and Notebooks, 1847-1891; Notes, 1847-1891; Reference; Undated; Birth and death dates</title>  
      
-     <date cert="high">about 1888</date>
+     <date notBefore="1870" notAfter="1879" cert="medium" xml:id="dat1">1870s</date>
      
-     <idno type="callno">MSS 18630, Box 42; Reel 26</idno>
+     <idno type="callno">MSS 18630, Box 42</idno>
      
      <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, Library of Congress, Washington, D.C.</orgName>
      
      <note>Transcribed from digital images of the original.</note>
-     
-     <note type="project" target="#rel01">The verso includes the concluding paragraphs of a letter written in a hand that does not belong to Whitman.</note>
     </bibl>
    </sourceDesc>
 </fileDesc>
   <profileDesc>
    <handNotes>
-    <handNote medium="black ink" xml:id="h01" resp="#ww"/>
-    <handNote medium="blue ink" xml:id="h02" resp="#ww"></handNote>
+    <handNote medium="black ink" xml:id="h01" resp="#ww" scope="major"/>
+    <handNote medium="blue ink" xml:id="h02" resp="#ww" scope="minor"/>
    </handNotes>
   </profileDesc>
 <revisionDesc>
+ <change when="2026-12-28" who="#km">proofed</change>
  <change when="2024-09-25" who="#ew">updated image links</change>
  <change when="2024-07-06" who="#tb">transcribed and encoded</change>
 </revisionDesc>
@@ -94,16 +84,18 @@
   <body>
    
    <pb xml:id="leaf001r" facs="loc_ew.00374.jpg" type="recto"/>
-   <lg type="prose">
-     <l><gap extent="about five letters" unit="word" quantity="5" reason="torn away"/> Hicks (1748&#11840;1839<add place="above" hand="h02">1830</add>.)</l>
-    <l><gap extent="about eight letters" unit="word" quantity="8" reason="torn away"/>l with</l>
-    <l>Jeff<gap extent="about ten letters" unit="word" quantity="10" reason="torn away"/> &#11840;1826)</l>
-    <l>Pesta<gap extent="about five letters" unit="word" quantity="5" reason="torn away"/> (1746&#11840;1827)</l>
-     <l>Goethe (1749&#11840;1832)</l>
-     <l>Lafayette (1757&#11840;1834)</l>
-     <l>Monroe (1759&#11840;1831)</l>    
-     <l>Hegel (1770&#11840;1831)</l>    
-   </lg>
+   
+   <list>
+     <item><gap extent="about five characters" reason="torn away"/> Hicks (1748&#11840;1839. <add place="above" hand="#h02">1830</add>)</item>
+    <item><gap extent="about eight characters" reason="torn away"/>l with</item>
+    <item>Jeff<gap extent="about ten characters" reason="torn away"/> &#11840;1826)</item>
+    <item>Pesta<gap extent="about five characters" reason="torn away"/> (1746&#11840;1827)</item>
+    <item>Goethe (1749&#11840;1832)</item>
+    <item>Lafayette (1757&#11840;1834)</item>
+    <item>Monroe (1759&#11840;1831)</item>    
+    <item>Hegel (1770&#11840;1831)</item>    
+    <gap reason="torn away" extent="unknown"/>
+   </list>
    
    <pb xml:id="leaf001v" facs="loc_ew.00375.jpg" type="verso"/>
    
