@@ -6,19 +6,16 @@
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    
-    
     <title level="m" type="main">A Death-Bouquet</title>
     <title level="m" type="sub">a machine-readable transcription</title>
     <author>Walt Whitman</author>
     <editor>Kenneth M. Price</editor>
     <editor>Ed Folsom</editor>
-    <editor>Matt Cohen</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
-     
      <persName xml:id="tb">Tara Ballard</persName>
      <persName xml:id="ew">Emma Whaley</persName>
+     <persName xml:id="km">Kevin McMullen</persName>
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
     <sponsor>University of Iowa</sponsor>
@@ -30,7 +27,6 @@
     </edition>
    </editionStmt>
    <publicationStmt>
-    
     <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
     <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -46,45 +42,40 @@
       <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
       (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
     </availability>
-    
-
    <idno>loc.00187</idno>
    </publicationStmt>
    <notesStmt>
-    <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
+    <note type="project" target="#dat1">This manuscript was likely composed sometime in 1890.</note>
     
-    
-     <note type="work_relations" cert="high">
-      <p>A five-line draft of a poem, entitled "A Death-Bouquet," which was never published and has an unknown relationship to Whitman's published work. A subtitle reads "Fresh pick'd noon time early January, 1890, By Walt Whitman." These lines bear some relation to Whitman's brief essay of the same name.</p>
-     </note>
+     <note type="work_relations" cert="high">A five-line draft of a piece titled "A Death-Bouquet," subtitled "Fresh Pick'd noontime early January, 1890." Whitman published a brief essay with that title and subtitle in <hi rend="italic">Good-Bye My Fancy</hi> (1890), although it bears little resemblance to the lines here, other than the broad idea of death and some mention of soldiers. This manuscript therefore seems to constitute a very early working draft for the idea that became that essay.</note>
    </notesStmt>
    
    <sourceDesc>
     <bibl>
      <author xml:id="ww">Whitman, Walt</author>
      
-     <title>A Death Bouquet</title>  
+     <title>Walt Whitman Papers in the Charles E. Feinberg Collection: Literary File, 1841-1919; Poetry, 1842-1892; “A Death Bouquet” ( 1890 ), signed draft
+     </title>  
      
-
-     <date cert="high">about 1890</date>
+     <date cert="high" when="1890" xml:id="dat1">1890</date>
      
-     <idno type="callno">MSS 18630, Box 26; Reel 16</idno>
+     <idno type="callno">MSS 18630, Box 26</idno>
      
      <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, Library of Congress, Washington, D.C.</orgName>
      
      <note>Transcribed from digital images of the original.</note>
- 
-     <note type="project" target="#rel01">The verso is blank.</note>
     </bibl>
    </sourceDesc>
 </fileDesc>
   <profileDesc>
    <handNotes>
-    <handNote medium="pencil" xml:id="h01" resp="#ww"/>
-    <handNote medium="black ink" xml:id="h02" resp="#ww"></handNote>
+    <handNote medium="pencil" xml:id="h01" resp="#ww" scope="minor"/>
+    <handNote medium="black ink" xml:id="h02" resp="#ww" scope="minor"/>
+    <handNote medium="pencil" xml:id="h03" resp="#unk" scope="minor"><name xml:id="unk">Unknown</name></handNote>
    </handNotes>
   </profileDesc>
 <revisionDesc>
+ <change when="2026-12-28" who="#km">proofed</change>
  <change when="2024-09-24" who="#ew">updated image links</change> 
  <change when="2024-06-24" who="#tb">transcribed and encoded</change>
 </revisionDesc>
@@ -95,16 +86,22 @@
    
    <pb xml:id="leaf001r" facs="loc_ew.00189.jpg" type="recto"/>
    <lg type="poem">
-    <head rend="underline" hand="h02">A Death&#11840;B<del rend="overstrike" seq="1">ou</del>quet.<add place="above" seq="2">Bouquet</add></head>
-    <note><l><add></add><add>Fresh&#11840;</add>Pick'd <del rend="overstrike">after</del><del rend="overstrike" seq="2"><add place="above" seq="1">for</add></del>noon <add place="above">time</add> early January, 1890</l><l>By Walt Whitman</l></note>
+    <head rend="underline" hand="#h02">A Death&#11840;B<subst rend="overwrite"><del>oq</del><add>ouq</add></subst>uet. <add place="above">Bouquet</add></head>
+    
+    <note type="textual" hand="#h02"><add place="below" hand="#h02"><metamark function="add" target="#a001">&#8248;</metamark></add><add place="above" xml:id="a001">Fresh</add> Pick'd <subst hand="#h02"><del rend="overstrike" seq="1">after</del> <del rend="overstrike" seq="3"><add place="above" seq="2">fore</add></del></subst>noon <add place="above" hand="#h02">time</add> early January, 1890</note>
+    
+    <byline><seg hand="#h02">By Walt Whitman</seg></byline>
+    
      <l>Deep, deep</l>
      <l>as from the past</l>
-     <l>From <subst><del rend="overstrike" seq="1">death</del><add place="above" seq="2">soldiers'</add></subst> deaths</l>
+     <l>From <subst><del rend="overstrike" seq="1">death</del> <add place="above" seq="2">soldiers'</add></subst> deaths</l>
      <l>As of soldiers' deaths resuming</l>
      <l>As soldiers' deaths recall'd</l>
    </lg>
    
    <pb xml:id="leaf001v" facs="loc_ew.00190.jpg" type="verso"/>
+   
+   <note type="archival" hand="#h03" place="bottom">1890</note>
    
 </body>
 </text>
