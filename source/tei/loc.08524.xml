@@ -6,17 +6,15 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                
                 <title level="m" type="main" rend="bracketed">Good-Bye My Fancy.</title>
                 <title level="m" type="sub">a machine readable transcription</title>
                 <author>Walt Whitman</author>
                 <editor>Kenneth M. Price</editor>
                 <editor>Ed Folsom</editor>
-                <editor>Matt Cohen</editor>
                 <respStmt>
                     <resp>Transcription and encoding</resp>
-                    
                     <persName xml:id="sd">Sarah Danielson</persName>
+                    <persName xml:id="km">Kevin McMullen</persName>
                 </respStmt>
                 <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
                 <sponsor>University of Iowa</sponsor>
@@ -28,7 +26,6 @@
                 </edition>
             </editionStmt>
             <publicationStmt>
-                
                 <distributor xml:id="wwa">The Walt Whitman Archive</distributor>
                 <address>
                     <addrLine>Center for Digital Research in the Humanities</addrLine>
@@ -44,17 +41,12 @@
                         <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
                         (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
                 </availability>
-                
-                
                 <idno>loc.08524</idno>
             </publicationStmt>
             <notesStmt>
-                <note type="project" target="#dat1"><!-- THE CONTENTS OF THIS NOTE WILL BE WRITTEN BY EDITORS AT A LATER STAGE OF THE PROCESS --></note>
+                <note type="project" target="#dat1">Whitman received, reviewed, and sent back proof pages for <hi rend="italic">Good-Bye My Fancy</hi> in batches. Whitman wrote in a letter that by <ref target="loc.08019">March 29, 1891</ref>, he had finished correcting proofs up to page 31, which would have included the present page. The corrections here were therefore likely made sometime in late March 1891. The previous batch of proofs can be viewed <ref target="loc.0820">here</ref>; the next batch can be viewed <ref target="loc.08521">here</ref>. Images of the verso of the first and third leaves are not currently available.</note>
                 
-                
-                <note type="work_relations" target="xxx." cert="high">
-                    <p></p>
-                </note>
+                <note type="work_relations" target="xxx.00459" cert="high">A corrected page proof for a portion of the prose section of <hi rend="italic">Good-Bye My Fancy</hi> (1891), specifically, a page containing the essay "An Old Man's Rejoinder." Whitman's note to the printer at the top suggests that this was the final round of corrections before the typeset pages were cast into plates for printing.</note>
             </notesStmt>
             
             <sourceDesc>
@@ -63,30 +55,26 @@
                     
                     <title>Walt Whitman Papers in the Charles E. Feinberg Collection: Oversize, 1844-1952; Literary File; Books; Good-Bye My Fancy ( 1891); Proofs; Proof sheets; Second set (Container 20)</title>  
                     
-                    
-                    <date when="1891">1891</date>
+                    <date notBefore="1891-03-01" notAfter="1891-03-29" cert="high" xml:id="dat1">Late March 1891</date>
                     
                     <idno type="callno">mss18630, box OV 3</idno>
-                    
                     
                     <orgName xml:id="loc">The Charles E. Feinberg Collection of the Papers of Walt Whitman, 1839–1919, Library of Congress, Washington, D.C.</orgName>
                     
                     <note>Transcribed from digital images of the original.</note>
-                   
                 </bibl>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
-            <handNotes><!-- THE FOLLOWING INFORMATION ABOUT HANDS IS SAMPLE ENCODING AND SHOULD BE UPDATED WITH THE INFORMATION FOR YOUR SPECIFIC MANUSCRIPT. -->
-                <handNote medium="black ink" xml:id="h01" resp="#ww"/>
-                <handNote medium="printed type" xml:id="h02" resp="#unk" scope="major"><name xml:id="unk">Unknown</name></handNote
-                <handNote medium="pencil" xml:id="h03" resp="#unk"/>
-                <handNote medium="pencil" xml:id="h04" resp="#ww"/>
-                <handNote medium="blue pencil" xml:id="h05" resp="#unk"/>
+            <handNotes>
+                <handNote medium="black ink" xml:id="h01" resp="#ww" scope="minor"/>
+                <handNote medium="letterpress" xml:id="h02" resp="#unk" scope="major"><name xml:id="unk">Unknown</name></handNote>
+                <handNote medium="pencil" xml:id="h03" resp="#unk1"><name xml:id="unk1">Unknown</name></handNote>
+                <handNote medium="blue pencil" xml:id="h04" resp="#unk1"/>
             </handNotes>
         </profileDesc>
         <revisionDesc>
-            
+            <change when="2026-12-29" who="#km">proofed</change>
             <change when="2026-01-21" who="#sd">transcribed and encoded</change>
             <change when="2026-01-22" who="#sd">transcribed and encoded</change>
             <change when="2026-01-27" who="#sd">transcribed and encoded</change>
@@ -163,7 +151,7 @@
        
         <note type="editorial" hand="#h03" place="top" rend="underline"><unclear reason="illegible" cert="low" resp="#sd">P</unclear></note>
             
-        <note type="editorial" hand="#h05" place="top">Rev</note>
+        <note type="editorial" hand="#h04" place="top">Rev</note>
             
         <head type="main">AMERICAN NATIONAL LITERATU<hi rend="overline underline" hand="#h03" xml:id="j006">R</hi><add place="left" hand="#h03"><metamark target="#j006" function="adjust">&#967;</metamark></add>E.</head>
             
@@ -218,7 +206,7 @@
                 
                 <note type="editorial" hand="#h03" place="top">For review</note>
                 
-                <note type="editorial" hand="#h05" place="top">Rev</note>
+                <note type="editorial" hand="#h04" place="top">Rev</note>
                 
                 <note type="editorial" hand="#h03" place="left">&#1003;</note>
                 
