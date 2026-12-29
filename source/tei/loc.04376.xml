@@ -13,7 +13,6 @@
     <editor>Ed Folsom</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
-     <persName xml:id="sd">Sarah Danielson</persName>
      <persName xml:id="km">Kevin McMullen</persName>
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
@@ -41,12 +40,12 @@
       <ref target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref>
       (CC BY 4.0). Permission to reproduce the graphic images of the original item has been granted by the owners of the original for this publication only.</p>
     </availability>
-    <idno>loc.08520</idno>
+    <idno>loc.04376</idno>
    </publicationStmt>
    <notesStmt>
-    <note type="project" target="#dat1">Whitman received, reviewed, and sent back proof pages for <hi rend="italic">Good-Bye My Fancy</hi> in batches. According to Horace Traubel's comments in <hi rend="italic">With Walt Whitman in Camden</hi>, by <ref target="med.00008.047">March 29, 1891</ref>, Whitman had finished correcting proofs up to page 31, which would have included the present page. The corrections here were therefore likely made sometime in late March 1891. The previous batch of proofs can be viewed <ref target="loc.04376">here</ref>; the next batch can be viewed <ref target="loc.08524">here</ref>.</note>
+    <note type="project" target="#dat1">Whitman received, reviewed, and sent back proof pages for <hi rend="italic">Good-Bye My Fancy</hi> in batches. According to Horace Traubel's comments in <hi rend="italic">With Walt Whitman in Camden</hi>, by <ref target="med.00008.047">March 29, 1891</ref>, Whitman had finished correcting proofs up to page 31, which would have included the present page. The corrections here were therefore likely made sometime in late March 1891. The next batch of proofs can be viewed <ref target="loc.08520">here</ref>.</note>
     
-    <note type="work_relations" target="xxx.00459" cert="high">A corrected page proof for a portion of the prose section of <hi rend="italic">Good-Bye My Fancy</hi> (1891), specifically, a page containing part of the essay "Old Poets." Whitman's note to the printer at the top suggests that this was the final round of corrections before the typeset pages were cast into plates for printing.</note>
+    <note type="work_relations" target="xxx.00459" cert="high">A corrected page proof for a portion of the prose section of <hi rend="italic">Good-Bye My Fancy</hi> (1891), specifically, a page containing the essay "An Old Man's Rejoinder." Whitman's note to the printer at the top suggests that this was the final round of corrections before the typeset pages were cast into plates for printing.</note>
    </notesStmt>
    
    <sourceDesc>
@@ -67,96 +66,156 @@
   </fileDesc>
   <profileDesc>
    <handNotes>
-    <handNote medium="black ink" xml:id="h01" resp="#ww"/>
+    <handNote medium="black ink" xml:id="h01" resp="#ww" scope="minor"/>
     <handNote medium="letterpress" xml:id="h02" resp="#unk" scope="major"><name xml:id="unk">Unknown</name></handNote>
-    <handNote medium="pencil" xml:id="h03" resp="#unk1"><name xml:id="unk1">Unknown</name></handNote>
-    <handNote medium="pencil" xml:id="h04" resp="#ww"/>
-    <handNote medium="blue pencil" xml:id="h05" resp="#unk1"/>
+    <handNote medium="pencil" xml:id="h03" resp="#unk1" scope="minor"><name xml:id="unk1">Unknown</name></handNote>
+    <handNote medium="pencil" xml:id="h04" resp="#ww" scope="minor"/>
+    <handNote medium="blue pencil" xml:id="h05" resp="#unk1" scope="minor"/>
    </handNotes>
   </profileDesc>
   <revisionDesc>
-   <change when="2026-12-23" who="#km">proofed</change>
-   <change when="2026-01-13" who="#sd">transcribed and encoded</change>
-   <change when="2026-01-15" who="#sd">transcribed and encoded</change>
-   <change when="2026-01-20" who="#sd">transcribed and encoded</change>
-   <change when="2026-02-06" who="#sd">transcribed and encoded</change>
-   
+   <change when="2026-12-29" who="#km">transcribed, encoded, proofed</change>
   </revisionDesc>
  </teiHeader>
  
  <text type="manuscript">
   <body>
    
-   <pb xml:id="leaf001r" facs="loc_cm.00020.jpg" type="recto"/>
+   <pb xml:id="leaf001r" facs="loc_cm.00018.jpg" type="recto"/>
    
-   <note type="authorial" hand="#h01" place="top">all right&#8212;pass under the proof reader's eye &#38; on to casting without showing any more to me</note>
+   <note type="authorial" hand="#h01" place="top">these <gap reason="torn away" extent="one word"/> pp: can be corrected under the proof reader's direction &amp; cast without any thing futher from me<lb/> I wish three impressions (proof slips) of the two preface pp&#8212;<lb/> want always <hi rend="underline">three impressions of the plates as cast</hi><lb/> don't fail</note>
    
-   <note type="editorial" hand="#h03" place="top">Rev</note>
+   <note type="collaborative" hand="#h03" place="top">RW</note>
    
-   <note type="authorial" hand="#h01" place="top">the running top head "Good-Bye my Fancy" over every page</note>
+   <note type="collaborative" hand="#h05" place="top">Forrest</note>
    
-   <note type="editorial" hand="#h03" place="top" rend="underline"><unclear reason="illegible" cert="low" resp="#sd">P</unclear></note>
+   <note type="collaborative" hand="#h03" place="top">2 leads less</note>
    
-   <note type="work_relations" target="xxx.00559" cert="high"/>
-   <head type="main">OLD POETS.</head>
+   <head type="main">AN OLD MAN'S REJOINDER<hi rend="overline underline" hand="#h03">.</hi></head>
    
-   <p>P<hi rend="smallcaps">OETRY</hi> (I am clear) is eligible of something far more ripen'd and ample, our lands and pending days, than it has yet produced from any utterance old or new. Modern or new poetry, too, (viewing or challenging it with severe criticism,) is largely a <hi rend="circled" hand="#h03" xml:id="j003">v</hi><add place="above" rend="marked"><metamark target="#j003" function="adjust">wf</metamark></add>oid&#8212;while the very cognizance, or even suspicion of that void, and the need of filling it, proves a certainty of the hidden and waiting supply. Leaving other lands and languages to speak for themselves, we can abruptly but deeply suggest it best from our own&#8212;going first to oversea illustrations, and standing on them. Think of Byron, Burns, Shelley, Keats, (even first-raters, "the brothers of the radiant summit," as William O'Connor calls them,) as having done only their precursory and 'prentice work, and all their best and real poems being left yet un<del rend="overstrike" hand="#h03" xml:id="d001">w</del><add place="left" hand="#h03"><metamark target="#d001" function="adjust">&#967;</metamark></add>rought, untouch'd. Is it difficult to imagine ahead of us and them, evolv'd from them, poesy completer far than any they themselves fulfill'd? One has in his eye and mind some very large, very old, entirely sound and vital tree or vine, like certain hardy, ever-fruitful specimens in California and Canada, or down in Mexico, (and indeed in all lands) beyond the chronological records&#8212;illustrations of growth, continuity, power, amplitude and <hi rend="italic">exploitation</hi>, almost beyond statement, but proving fact and possibility, outside of argument. 
-   </p>
+   <metamark function="adjust"><add hand="#h03">2 leads more</add></metamark>
    
-   <p>
-    Perhaps, indeed, the rarest and most blessed quality of transcendent noble poetry&#8212;as of law, and of the profoundest wisdom and aestheticism&#8212;is, (I would suggest,) from the sane, completed, vital, capable old age. The final proof of song or personality is a sort of matured, accreted, superb, evoluted, almost divine, impalpable diffuseness and atmosphere or invisible magnetism, dissolving and embracing all&#8212;and not any special achievement of passion, pride, metrical form, epigram, plot, thought, or what is call'd beauty. The bud of the rose or the half-blown flower is beautiful, of course, but only the perfected bloom or apple or finish'd wheat-head is beyond the rest. Completed fruitage like this comes (in my opinion) to a grand age, in man or woman, through an essentially sound continuated physiology and psychology (both important) and is the culminating glorious aureole of all and several preceding. Like the tree or vine just mention'd,
+   <p>I<hi rend="smallcaps">N</hi> the domain of Literature loftily consider'd (an accomplish'd and veteran critic in
+    his just out work* now says<subst hand="#h01"><del rend="overstrike" seq="1">),</del><add place="left" xml:id="a001" seq="2">,)<metamark function="emphasize" target="#a001">/</metamark></add></subst> 'the kingdom of the Father has pass'd; the kingdom
+    of the Son is passing; the kingdom of the Spirit begins.' Leaving the reader to chew on
+    and extract the juice and meaning of this, I will proceed to say in melanged form what I
+    have had brought out by the English author's essay (he discusses the poetic art mostly)
+    on my own, real, or by him supposed, views and purports. If I give any answers to him,
+    or explanations of what my books intend, they will be not direct but indirect and
+    derivative. Of course this brief jotting is personal. Something very like querulous
+    egotism and growling may break through the narrative (for I have been and am rejected by
+    all the great magazines, carry now my 72d annual burden, and have been a paralytic for
+    18 years<subst hand="#h01"><del rend="overstrike" seq="1">).</del><add place="left" xml:id="a002" seq="2">.)<metamark function="emphasize" target="#a002">/</metamark></add></subst></p>
+   
+   <p>No great poem or other literary or artistic work of any scope, old or new, can be
+    essentially consider'd without weighing first the age, politics (or want of politics)
+    and aim, visible forms, unseen soul, and current times, out of the midst of which it
+    rises and is formulated: as the Biblic canticles and their days and spirit—as
+    the Homeric, or Dante's utterance, or Shakspere's, or the old Scotch or Irish ballads,
+    or Ossian, or Omar Khayyam. So I have conceiv'd and launch'd, and work'd for years at,
+    my 'Leaves of Grass'—personal emanations only at best, but with specialty of
+    emergence and background—the ripening of the nineteenth century, the thought
+    and fact and radiation of individuality<add hand="#h01" place="below"><metamark function="add" target="#a003">&#8248;</metamark></add><add hand="#h01" place="left" xml:id="a003">,<metamark function="emphasize" target="#a003">/</metamark></add> of America, the Secession war, and showing the
+    democratic conditions supplanting everything that insults them or impedes their
+    aggregate way. Doubtless my poems illustrate (one of novel thousands to come for a long
+    period) those conditions; but 'democratic art' will have to wait long before it is
+    satisfactorily formulated and defined—if it ever is.</p>
+   
+   <delSpan rend="hashmark" hand="#h05" spanTo="#d001"/>
+   <note type="authorial" rend="marked" hand="#h01" place="bottom">dont you want a single rule here across the page? Hasn't that been the way before? I think it has</note>
+   <anchor xml:id="d001"/>
+   
+   <note type="textual" rend="small">* Two new volumes, 'Essays
+    Speculative and Suggestive,' by John Addington Symonds. One of the Essays is on
+    Democratic Art,' in which I and my books are largely alluded to and cited and
+    dissected. It is this part of the vols. that has caused the off-hand lines
+    above—(first thanking Mr. S.for his invariable courtesy of personal
+    treatment).</note>
+   
+   <fw><seg rend="right">(21)</seg></fw>
+   
+   <note type="collaborative" hand="#h05" place="bottom">? put rule in&#8212;see sample now sent</note>
+   
+   <cb rend="vertbar-full"/>
+   
+   <p>I will now for one indicative moment lock horns with what many think the greatest
+    thing, the question of art, so-call'd. I have not seen without learning something
+    therefrom, how, with hardly an exception, the poets of this age devote themselves,
+    always mainly, sometimes altogether, to fine rhyme, spicy verbalism, the fabric and cut
+    of the garment, jewelry, <hi rend="italic">concetti</hi>, style, art. To-day these
+    adjuncts are certainly the effort, beyond all else. Yet the lesson of Nature undoubtedly
+    is, to proceed with single purpose toward the result necessitated, and for which the
+    time has arrived, utterly regardless of the outputs of shape, appearance or criticism,
+    which are always left to settle themselves. I have not only not bother'd much about
+    style, form, art, etc., but confess to more or less apathy (I believe I have sometimes
+    caught myself in decided aversion) toward them throughout, asking nothing of them but
+    negative advantages—that they should never impede me, and never under any
+    circumstances, or for their own purposes only, assume any mastery over me.</p>
+   
+   <p>From the beginning I have watch'd the sharp and sometimes heavy and deep-penetrating
+    objections and reviews against my work, and I hope entertain'd and audited them; (for I
+    have probably had an advantage in constructing from a central and unitary principle
+    since the first, but at long intervals and stages—sometimes lapses of five or
+    six years, or peace or war.) Ruskin, the Englishman, charges as a fearful and serious
+    lack that my poems have no humor. A profound German critic complains that, compared with
+    the luxuriant and well-accepted songs of the world, there is about my verse a certain
+    coldness, severity, absence of spice, polish, or of consecutive meaning and plot. (The
+    book is autobiographic at bottom, and may-be I do not exhibit and make ado about the
+    stock passions: I am partly of Quaker stock.) Then E. C. Stedman finds (or found) mark'd
+    fault with me because while celebrating the common people <hi rend="italic">en
+     masse</hi>, I do not allow enough heroism and moral merit and good intentions to the
+    choicer classes, the college-bred, the <hi rend="italic">etat-major</hi>. It is quite
+    probable that S. is right in the matter. In the main I myself look, and have from the
+    first look'd, to the bulky democratic <hi rend="italic">torso</hi> of the United States
+    even for esthetic and moral attributes of serious account—and refused to aim
+    at or accept anything less. If America is only for the rule and fashion and small
+    typicality of other lands (the rule of the <hi rend="italic">etat-major</hi>) it is not
+    the land I take it for, and should to-day feel that my literary aim and theory had been
+    blanks and misdirections. Strictly judged, most modern poems are but larger or smaller
+    lumps of sugar, or slices of toothsome sweet cake—even the banqueters dwelling
+    on those glucose flavors as a main part of the dish. Which perhaps
     
-    <fw><seg rend="left">(24)</seg></fw>
+    <pb facs="ppp.00504.485.jpg" xml:id="leaf243r1" n="479" type="recto"/>
     
-    <cb rend="vertbar-full"/> 
-    
-    <fw xml:id="d003"><subst hand="#h05"><del rend="overstrike" seq="1"><seg rend="center">OLD POETS.</seg></del> <add place="top" seq="2" xml:id="a003" rend="marked">Good-bye My Fancy.</add></subst><add hand="#h03" rend="marked"><metamark function="emphasize" target="#d003">) ?</metamark></add> <seg rend="right">25</seg></fw> <note type="collaborative" hand="#h05" place="right" target="#d003">Except <unclear reason="illegible" cert="low" resp="#km">sink</unclear></note>
-    
-    
-    it stands at last in a beauty, power and productiveness of its own, above all others, and of a sort and style uniting all criticisms, proofs and adherences.</p>
+    leads to something: to have great heroic poetry we need great readers—a
+    heroic appetite and audience. Have we at present any such?</p>
    
-   <p>
-    Let us diversify the matter a little bit by portraying some of the American poets from our own point of view.
-   </p>
+   <p>Then the thought at the centre, never too often repeated. Boundless material wealth,
+    free political organization, immense geographic area, and unprecedented 'business' and
+    products—even the most active intellect and 'culture'—will not place
+    this Commonwealth of ours on the topmost range of history and humanity—or any
+    eminence of 'democratic art'—to say nothing of its pinnacle. Only the
+    production (and on the most copious scale) of loftiest moral, spiritual and heroic
+    personal illustrations—a great native Literature headed with a Poetry stronger
+    and sweeter than any yet. If there can be any such thing as a kosmic modern and original
+    song, America needs it, and is worthy of it.</p>
    
-   <p>
-    Longfellow, reminiscent, polish'd, elegant, with the air of finest conventional library, picture-gallery or parlor, with ladies and gentlemen in them, and plush and rosewood, and ground-glass lamps, and mahogany and ebony furniture, and a silver inkstand and scented satin paper to write on. 
-   </p>
+   <p>In my opinion to-day (bitter as it is to say so) the outputs through civilized nations
+    everywhere from the great words Literature, Art, Religion, etc., with their conventional
+    administerers, stand squarely in the way of what the vitalities of those great words
+    signify, more than they really prepare the soil for them—or plant the seeds,
+    or cultivate or garner the crop. My own opinion has long been, that for New World
+    service our ideas of beauty (inherited from the Greeks, and so on to
+    Shakspere—<hi rend="italic">query</hi>—perverted from them?) need
+    to be radically changed, and made anew for to-day's purposes and finer standards. But if
+    so, it will all come in due time—the real change will be an autochthonic,
+    interior, constitutional, even local one, from which our notions of beauty (lines and
+    colors are wondrous lovely, but character is lovelier) will branch or offshoot.</p>
    
-   <p>
-    Whittier stands for morality (not in any all-accepting philo<hi rend="cirlced" hand="#h03" xml:id="j004">s</hi><add place="left" hand="#h03"><metamark target="#j004" function="adjust">wf</metamark></add>ophic or Hegelian sense, but) filter'd a Pruitanical or Quaker filter&#8212;is incalculably valuable as a genuine utterance, (and the finest,)&#8212;with many local and Yankee and <hi rend="italic">genre</hi> bits&#8212;all hued with anti-slavery coloring&#8212;(the <hi rend="italic">genre</hi> and anti-slavery contributions all precious&#8212;all help.) Whittier's is rather a grand figure, but pretty lean and asectic&#8212;no Greek&#8212;not universal and composite enough (don't try&#8212;don't wish to be) for ideal Americanism. Ideal Americanism would take the Greek spirit and law, and democratize and scientize and (thence) truly Christianize them for the whole, the globe, all history, all ranks and lands, all facts, all good and bad. (Ah this <hi rend="italic">bad</hi>&#8212;this nineteen-twentieths of us all! What a stumbling-block it remains for poets and metaphysicians&#8212;what a chance (the strange, clear-as-ever inscription on the old dug-up tablet) it offers yet for being translated&#8212;what can be its purpose in the God-scheme of this universe, and all?<add hand="#h01" place="below"><metamark target="#a001" function="add">&#8242;</metamark></add><add hand="#h01" xml:id="a001" place="left">)<metamark target="#a001" function="emphasize">/</metamark></add>
-   </p>
+   <p>So much have I now rattled off (old age's garrulity,) that there is not space for
+    explaining the most important and pregnant principle of all, viz., that <hi rend="italic">Art is one</hi>, is not partial, but includes all times and forms and
+    sorts—is not exclusively aristocratic or democratic, or oriental or
+    occidental. My favorite symbol would be a good font of type, where the impeccable
+    long-primer rejects nothing. Or the old Dutch flour-miller who said, 'I never bother
+    myself what road the folks come—I only want good wheat and rye.'</p>
    
-   <p>
-    Then William Cullen Bryant&#8212;meditative, serious, from first to last tending to threnodies&#8212;his genius mainly lyrical&#8212;when reading his pieces who could expect or ask for more magnificent ones than such as "The Battle-Field," and "A Forest Hymn"? Bryant, unrolling, prairie-like, notwithstanding his mountains and lakes&#8212;moral enough (yet worldly and conventional)&#8212;a naturalist, pedestrian, gardener and fruiter&#8212;well aware of books, but mixing to the last in cities and society. I am not sure but his name ought to lead the list of American bards. Years ago I thought Emerson pre-eminent (and as to the last polish and intellectual cuteness may-be I think so still)&#8212;but, for reasons, I have been gradually tending to give the file-leading place for American native poesy to W. C. B.
-   </p>
-   <p>
-    Of Emerson I have to confirm my already avow'd opinion regarding his highest bardic and personal attitude. Of the galaxy of the past&#8212;of Poe, Halleck, Mrs. Sigourney, Allston, Willis, Dana, John Pierpont, W. G. Simms, Robert Sands, Drake, Hillhouse, Theodore Fay, Margaret Fuller, Epes Sargent, Boker, Paul
-    
-    <cb rend="vertbar-full"/> 
-    
-    <fw><seg rend="left">26</seg> <seg rend="center"><subst hand="#h05"><del rend="overstrike" seq="1">OLD POETS.</del> <add sameAs="#a003" rend="marked"/></subst><add hand="#h03"><metamark function="emphasize">) <del rend="overstrike" hand="#h05">?</del></metamark></add></seg></fw> 
-    
-    Hayne, Lanier, and others, I fitly in essaying such a theme as this, and reverence for their memories, may at least give a heart-benizon on the list of their names. 
-   </p>
+   <p>The font is about the same forever. Democratic art results of democratic development,
+    from tinge, true nationality, belief, in the one setting up from it.</p>
    
-   <p>
-    Time and New World humanity having the venerable resemblances more than anything else, and being "the same subject continued," just here in 1890, one gets a curious nourishment and lift (I do) from all those grand old veterans<add hand="#h01" place="below"><metamark target="#a002" function="add">&#8248;</metamark></add><add place="right" hand="#h01" xml:id="a002">,<metamark target="#a002" function="emphasize">/</metamark></add> Bancroft, Kossuth, von Moltke&#8212;and such typical specimen-reminiscences as Sophocles and Goethe, genius, health, beauty of person, riches, rank, renown and length of days, all combining and centring in one case. 
-   </p>
    
-   <p>
-    Above everything, what could humanity and literature do without the mellow, last-justifying, averaging, bringing-up of many, many years&#8212;a great old age amplified? Every really first-class production has likely to pass through the crucial tests of a generation, perhaps several generations. Lord Bacon says the first sight of any work really new and first-rate in beauty and originality always arouses something disagreeable and repulsive. Voltaire term'd the Shaksperean works "a huge dunghill"; Hamlet he described (to the Academy, whose members listen'd with approbation) as "the dream of a drunken savage, with a few flashes of beautiful thoughts." And not the Ferney sage alone; the orthodox judges and law-givers of France, such as La Harpe, J. L. Geoffroy, and Chateaubriand, either join'd in Voltaire's verdict, or went further. Indeed the classicists and regulars there still hold to it. The lesson is very significant in all departm<del hand="#h03" rend="overstrike" xml:id="d002">e</del><add place="right" hand="#h03"><metamark target="#a002" function="adjust">&#967;</metamark></add>nts. People resent anything new as a personal insult. When umbrellas were first used in England, those who carried them were hooted and pelted so furiously that their lives were endanger'd. The same rage encounter'd the attempt in theatricals to perform women's parts by real women, which was publicly consider'd disgusting and outrageous. Byron thought Pope's verse incomparably ahead of Homer and Shakspere. One of the prevalent objections, in the days of Columbus was, the learn'd men boldly asserted that if a ship should reach India she would never get back again, because the rotundity of the globe would present a kind of mountain, up which it would be impossible to sail even with the most favorable wind. 
-   </p>
    
-   <p>
-    "Modern poets," says a leading Boston journal, "enjoy longevity. Browning lived to be seventy-seven. Wordsworth, Bryant, Emerson, and Longfellow were old men. Whittier, Tennyson, and Walt Whitman still live." Started out by that item on Old Poets and Poetry for chyle to inner American sustenance&#8212;I have thus gossip'd about it all, and treated it from my own point of view, taking the privilege of rambling wherever the talk carried
-   </p>
    
-   <note type="collaborative" hand="#h03" place="bottom">To F. B. &amp; Co</note>
-   
-   <metamark function="unknown"><add hand="#h03" place="bottom">&#10003;</add></metamark>
-   
-   <pb xml:id="leaf001v" facs="loc_cm.00021.jpg" type="verso"/>
+   <pb xml:id="leaf001v" facs="loc_cm.00019.jpg" type="verso"/>
    
    <note type="authorial" hand="#h01" place="top">Ferguson<lb/> printer<lb/> 15 n 7th st;<lb/> Phila:</note>
    
