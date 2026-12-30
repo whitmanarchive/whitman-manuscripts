@@ -44,7 +44,7 @@
                 <idno>loc.08556</idno>
             </publicationStmt>
             <notesStmt>
-            <note type="project" target="#dat1">Whitman received, reviewed, and sent back proof pages for <hi rend="italic">November Boughs</hi> in batches. Horace Traubel's comments in <hi rend="italic">With Walt Whitman in Camden</hi> suggest that the corrections on this page were made sometime between <ref target="med.00001.084">June 20</ref> and <ref target="med.00001.088">June 24, 1888</ref> (on this latter date, Traubel notes that he suggested a change to "An Evening Lull," a suggestion that has been implemented in the present proof). An image of the verso is not currently available.</note><!-- MAY NEED TO ADJUST. KM -->
+                <note type="project" target="#dat1">Whitman received, reviewed, and sent back proof pages for <hi rend="italic">November Boughs</hi> in batches. From comments in <hi rend="italic">With Walt Whitman in Camden</hi>, it seems likely that Whitman received these pages on <ref target="med.00001.084">June 20, 1888.</ref> Horace Traubel's pencilled note on this leaf states that he received this proof back from Whitman on June 24, 1888, with corrections; this aligns with Traubel's comments in <hi rend="italic">With Walt Whitman in Camden</hi>, where he writes on <ref target="med.00001.088">June 24</ref> that he suggested a change to "An Evening Lull," an edit reflected on this leaf. These corrections were therefore made sometime between June 20 and June 24, 1888. The next batch of proofs can be viewed <ref target="loc.08557">here</ref>.</note>
                 
                 <note type="work_relations" target="xxx.00310" cert="high">A corrected page proof of a portion of the "Sands at Seventy" section of <hi rend="italic">November Boughs</hi> (1888).</note>
             </notesStmt>
@@ -55,7 +55,7 @@
                     
                     <title>Walt Whitman Papers in the Charles E. Feinberg Collection: Oversize, 1844-1952; Literary File; Books; November Boughs ( 1888 ); Proofs; Galley proofs (Container 23)</title>  
                     
-                    <date notBefore="1888-06-20" notAfter="1888-06-24" cert="high" xml:id="dat1">Between June 20 and June 24, 1888</date><!-- MAY NEED TO ADJUST. KM -->
+                    <date notBefore="1888-06-20" notAfter="1888-06-24" cert="high" xml:id="dat1">Between June 20 and June 24, 1888</date>
                     
                     <idno type="callno">mss18630, box OV 4</idno>
                     
@@ -69,7 +69,8 @@
             <handNotes>
                 <handNote medium="purple pencil" xml:id="h01" resp="#ww" scope="minor"/>
                 <handNote medium="letterpress" xml:id="h02" resp="#unk" scope="major"><name xml:id="unk">Unknown</name></handNote>
-                <handNote medium="pencil" xml:id="h03" resp="#unk1"><name xml:id="unk1">Unknown</name></handNote>                
+                <handNote medium="pencil" xml:id="h03" resp="#unk1"><name xml:id="unk1">Unknown</name></handNote> 
+                <handNote medium="pencil" xml:id="h04" resp="#ht"><name xml:id="ht">Horace Traubel</name></handNote>
             </handNotes>
         </profileDesc>
         <revisionDesc>
@@ -175,22 +176,27 @@
                 </lg>
             
                 <lg type="poem">
+                    <note type="work_relations" target="xxx.00374" cert="high"/>
                     <head type="main">AN EVENING LULL.</head>
+                    
                     <l>After a week of physical anguish,</l>
                     <l>Restless and pain, and feverish heat,</l>
-                    <l>Toward the <subst><del rend="overstrike" hand="#h01" seq="1">hapless</del><add hand="#h01" place="right" seq="2" rend="marked">ending</add></subst> day a calm and lull comes on,</l>
-                    <l>Three ho<hi rend="underline" hand="#h01" xml:id="j003">urs of peace and soothing rest and brain.</hi><add hand="#h01" rend="marked" place="right"><metamark target="#j003" function="adjust">rule here (same as at p 23)</metamark></add></l>
+                    <l>Toward the <subst hand="#h01"><del rend="overstrike" seq="1">hapless</del> <add place="right" seq="2" rend="marked">ending</add></subst> day a calm and lull comes on,</l>
+                    <l>Three hours of peace and soothing rest and brain.</l>
                 </lg>
-                <note type="authorial">*The two songs on this page are eked out during an afternoon, June, 1888, in my seventieth year, at a critical spell of illness. Of course no reader and probably no human being<hi rend="underline" hand="#h03"><anchor xml:id="j004"/></hi><add hand="#h03" place="left"><metamark target="#j004" function="adjust">&#8869;</metamark></add>at any time will ever have such phases or emotional and solemn action as these involve to me. I feel in them an end and close of all.</note>
             
-            <cb/>
+            <note type="authorial" hand="#h01" place="right">rule here<lb/> (same as at p 23)</note>
             
-            <fw rend="left">38</fw> <fw rend="center">SANDS AT SEVENTY.</fw>
+                <note type="textual" rend="small">* The two songs on this page are eked out during an afternoon, June, 1888, in my seventieth year, at a critical spell of illness. Of course no reader and probably no human being<hi rend="underline" hand="#h03"><anchor xml:id="j004"/></hi><add hand="#h03" place="left"><metamark target="#j004" function="adjust">&#8869;</metamark></add> at any time will ever have such phases or emotional and solemn action as these involve to me. I feel in them an end and close of all.</note>
             
+            <cb rend="vertbar-full"/>
             
-                
+            <fw><seg rend="left">38</seg> <seg rend="center">SANDS AT SEVENTY.</seg></fw> 
+            
                 <lg type="poem">
+                    <note type="work_relations" target="xxx.00376" cert="high"/>
                     <head type="main">AFTER THE SUPPER AND TALK.</head>
+                    
                     <l>After the supper and talk&#8212;after the day is done,</l>
                     <l>As a friend from friends his final withdrawal prolonging,</l>
                     <l>Good-bye and Good-bye with emotional lips repeating,</l>
@@ -200,12 +206,12 @@
                     <l>Shunning, postponing severance&#8212;seeking to ward off the last<lb/> word ever so little,</l>
                     <l>E'en at the exit-door turning&#8212;charges superfluous calling back&#8212;<lb/> e'en as he descents the steps,</l>
                     <l>Something to eke out a minute additional&#8212;shadows of nightfall<lb/> deepening,</l>
-                    <l>Farewells, messages lessening&#8212;dimmer for the forthgoer's visage<lb/> and form,</l>
-                    <l>Soon to be lost for aye in the darkness&#8212;loth, O so lost to <choice><orig>de-<lb/>part</orig><reg>depart</reg></choice>!</l>
+                    <l>Farewells, messages lessening&#8212;dimmer the forthgoer's visage<lb/> and form,</l>
+                    <l>Soon to be lost for aye in the darkness&#8212;loth, O so loth to <choice><orig>de-<lb/>part</orig><reg>depart</reg></choice>!</l>
                     <l>Garrilous to the very last.</l>
                 </lg>
            
-            <note type="editorial" hand="#h03" place="bottom">Final proofs of this sheet received me from W.W. June 24 (Sunday) + Turned over to printer next morning, 1888. &#8212;&#8212;&#8212;H. J.</note>
+            <note type="editorial" hand="#h04" place="bottom" rend="circled">Final proof of this sheet received by me from W.W. June 24 (Sunday) &amp; Turned over to printer next morning, 1888. &#8212;&#8212;&#8212;H. T.&#8212;</note>
             
             <pb xml:id="leaf001v" facs="loc_ja.00163.jpg" type="verso"/>
             
