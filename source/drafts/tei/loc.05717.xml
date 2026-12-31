@@ -2,7 +2,7 @@
 <?oxygen RNGSchema="http://digitalhumanities.unl.edu/resources/schemas/tei/TEIP5.3.6.0/tei_all.rng" type="xml"?>
 <?oxygen SCHSchema="http://whitmanarchive.org/downloads/whitmanarchive_rules_mss.sch"?>
 
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="uva.00006"> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="loc.05717"> 
  <teiHeader>
   <fileDesc>
    <titleStmt>
@@ -13,8 +13,7 @@
     <editor>Ed Folsom</editor>
     <respStmt>
      <resp>Transcription and encoding</resp>
-     <persName xml:id="bb">Brett Barney</persName>
-     <persName xml:id="ew">Emma Whaley</persName>
+     <persName xml:id="km">Kevin McMullen</persName>
     </respStmt>
     <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
     <sponsor>University of Iowa</sponsor>
@@ -38,72 +37,74 @@
      <p>The text of the original document is in the public domain. Subject to certain exceptions, public domain works may be freely copied or used in the creation of derivative works without permission, or authorization, of the former copyright owners.</p>
      <p>The text encoding and editorial notes were created and/or prepared by the <hi rend="italic">Walt Whitman Archive</hi> and are licensed under a <ref target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</ref> (CC BY 4.0). Any reuse of the material should credit the <hi rend="italic">Walt Whitman Archive</hi>.</p>
     </availability>
-   <idno>uva.00006</idno>
+   <idno>loc.05717</idno>
    </publicationStmt>
    <notesStmt>
-    <note type="project" target="#dat1">An early draft of lines for this poem (uva.00268) is written on the reverse of a letter to Whitman dated 14 August 1889. In his notes of a visit to the poet on 26 February 1890, Horace Traubel writes that Whitman reported "having sent 'A Twilight Song' to the Century." (See <hi rend="italic">With Walt Whitman in Camden</hi> [Carbondale and Edwardsville: Southern Illinois University Press, 1982] 6:311). Therefore, the current manuscript must have been created between these two dates.</note>
-    <note type="work_relations" target="xxx.00398" cert="high">The poem represented by this draft was published as  "A Twilight Song: For unknown buried soldiers, North and South" in the May 1890 issue of <hi rend="italic">Century Illustrated Monthly Magazine</hi>. With minor changes and without the subtitle, it was included in <hi rend="italic">Good-Bye My Fancy</hi> (1891) and in the "Good-Bye My Fancy" annex to <hi rend="italic">Leaves of Grass</hi> (1891-1892).
-    </note>
+    <note type="project" target="#dat1"></note>
+    
+    <note type="work_relations" target="xxx.00589" cert="high"></note>
    </notesStmt>
    <sourceDesc>
     <bibl>
+     <!-- ALL OF THIS NEEDS TO BE RE-DONE. KM -->
      <author xml:id="ww">Whitman, Walt</author>
-     <title>Unknown (A million hidden names), ca. 1865 or 1888</title>  
+     
+     <title>Unknown (A million hidden names), ca. 1865 or 1888</title>
+     
      <date notBefore="1889-08" notAfter="1890-02" cert="high">Between August 1889 and February 1890</date>
+     
      <idno type="callno">MSS 3829, box 1, folder 4, page 5</idno>
+     
      <orgName xml:id="uva">Papers of Walt Whitman (MSS 3829), Clifton Waller Barrett Library of American Literature, Albert H. Small Special Collections Library, University of Virginia</orgName>
+     
      <note>Transcribed from digital images of the original.</note>
-     <relatedItem type="text" xml:id="rel01" target="uva.00008"/>
-     <relatedItem type="document" target="wwa.00738"/>
-     <note type="project" target="#rel01">The reverse side of this manuscript leaf has, at the top, a partial draft of "Note at End," which closed <hi rend="italic">Complete Poems and Prose</hi> (1888). The prose draft at the bottom has not been identified.</note>
     </bibl>
    </sourceDesc>
 </fileDesc>
   <profileDesc>
    <handNotes>
-    <handNote medium="pencil" xml:id="h01" resp="#ww" scope="major"/>
-    <handNote medium="pencil" xml:id="h02" resp="#unk1" scope="minor"><name xml:id="unk1">Unknown</name></handNote>
+    <handNote medium="black ink" xml:id="h01" resp="#ww" scope="major"/>
+    <handNote medium="red ink" xml:id="h02" resp="#ww" scope="minor"/>
    </handNotes>
   </profileDesc>
 <revisionDesc>
- <change when="2026-12-22" who="#bb">Created as a copy of uva.00005</change>
+ <change when="2026-12-30" who="#km">transcribed, encoded, proofed</change>
 </revisionDesc>
  </teiHeader>
 
  <text type="manuscript">
   <body>
-   <pb xml:id="leaf001r" facs="uva.00005.001.jpg" type="recto"/>
+   <pb xml:id="leaf001r" facs="loc_cm.00023.jpg" type="recto"/>
    
-   <note type="archival" place="top" rend="underline" hand="#h02">5</note>
-   <head rend="underline">"Unknown."</head>
-   <lg type="poem">
-     <l>A million <add place="below"><metamark function="add" target="#a001">&#8248;</metamark></add><add place="above" xml:id="a001">hidden</add> names, left blank, unknown</l>
-     <l>Northern, Southern, East and West,</l>
-    
-     <l>Belonging <subst><del seq="1" rend="overstrike">to the no</del> <del rend="overstrike" seq="3"><add seq="2">unsee</add></del> <add seq="4" place="above">as ye are, death's, mystery's</add></subst></l>
-    
-     <l><subst><del seq="1" rend="overstrike">Death's, mystery's,</del> <add seq="2" place="below"><metamark function="add" target="#a002">&#8248;</metamark></add><add seq="2" place="above" xml:id="a002">The intangible and faded out,</add></subst> the vacant air's, the<lb/>
-        sands', the unindented sea's,</l>
-    
-     <l><del rend="overstrike"><add place="above">Yet</add></del> I put <del rend="overstrike">yet</del> ye <add place="below"><metamark function="add" target="#a003">&#8248;</metamark></add><add place="above" xml:id="a003">in my thought and <del rend="overstrike">in</del></add> in these lines</l>
-    
-     
-     <l><del rend="overstrike">As I sit <add place="below"><metamark function="add" target="#a004">&#8248;</metamark></add><add place="above" xml:id="a004">silent by the flickering oak&#11840;flame</add> in the twilight</del></l>
-    
-     <l><del rend="overstrike">T</del> <del rend="overstrike">Slain <gap reason="illegible" extent="one character"/> buried crumbled soldiers</del></l>
-    
-     <l><del rend="overstrike">The <add place="above">fill'd</add>trench</del></l>
-    
-     <l><del rend="overstrike"><add place="below"><metamark function="add" target="#a005">&#8248;</metamark></add><add place="above" xml:id="a005">The truce</add> After the battle, and the burial squads,</del></l>
-    
-     <l>Long past the war and all its <add place="above">battle</add> <add place="above">marks</add> <add>signs</add> <add place="below">scenes</add></l>
-      <!--<alt target="#w1 #w2 #w3 #w4" weights="0.25 0.25 0.25 0.25"/>-->
-     <l>And many a vacancy f</l>
-    <l>And like <del rend="overstrike">a</del> spectral host <add place="above">file by</add> to-night<lb/>
-        the mighty <del rend="overstrike"><unclear reason="illegible" cert="low" resp="#bb">en</unclear></del> armies file</l>
-   </lg>
+   <note type="authorial" hand="#h02" place="top" rend="circled">follow copy strictly (punctuation &#182; marks <add place="below"><metamark function="add">&#8248;</metamark></add><add place="above">running in</add> &amp;c) and let me have <subst hand="#h01"><del rend="overstrike" seq="1">a</del> <add place="above" seq="2">two</add></subst> good galley proofs&#8212;then if you want any alterations&#8212;or don't like it&#8212;we will attend to all</note>
    
-   <pb xml:id="leaf001v" facs="uva.00005.002.jpg" type="verso"/>
+   <note type="authorial" hand="#h02" place="left">give this copy just as it is to some good compositor &amp; he will get along with it well enough</note>
+   
+   <note type="authorial" hand="#h02" place="right">dont be frightened at <hi rend="underline">the big not</hi>&#8212;next page&#8212;it is a strong part of the article&#8212;&amp; is deliberately meant</note>
+   
+   <head type="main" rend="underline">Some personal memoranda</head>
+    four
+   <byline>By <hi rend="underline">Walt Whitman</hi></byline>
+   
+   <note type="authorial" hand="#h01">for<lb/> Horace Traubel<lb/> Jan: 16, 1891.</note>
+   
+   <p>Anything like unmitigated acceptance of my <hi rend="underline">Leaves of Grass</hi> <add place="below"><metamark function="add" target="#a001">&#8248;</metamark></add><add place="above" xml:id="a001">expression</add> and heart-felt response to it in a popular howeer faint degree, (though a big certificate came early from Emerson,*) <add place="above"><metamark function="unknown">see note to be small type</metamark></add> <del rend="overstrike">as an equally strong one now of late appears from Tennyson*)</del> <subst><del rend="overstrike" seq="1">came to pass</del> <add place="above" seq="2">bubbled forth</add></subst> <add hand="#h02" place="below"><metamark function="add" target="#a002">&#8248;</metamark></add><add hand="#h02" place="above" xml:id="a002">as a fresh spring out from the ground,</add> in England in 1876. The time was a critical and turning point in my personal and literary life. Let me <subst><del rend="overstrike" seq="1">turn</del> <add place="above" seq="2">revert</add></subst> to my memorandum book.
+   
+   <milestone unit="glued"/>
+    
+    Camden, New Jersey, that year fill'd with address, receipt, <subst><del rend="overstrike" seq="1">memoranda,</del> <add place="below" seq="2"><metamark function="add" target="#a003">&#8248;</metamark></add><add place="above" xml:id="a003" seq="2">purchasers, &amp;c:</add></subst> of <add place="below"><metamark function="add" target="#a004">&#8248;</metamark></add><del rend="overstrike"><add place="above" xml:id="a004"><gap reason="illegible" extent="one word"/> &amp;c. of</add></del> <del rend="overstrike">my</del> <add place="above">the</add> two&#11840;volume <subst><del rend="overstrike" seq="1">book,</del> <add place="above" seq="2">work,</add></subst>, pub'd <add place="below"><metamark function="add" target="#a005">&#8248;</metamark></add><add place="above" xml:id="a005">then</add> by myself, <add place="below"><metamark function="add" target="#a006">&#8248;</metamark></add><add place="above" xml:id="a006">the</add> <hi rend="underline">Leaves <del rend="overstrike">of Grass</del></hi> and <add place="below"><metamark function="add" target="#a007">&#8248;</metamark></add><add place="above" xml:id="a007">the</add> <hi rend="underline">Two Rivuletss</hi>, some home customers <add place="below"><metamark function="add" target="#a008">&#8248;</metamark></add><add place="above" xml:id="a008">for them,</add> but mostly from the British Islands. I was paralyzed <add place="below"><metamark function="add" target="#a009">&#8248;</metamark></add><add place="above" xml:id="a009">from the secession war,</add> poor, <add place="below"><metamark function="add" target="#a010">&#8248;</metamark></add><add place="above" xml:id="a010">in debt,</add> was expecting death, (the doctors <add place="below"><metamark function="add" target="#a011">&#8248;</metamark></add><add place="above" xml:id="a011">candidly put</add> <del rend="overstrike">said</del> four chances out of five against me) and I had the book printed <add place="below"><metamark function="add" target="#a012">&#8248;</metamark></add><add place="above" xml:id="a012">during the lingering interim</add> to <subst><del rend="overstrike" seq="1">while away</del> <add place="above" seq="2">occupy</add></subst> the tedi<subst><del rend="overstrike" seq="1">um</del><add place="above" seq="2">ousness</add></subst> of glum days and nights. Curiously the sale <add place="below"><metamark function="add" target="#a013">&#8248;</metamark></add><add place="above" xml:id="a013">abroad proved</add> <del rend="overstrike">was</del> prompt and what one might call copious; the names came in lists and the money with them, by foreign mail. <add hand="#h02" place="below"><metamark function="add" target="#a014">&#8248;</metamark></add><add hand="#h02" place="above" xml:id="a014">The price was $10 a set.</add> Both the cash and the emotional cheer were <subst><del rend="overstrike" seq="1">the</del> <add place="above" seq="2">deep</add></subst> medicines; <del rend="overstrike">that cured me.</del> Many paid double or treble price, (Tennyson 
+    
+    <milestone unit="glued"/>
+    
+    and Ruskin did) and many send kind and eulogistic letters; ladies, clergymen, <add place="below"><metamark function="add" target="#a015">&#8248;</metamark></add><add place="above" xml:id="a015">social leaders,</add> persons of rank and high offic<subst><del rend="overstrike" seq="1">e.</del><add place="above" seq="2">ials.</add></subst> Those blessed gales from the British Islands probably (certainly) saved me. Here are some of the names: <metamark function="adjust">(run in next</metamark></p>
+   
+   <pb xml:id="leaf001v" facs="loc_cm.00024.jpg" type="verso"/>
+   
+   <pb xml:id="leaf002r" facs="loc_cm.00025.jpg" type="recto"/>
+   
+   <!-- resume transcription here. KM -->
+   
+   
    
 </body>
 </text>
